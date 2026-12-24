@@ -1,7 +1,7 @@
 {
  "name": "Far Out",
  "short_name": "Far Out",
- "description": "Tu abuela se fue en globo hace treinta años. Toca ir a buscarla. Juego para un dedo: 18 naves, 13 destinos y nueve jefes.",
+ "description": "Empiezas en un globo y acabas fuera del mapa. Juego para un dedo: 18 naves, 13 destinos y nueve jefes.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
