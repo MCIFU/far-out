@@ -1,7 +1,7 @@
 {
  "name": "Far Out",
  "short_name": "Far Out",
- "description": "Empiezas en un globo y acabas fuera del mapa. Juego para un dedo: 18 naves, 13 destinos y nueve jefes.",
+ "description": "Empiezas en una caja de cartón y acabas más allá de los agujeros negros. 26 naves, 14 destinos y catorce jefes.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
