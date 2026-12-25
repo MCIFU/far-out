@@ -1,7 +1,7 @@
 {
  "name": "Far Out",
  "short_name": "Far Out",
- "description": "Empiezas en una caja de cartón y acabas más allá de los agujeros negros. 26 naves, 14 destinos y catorce jefes.",
+ "description": "Empiezas en una caja de cartón y acabas más allá de los agujeros negros. 26 naves, 14 destinos y 19 jefes.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
