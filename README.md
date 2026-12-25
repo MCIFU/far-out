@@ -1,6 +1,6 @@
 # Far Out
 
-Juego de móvil para un dedo. Empiezas en un globo y acabas fuera del mapa: 21 naves, 13 destinos (de la Luna a Andrómeda), nueve jefes, encargos, personajes y acompañantes.
+Juego de móvil para un dedo. Empiezas en una caja de cartón y acabas fuera del mapa: 22 naves, 13 destinos (de la Luna a Andrómeda), nueve jefes, encargos, personajes y acompañantes.
 
 Es una web estática, sin dependencias:
 
