@@ -150,7 +150,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #opts input::after{content:"";position:absolute;left:4px;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .2s cubic-bezier(.2,1.6,.4,1)}
 #opts input:checked{background:#1fbfac}#opts input:checked::after{transform:translateX(24px)}
 #opts input:focus-visible{outline:3px solid #fff}
-#mov textarea{width:100%;box-sizing:border-box;border:0;border-radius:13px;background:#0c1b47;color:#dce6fa;font:400 13px/1.4 ui-monospace,monospace;padding:10px 12px;resize:none;word-break:break-all;user-select:text;-webkit-user-select:text;-webkit-touch-callout:default;touch-action:auto}#mov .mv{width:100%;height:46px;border-radius:13px;margin:8px 0 14px;font:700 17px/1 var(--num);background:#ffffff24}#mvq{margin:4px 0 9px}
+#mov textarea{width:100%;box-sizing:border-box;border:0;border-radius:13px;background:#0c1b47;color:#dce6fa;font:400 13px/1.4 ui-monospace,monospace;padding:10px 12px;resize:none;word-break:break-all;user-select:text;-webkit-user-select:text;-webkit-touch-callout:default;touch-action:auto}#mov .mv{width:100%;height:46px;border-radius:13px;margin:8px 0 14px;font:700 17px/1 var(--num);background:#ffffff24}#mvq{margin:4px 0 9px}#mov .mv.on{background:var(--coin);color:#3a2400}#mov input{width:100%;box-sizing:border-box;border:0;border-radius:13px;height:54px;background:#0c1b47;color:#fff;font:700 21px/1 var(--num);letter-spacing:1.5px;text-align:center;text-transform:uppercase;user-select:text;-webkit-user-select:text;touch-action:auto}#mov input::placeholder{color:#ffffff40}#enC{display:block;font:700 27px/1.2 var(--num);letter-spacing:1.5px;text-align:center;background:#0c1b47;border-radius:15px;padding:15px 6px;user-select:text;-webkit-user-select:text}#mov .dos{display:grid;grid-template-columns:1fr 1fr;gap:9px}#mov .peq{font-size:13.5px;color:var(--pale);margin:0 0 6px}#mov [hidden]{display:none}
 .tall>div{max-height:calc(100% - 20px - var(--t));display:flex;flex-direction:column;padding-top:18px}.scr{overflow-y:auto;min-height:0;touch-action:pan-y;overscroll-behavior:contain;margin:0 -6px;padding:2px 6px}.tall .big{flex:none;margin-top:12px}.tall h3{font:700 20px/1.1 var(--num);margin:16px 0 8px;text-align:left}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#0c1b47;border-radius:14px;padding:4px;margin:2px 0 10px;flex:none}.seg button{height:42px;border-radius:11px;font:700 16.5px/1 var(--num);color:var(--pale)}.seg button[aria-pressed=true]{background:#fff;color:var(--ink)}
 .mi{display:grid;grid-template-columns:58px 1fr auto;gap:0 11px;text-align:left;padding:9px 12px 4px 7px;border-radius:17px;background:#0c1b4766;box-shadow:inset 4px 0 0 var(--q),inset 0 0 0 1px #ffffff14;align-items:center;margin-bottom:8px;animation:pop .4s cubic-bezier(.2,1.4,.4,1) both}.mi:nth-child(2){animation-delay:.05s}.mi:nth-child(3){animation-delay:.1s}.mi canvas{width:58px;height:58px;grid-row:1}.mi div{min-width:0}.mi span{font:700 16.5px/1.2 var(--num);display:block}.mi q{quotes:none;font-size:14px;line-height:1.3;color:var(--pale);display:block;margin-top:3px}.mi b{font:700 16px/1 var(--num);color:var(--coin);display:flex;gap:5px;align-items:center;justify-content:flex-end}.mi b span{display:inline-block}.mi u{grid-column:1/-1;height:7px;border-radius:4px;text-decoration:none;background:linear-gradient(90deg,var(--q) var(--w),#ffffff24 0);margin-top:7px}.mi small{font-size:13.5px;color:var(--pale);line-height:34px;grid-column:1/3;padding-left:3px}.mi button{justify-self:end;min-height:34px;padding:0 0 0 16px;font-size:14px;color:var(--pale);text-decoration:underline;text-underline-offset:3px}
@@ -211,15 +211,20 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
   <label for="ovib"><span>Vibración<small id="vibn"></small></span><input type="checkbox" id="ovib"></label>
   <label for="ofull" id="lfull"><span>Pantalla completa<small id="fulln"></small></span><input type="checkbox" id="ofull"></label>
   <button id="labgo"><span>Modo de pruebas<small>Todo desbloqueado. Tu partida no se toca.</small></span><b>Entrar</b></button>
-  <button id="movgo"><span>Llevar la partida a otro sitio<small id="cst"></small></span><b>Abrir</b></button>
+  <button id="movgo"><span>Jugar en varios aparatos<small id="cst"></small></span><b>Abrir</b></button>
   <button class="big" id="optsok">Listo</button>
   <button class="link" id="reset">Borrar partida y empezar de cero</button>
 </div></section>
 <section class="layer sheet" id="mov" hidden><div>
-  <h2>Llevar la partida</h2><p>Copia este código, abre el juego en el otro navegador y pégalo ahí, en esta misma pantalla.</p>
+  <h2 id="movh">Llevar la partida</h2>
+  <div id="enA" hidden><p>Crea un código y escríbelo una vez en tu tablet o en otro móvil. Desde ahí van juntas solas, y sin conexión también puedes jugar.</p><button id="enN" class="mv on">Crear mi código</button>
+  <p>¿Ya tienes uno? Escríbelo aquí.</p><input id="enI" type="text" maxlength="14" placeholder="XXXX-XXXX-XXXX" aria-label="Código de tu partida" autocomplete="off" autocapitalize="characters" spellcheck="false"><button id="enJ" class="mv">Unir este aparato</button></div>
+  <div id="enB" hidden><p id="enS" role="status"></p><b id="enC"></b><div class="dos"><button id="enL" class="mv on">Enviar el enlace</button><button id="enU" class="mv">Sincronizar ahora</button></div><p class="peq">Es la llave de tu partida: no lo publiques.</p><button class="link" id="enX">Dejar de sincronizar este aparato</button></div>
+  <div id="mvB"><p>Copia este código, abre el juego en el otro navegador y pégalo ahí, en esta misma pantalla.</p>
   <textarea id="mvo" readonly rows="3" aria-label="Código de tu partida"></textarea><button id="mvc" class="mv">Copiar el código</button>
   <p id="mvq">¿Traes una partida de otro sitio? Pega aquí su código.</p>
-  <textarea id="mvi" rows="3" aria-label="Código para traer una partida" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button id="mvt" class="mv">Traer esta partida</button>
+  <textarea id="mvi" rows="3" aria-label="Código para traer una partida" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button id="mvt" class="mv">Traer esta partida</button></div>
+  <button class="link" id="enT" hidden>Copia de seguridad en texto</button>
   <button class="big" id="movok">Listo</button>
 </div></section>
 <section class="layer sheet tall" id="mis" hidden><div>
@@ -659,11 +664,17 @@ try{S=fix(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
 /* ==================== guardado: en el navegador y, si se puede, copia en la cuenta ==================== */
 const bestD=()=>S.wb[S.world];
 let ref=null,busy=false,dirty=false,remote=null,cloudSt=0,savedAt=0;        // cloudSt: 0 buscando · 1 con copia en la cuenta · 2 solo en este navegador
-const newer=(a,b)=>a.gen-b.gen||a.flights-b.flights||a.t-b.t;
+/* cuál va por delante: primero si se borró y empezó de cero, luego la nave y sus piezas, los vuelos y la hora */
+const avance=s=>(POS[s.ship]||0)*1000+CATS.reduce((a,k)=>a+s.lv[k],0), newer=(a,b)=>a.gen-b.gen||avance(a)-avance(b)||a.flights-b.flights||a.t-b.t;
+/* juntar dos partidas del mismo jugador: manda la que va por delante, y de la otra se rescatan récords, destinos, jefes y ropa */
+function mezcla(a,b){const[m,o]=newer(a,b)>=0?[a,b]:[b,a],r=fix(JSON.parse(JSON.stringify(m)));if(a.gen!==b.gen)return r;for(const k of['wb','bs','zv'])r[k]=r[k].map((v,i)=>Math.max(v,o[k][i]||0));r.ww=r.ww.map((v,i)=>v||o.ww[i]||0);r.flights=Math.max(r.flights,o.flights);r.wt=r.wt.map((v,i)=>v&&o.wt[i]?Math.min(v,o.wt[i]):v||o.wt[i]||0);for(const k of['plo','eso','coo','pco'])r[k]|=o[k];for(const k in r.st)if(k!=='from')r.st[k]=Math.max(r.st[k],o.st[k]||0);return r}
+const igual=(a,b)=>JSON.stringify({...a,t:0,pending:0,pt:0,pa:0})===JSON.stringify({...b,t:0,pending:0,pt:0,pa:0});
 let localOK=true;const keep=()=>{if(real)return;try{localStorage.setItem(KEY,JSON.stringify(S));localOK=true}catch(e){localOK=false}};
-function save(){if(real)return;S.t=Date.now();keep();dirty=true;push()}
+function save(){if(real)return;S.t=Date.now();keep();dirty=true;push();enlD=1;enlSube()}
 async function push(){if(!ref||busy||!dirty)return;busy=true;dirty=false;let wait=400;try{await ref.set(JSON.parse(JSON.stringify(real||S)));cloudSt=1;savedAt=Date.now()}catch(e){dirty=true;wait=6000}busy=false;if(dirty)setTimeout(push,wait)}
-function adopt(){if(remote&&!real&&(G.mode==='hangar'||G.mode==='title')){if(newer(remote,S)>0){const m=[S.mus,S.sfx,S.vib];S=remote;[S.mus,S.sfx,S.vib]=m;keep();evoKey='';mapK=-1;if(G.mode==='title')titleTxt();else hangar()}remote=null}}
+function adopt(){if(!remote||real||G.mode!=='hangar'&&G.mode!=='title')return 0;const r=mezcla(remote,S),va=newer(remote,S)>0;remote=null;if(igual(r,S))return 0;const m=[S.mus,S.sfx,S.vib,S.pending,S.pt,S.pa];S=r;[S.mus,S.sfx,S.vib,S.pending,S.pt,S.pa]=m;keep();evoKey='';mapK=-1;crewK=-1;if(G.mode==='title')titleTxt();else if(!SHUT())hangar(va&&enl?{t:'Partida al día',s:'Sigues donde lo dejaste en el otro aparato.'}:undefined);return 1}
+/* no se recarga el taller si hay una hoja abierta encima */
+const SHUT=()=>[...document.querySelectorAll('.sheet')].some(e=>!e.hidden&&e.id!=='mov');
 const nap=ms=>new Promise(r=>setTimeout(r,ms));
 async function cloud(){
   try{for(let i=0;i<40&&!(window.claude&&window.claude.use);i++)await nap(500);if(!(window.claude&&window.claude.use)){cloudSt=2;return}
@@ -682,6 +693,23 @@ async function zip(s){try{const r=new Response(new Blob([s]).stream().pipeThroug
 async function unzip(s){if(s[0]==='p')return un64(s.slice(1));const a=Uint8Array.from(atob(s.slice(1)),q=>q.charCodeAt(0));return await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()}
 async function codeOut(){const z=await zip(JSON.stringify(real||S));return'FAROUT.'+sum(z)+'.'+z}
 async function codeIn(t){const m=/FAROUT\.([0-9a-z]+)\.([A-Za-z0-9+/=]+)/.exec(String(t).replace(/\s+/g,''));if(!m)throw 0;if(sum(m[2])!==m[1])throw 1;const o=JSON.parse(await unzip(m[2]));if(!o||typeof o.flights!=='number')throw 0;return fix(o)}
+
+/* --- la misma partida en varios aparatos --- un código de doce letras y un rincón en el servidor del juego. La copia de aquí no se quita nunca: sin conexión se juega igual y se junta después */
+const ENK='rumbo-enlace', A32='0123456789ABCDEFGHJKMNPQRSTVWXYZ', limpio=t=>String(t).toUpperCase().replace(/O/g,'0').replace(/[IL]/g,'1').replace(/[^0-9A-Z]/g,''), conGuion=c=>c.replace(/(.{4})(?=.)/g,'$1-');
+let enl=null,enlOk=0,enlB=0,enlD=0,enlU=0,enlT=0,enlE=0;                    // enl: {c: código, v: versión que hay en el servidor, t: última vez}
+try{const q=JSON.parse(localStorage.getItem(ENK));if(q&&/^[0-9A-Z]{12}$/.test(q.c))enl={c:q.c,v:+q.v||0,t:+q.t||0}}catch(e){}
+const enlKeep=()=>{try{enl?localStorage.setItem(ENK,JSON.stringify(enl)):localStorage.removeItem(ENK)}catch(e){}};
+const enlPide=async b=>{const r=await fetch('api/partida',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b),keepalive:true});return[r.status,await r.json().catch(()=>({}))]};
+/* la primera vez pregunta si el servidor está en marcha; dentro de Claude no hace falta, porque ya hay copia en la cuenta */
+async function enlHay(){if(enlOk||!/^https:|^http:\/\/localhost/.test(location.href)||window.claude)return enlOk;try{const r=await fetch('api/partida',{cache:'no-store'});enlOk=r.ok&&(await r.json()).listo?1:2}catch(e){enlOk=0}return enlOk}
+/* sube la partida: como mucho cada 20 s, y siempre al salir. Si otro aparato ha guardado entretanto, se juntan y se vuelve a subir */
+async function enlSube(f){if(!enl||real||!f&&!enlD)return;if(enlB){enlD=1;return}const w=20000-(Date.now()-enlU);if(!f&&w>0){clearTimeout(enlT);enlT=setTimeout(enlSube,w+50);return}
+  enlB=1;enlD=0;enlU=Date.now();try{for(let i=0;i<4;i++){const[s,o]=await enlPide({c:enl.c,v:enl.v,s:{...S,pending:0,pt:0,pa:0}});if(s===200){enl.v=o.v;enl.t=Date.now();enlE=0;enlKeep();break}if(s!==409)throw s;enl.v=o.v;remote=fix(o.s);if(G.mode!=='hangar'&&G.mode!=='title'){enlD=1;break}adopt()}}catch(e){enlE=1;enlD=1;enlT=setTimeout(enlSube,60000)}enlB=0;enlPinta()}
+/* mira si el otro aparato ha avanzado */
+async function enlBaja(){if(!enl||real||enlB||document.hidden)return;enlB=1;let sube=0;try{const[s,o]=await enlPide({c:enl.c});if(s===404){enl.v=0;sube=1}else if(s===200){enlE=0;enl.t=Date.now();const otra=o.v!==enl.v;enl.v=o.v;if(otra){remote=fix(o.s);adopt()}sube=enlD||!remote&&!igual(fix(o.s),S)}else throw s;enlKeep()}catch(e){enlE=1}enlB=0;if(sube){enlD=1;enlSube(1)}enlPinta()}
+/* unirse: trae la del código, y si aquí había otra, se queda la que va por delante con lo mejor de las dos */
+async function enlUne(c){const[s,o]=await enlPide({c});if(s!==200)throw s;return{v:o.v,s:fix(o.s)}}
+addEventListener('online',()=>enlBaja());setInterval(()=>{if(G.mode==='hangar')enlBaja()},60000);
 
 /* ==================== sonido: todo sintetizado, sin archivos ==================== */
 /* carácter del motor de cada nave: r rugido, h soplido, s zumbido */
@@ -4093,24 +4121,39 @@ $('ficok').onclick=()=>sheet('fic',0);
 const CHEST='<path d="M7 13H53V24H7Z" fill="#ffe9a0"/><g id="clid"><path d="M4 20C4 8 12 4 30 4S56 8 56 20Z" fill="#c98a3a"/><path d="M4 20C4 8 12 4 30 4S56 8 56 20H48C48 12 42 9 30 9S12 12 12 20Z" fill="#e8b060"/><path d="M24 4.300H36V20H24Z" fill="#ffd23c"/></g><path d="M4 21H56V42Q56 46 52 46H8Q4 46 4 42Z" fill="#a8662a"/><path d="M4 21H56V27H4Z" fill="#7a4418"/><path d="M8 21H15V46H8ZM45 21H52V46H45Z" fill="#ffc93c"/><rect x="23" y="18" width="14" height="15" rx="4" fill="#ffd968" stroke="#b8720e" stroke-width="1.500"/><path d="M30 23.500V28" stroke="#7a4418" stroke-width="3" stroke-linecap="round"/>';
 $('chsvg').innerHTML=CHEST;$('chbox').onclick=chestOpen;$('chok').onclick=()=>{Snd.tap();$('chest').hidden=true;place();setTimeout(pend,300)};
 const RST='Borrar partida y empezar de cero';
-function opts(on){$('labgo').hidden=$('reset').hidden=!!real;Snd.tap();buzz('tap');delete $('reset').dataset.ok;$('reset').textContent=RST;if(!on){bye('opts');return}$('opts').classList.remove('bye');clearTimeout(byeT.opts);$('opts').hidden=false;$('omus').checked=S.mus;$('osfx').checked=S.sfx;$('ovib').checked=S.vib;$('ofull').checked=isFull();$('ofull').disabled=!canFull;$('cst').textContent=cloudSt===1?'Hay copia en tu cuenta de Claude.':localOK?'Guardada en este navegador.':'Este navegador no deja guardar. Llévate el código antes de cerrar.';$('movgo').hidden=!!real;$('fulln').textContent=canFull?'':'Aquí no se puede. Prueba abriéndolo en Chrome.';$('vibn').textContent=navigator.vibrate?'':'Este navegador no deja vibrar.'}
+function opts(on){$('labgo').hidden=$('reset').hidden=!!real;Snd.tap();buzz('tap');delete $('reset').dataset.ok;$('reset').textContent=RST;if(!on){bye('opts');return}$('opts').classList.remove('bye');clearTimeout(byeT.opts);$('opts').hidden=false;$('omus').checked=S.mus;$('osfx').checked=S.sfx;$('ovib').checked=S.vib;$('ofull').checked=isFull();$('ofull').disabled=!canFull;$('cst').textContent=enl?enlTxt():enlOk===1?'La misma partida en el móvil y en la tablet.':cloudSt===1?'Hay copia en tu cuenta de Claude.':localOK?'Guardada en este navegador.':'Este navegador no deja guardar. Llévate el código antes de cerrar.';$('movgo').hidden=!!real;$('fulln').textContent=canFull?'':'Aquí no se puede. Prueba abriéndolo en Chrome.';$('vibn').textContent=navigator.vibrate?'':'Este navegador no deja vibrar.'}
 $('cfg').onclick=()=>{Snd.open();opts(true)};$('optsok').onclick=()=>opts(false);
 $('omus').onchange=e=>{S.mus=e.target.checked;save();Snd.open();Snd.level()};$('osfx').onchange=e=>{S.sfx=e.target.checked;save();Snd.level();Snd.coin(2,0)};$('ovib').onchange=e=>{S.vib=e.target.checked;save();buzz('buy')};
 $('ofull').onchange=async e=>{if(e.target.checked){leftFull=false;if(!await goFull())e.target.checked=false}else{leftFull=true;try{await(document.exitFullscreen||document.webkitExitFullscreen).call(document)}catch(_){}}};
 /* llevar y traer la partida */
-$('movgo').onclick=async()=>{bye('opts');sheet('mov',1);$('mvi').value='';delete $('mvt').dataset.ok;$('mvt').textContent='Traer esta partida';$('mvc').textContent='Copiar el código';$('mvo').value=await codeOut()};$('movok').onclick=()=>sheet('mov',0);
+$('movgo').onclick=async()=>{bye('opts');sheet('mov',1);enlTx=0;enlPinta();if(enlOk!==1)enlHay().then(enlPinta);$('mvi').value='';delete $('mvt').dataset.ok;$('mvt').textContent='Traer esta partida';$('mvc').textContent='Copiar el código';$('mvo').value=await codeOut()};$('movok').onclick=()=>sheet('mov',0);
 $('mvc').onclick=async()=>{const t=$('mvo');t.focus();t.select();t.setSelectionRange(0,99999);let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true}catch(e){try{ok=document.execCommand('copy')}catch(_){}}$('mvc').textContent=ok?'Copiado':'Mantén pulsado el código y cópialo';if(ok){Snd.mission();buzz('mission')}};
 $('mvi').oninput=()=>{delete $('mvt').dataset.ok;$('mvt').textContent='Traer esta partida'};
 $('mvt').onclick=async()=>{const b=$('mvt');let o;try{o=await codeIn($('mvi').value)}catch(e){Snd.no();b.textContent=e===1?'Al código le falta un trozo':'Eso no es un código del juego';return}
   if(!b.dataset.ok){b.dataset.ok=1;b.textContent=`${SHIPS[o.ship].n}, vuelo ${fmt(o.flights)}. ${S.flights?'Se cambia por la de aquí. ':''}Toca otra vez`;return}
   delete b.dataset.ok;const m=[S.mus,S.sfx,S.vib];o.gen=Math.max(o.gen,S.gen+(S.flights?1:0));S=o;[S.mus,S.sfx,S.vib]=m;evoKey='';mapK=-1;crewK=-1;save();bye('mov');Snd.best();flown=1;hangar({t:'Partida traída',s:'Sigues donde lo dejaste.'})};
+/* hoja de sincronizar */
+let enlTx=0;const hace=t=>{const m=Math.floor((Date.now()-t)/60000);return m<1?'ahora mismo':m<60?`hace ${m} min`:m<1440?`hace ${Math.floor(m/60)} h`:`hace ${Math.floor(m/1440)} d`}, enlTxt=()=>enlE?'Sin conexión. Se sincroniza en cuanto vuelva.':enl.t?`Sincronizada ${hace(enl.t)}.`:'Sincronizando…';
+function enlPinta(){if($('mov').hidden)return;const w=enlOk===1||!!enl,t=enlTx||!w;$('enA').hidden=t||!!enl;$('enB').hidden=t||!enl;$('mvB').hidden=!t;$('enT').hidden=t&&!w;$('enT').textContent=t?'Volver a sincronizar aparatos':'Copia de seguridad en texto';$('movh').textContent=t?'Llevar la partida':'La misma partida en todos tus aparatos';if(enl){$('enC').textContent=conGuion(enl.c);$('enS').textContent=enlTxt()}}
+const enlUrl=()=>location.origin+location.pathname+'#p='+enl.c;
+$('enT').onclick=()=>{Snd.tap();enlTx=enlTx?0:1;enlPinta()};
+$('enN').onclick=async()=>{const b=$('enN');b.disabled=true;const r=crypto.getRandomValues(new Uint8Array(12));enl={c:[...r].map(v=>A32[v%32]).join(''),v:0,t:0};enlKeep();await enlSube(1);b.disabled=false;enlPinta();if(enlE)Snd.no();else{Snd.mission();buzz('mission')}};
+$('enI').oninput=()=>{const e=$('enI');e.value=conGuion(limpio(e.value).slice(0,12));delete $('enJ').dataset.ok;$('enJ').textContent='Unir este aparato'};
+let enlP=null;$('enJ').onclick=async()=>{const b=$('enJ'),c=limpio($('enI').value);if(c.length!==12){Snd.no();b.textContent='El código tiene 12 letras o números';return}
+  if(!b.dataset.ok){b.textContent='Buscando…';try{enlP=await enlUne(c)}catch(e){Snd.no();b.textContent=e===404?'No hay ninguna partida con ese código':'Sin conexión. Prueba otra vez';return}b.dataset.ok=c;b.textContent=`${SHIPS[enlP.s.ship].n}, vuelo ${fmt(enlP.s.flights)}. Toca otra vez para seguirla aquí`;Snd.tap();return}
+  delete b.dataset.ok;b.textContent='Unir este aparato';enl={c,v:enlP.v,t:Date.now()};enlKeep();enlP.s.gen=Math.max(enlP.s.gen,S.gen);remote=enlP.s;adopt();enlD=1;enlSube(1);enlPinta();Snd.best()};
+$('enL').onclick=async()=>{const u=enlUrl(),b=$('enL');let ok=0;try{if(navigator.share){await navigator.share({title:'Far Out',text:'Mi partida de Far Out',url:u});ok=1}else{await navigator.clipboard.writeText(u);ok=2}}catch(e){if(e&&e.name==='AbortError')return}b.textContent=ok===2?'Enlace copiado':'Enviar el enlace';if(!ok)b.textContent='Copia el código de arriba'};
+$('enU').onclick=async()=>{Snd.tap();$('enS').textContent='Sincronizando…';await enlBaja();if(enlD)await enlSube(1)};
+$('enX').onclick=()=>{const b=$('enX');if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Tu partida se queda aquí, pero deja de juntarse. Toca otra vez';return}delete b.dataset.ok;b.textContent='Dejar de sincronizar este aparato';enl=null;enlKeep();enlPinta()};
+/* enlace abierto en el otro aparato: rellena el código y pide confirmación */
+function enlLee(){const m=/#p=([0-9A-Za-z-]{12,14})/.exec(location.hash);if(!m)return;history.replaceState(null,'',location.pathname+location.search);const c=limpio(m[1]);if(c.length!==12||enl&&enl.c===c||enlOk!==1)return;const f=()=>{if(G.mode!=='hangar'){setTimeout(f,400);return}sheet('mov',1);enlTx=0;if(enl){enl=null;enlKeep()}enlPinta();$('enI').value=conGuion(c);$('enJ').click()};f()}
 const wipe=()=>{const g=S.gen+1,m=[S.mus,S.sfx,S.vib];S=FRESH();S.gen=g;[S.mus,S.sfx,S.vib]=m;evoKey='';save()};
 $('reset').onclick=e=>{const b=e.currentTarget;if(!b.dataset.ok){b.dataset.ok=1;b.textContent='¿Seguro? Se borra todo. Toca otra vez';return}delete b.dataset.ok;b.textContent=RST;wipe();bye('opts');hangar()};
 $('mnew').onclick=()=>{Snd.tap();wipe();hangar()};$('mold').onclick=()=>{Snd.tap();carry();save();hangar()};
 /* el vuelo en marcha se apunta cada 2 s y al salir: si el móvil cierra el navegador de golpe, no se pierde */
 let holdT=0;function hold(){S.pending=G.coins+bonus();S.pt=G.t;S.pa=G.top;keep()}
-function away(){if(G.mode==='fly'){pause(true);hold()}const x=Snd.ctx;if(x)x.suspend().catch(()=>{})}
-document.addEventListener('visibilitychange',()=>document.hidden?away():Snd.ctx&&Snd.open());addEventListener('pagehide',away);
+function away(){if(G.mode==='fly'){pause(true);hold()}if(enl&&enlD)enlSube(1);const x=Snd.ctx;if(x)x.suspend().catch(()=>{})}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)away();else{Snd.ctx&&Snd.open();enlBaja()}});addEventListener('pagehide',away);
 
 /* ==================== arranque ==================== */
 let newSz=0,maxD=2;Q=STEPS[lvQ][1];
@@ -4136,7 +4179,7 @@ function frame(t){requestAnimationFrame(frame);beat(t-lastR);lastR=t;const fl=G.
   crewH=Math.max(0,crewH-dt*1.700);if(shut('crew')||newSz){draw();newSz=0}preview(dt)}
 requestAnimationFrame(frame);
 if(document.fonts)document.fonts.ready.then(()=>place());
-cloud();
+cloud();enlHay().then(()=>{enlBaja();enlLee()});
 }
 </script>
 <style>/* Rumbo: tipografía dibujada para este juego, en dos pesos */
