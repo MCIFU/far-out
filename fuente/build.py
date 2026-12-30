@@ -1,0 +1,7 @@
+import base64
+css=''.join(f'@font-face{{font-family:"Rumbo";font-weight:{w};font-display:block;src:url(data:font/woff2;base64,{base64.b64encode(open("font/"+p,"rb").read()).decode()}) format("woff2")}}\n' for w,p in [("100 500","rumbo-texto.woff2"),("600 900","rumbo.woff2")])
+s=open('src.html').read().replace('/*LAND*/',open('land2.txt').read()).replace('<!--FONTS-->','<style>/* Rumbo: tipografía dibujada para este juego, en dos pesos */\n'+css+'</style>')
+open('test.html','w',newline='\n').write(s.replace('/*TEST*/','window.E_=q=>eval(q);window.T_={G,LOCK,person,crewSheet,ponte,LIB,libOf,premios,COL,PAT,nebWorld,get c(){return c},begin,codeOut,codeIn,get cloudSt(){return cloudSt},ORDER,pos,maxL,MJ,elige,cartas,fx,fxCalc,ROUTE,encounters,pend,sandbox,mapSheet,PLN,pl,planet,bodyPic,BODY,ww:0,titleOn,get labI(){return labI},set labI(v){labI=v},step,launch,hangar,buy,confetti,debris,setQ:q=>Q=q,build,cost,km,kmTxt,vz,T,save,finish,place,shop,hud,draw,Snd,bestD,say,SHIPS,CATS,pieces,vmax,shipR,thumb,DRAW,drawShip,sprites,get real(){return real},get WX(){return WX},set WX(v){WX=v},SUC,EVN,SEC,newWx,wxTxt,evPlan,LAB,chal,daily,evDanger,note,missTxt,misNow,slot,MIS,newMis,newSet,trick,BOSS,BK,ATK,HND,TRK,chest,chestOpen,ficha,rank,RANK,FACE,WAKE,stats,book,Snd,dkey,get S(){return S},set S(v){S=v},PW,WORLDS,zoneAt};'))
+import os; os.makedirs('out',exist_ok=True)
+open('out/index.html','w',newline='\n').write(s.replace('/*TEST*/\n',''))
+print(len(s))

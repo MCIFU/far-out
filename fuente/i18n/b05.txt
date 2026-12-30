@@ -1,0 +1,365 @@
+1400|Engines stopped. Find a lake.|Motores parados. Procure um lago.|Moteurs arrêtés. Il faut trouver un lac.|Motoren aus. Such dir einen See.|Motori fermi. Bisogna cercare un lago.
+1401|Out of petrol. Down it comes, whistling.|Acabou a gasolina. Desce assobiando.|Plus d'essence. Il descend en sifflant.|Kein Benzin mehr. Pfeifend geht es runter.|Finita la benzina. Scende fischiettando.
+1402|Engine off and nose down.|Motor parado e nariz para baixo.|Moteur arrêté, nez vers le bas.|Motor aus, Nase nach unten.|Motore fermo e muso in giù.
+1403|The jets have gone quiet.|As turbinas se calaram.|Les réacteurs se sont tus.|Die Triebwerke schweigen.|I reattori tacciono.
+1404|Without kerosene it glides like a sheet of paper.|Sem querosene, plana como um papel.|Sans kérosène, il plane comme une feuille.|Ohne Kerosin gleitet er wie ein Blatt Papier.|Senza cherosene plana come un foglio di carta.
+1405|Complete coin trails in a row: the streak goes up to ×5.|Complete caminhos de moedas seguidos: a sequência chega a ×5.|Complète des chemins de pièces à la suite : la série monte à ×5.|Schaffe Münzreihen hintereinander: Die Serie geht bis ×5.|Completa sentieri di monete di fila: la serie arriva a ×5.
+1406|The turbo smashes whatever you touch and repairs two hits.|O turbo quebra o que você tocar e conserta duas batidas.|Le turbo casse ce que tu touches et répare deux chocs.|Der Turbo zerbricht, was du berührst, und repariert zwei Treffer.|Il turbo rompe ciò che tocchi e ripara due colpi.
+1407|Skim an obstacle without touching it and you earn coins.|Passe raspando em um obstáculo sem tocar e ganhe moedas.|Frôle un obstacle sans le toucher et tu gagnes des pièces.|Streife ein Hindernis, ohne es zu berühren, und du bekommst Münzen.|Sfiora un ostacolo senza toccarlo e guadagni monete.
+1408|The red sign shows where something fast is coming from.|O aviso vermelho mostra por onde vem algo rápido.|Le signal rouge montre par où arrive quelque chose de rapide.|Das rote Zeichen zeigt, wo etwas Schnelles kommt.|Il segnale rosso indica da dove arriva qualcosa di veloce.
+1409|Big coins are worth eight.|As moedas grandes valem por oito.|Les grosses pièces en valent huit.|Große Münzen zählen achtfach.|Le monete grandi valgono per otto.
+1410|If the engine dies, a fuel can in time starts it again.|Se o motor apagar, um galão a tempo liga de novo.|Si le moteur s'éteint, un bidon à temps le rallume.|Geht der Motor aus, startet ihn ein Kanister zur rechten Zeit wieder.|Se il motore si spegne, una tanica in tempo lo riaccende.
+1411|All 20 parts of a ship unlock the next one.|As 20 peças de uma nave abrem a próxima.|Les 20 pièces d'un engin débloquent le suivant.|Alle 20 Teile eines Schiffs schalten das nächste frei.|I 20 pezzi di una nave sbloccano la successiva.
+1412|The fifth part of each kind lets you pick a speciality.|A quinta peça de cada tipo deixa você escolher uma especialidade.|La cinquième pièce de chaque type te donne une spécialité au choix.|Beim fünften Teil jeder Art wählst du eine Spezialität.|Il quinto pezzo di ogni tipo ti fa scegliere una specialità.
+1413|Every ship you finish leaves you a legacy. The short-lived ones are the strongest.|Cada nave que você termina deixa uma herança. As que duram pouco são as mais fortes.|Chaque engin terminé te laisse un héritage. Les plus courts sont les plus forts.|Jedes fertige Schiff hinterlässt dir ein Erbe. Die kurzlebigen sind die stärksten.|Ogni nave che finisci ti lascia un'eredità. Quelle brevi sono le più forti.
+1414|With three magnet parts, fuel cans and power-ups come to you too.|Com três peças de ímã, os galões e as ajudas também vêm sozinhos.|Avec trois pièces d'aimant, les bidons et les bonus viennent aussi tout seuls.|Mit drei Magnetteilen kommen auch Kanister und Hilfen von selbst.|Con tre pezzi di magnete, anche taniche e aiuti arrivano da soli.
+1415|Tap your pilot's face to swap pilots, paint the ship or add a trail.|Toque no rosto do piloto para trocá-lo, pintar a nave ou pôr um rastro.|Touche le visage de ton pilote pour le changer, peindre l'engin ou choisir une traînée.|Tippe auf dein Pilotengesicht: Pilot wechseln, Schiff bemalen, Spur wählen.|Tocca la faccia del pilota per cambiarlo, colorare la nave o metterle una scia.
+1416|The first time you beat a boss you get a pattern for the ship.|Cada chefe vencido pela primeira vez dá um desenho para a nave.|Chaque boss battu pour la première fois te donne un motif pour l'engin.|Jeder zum ersten Mal besiegte Boss schenkt dir ein Muster fürs Schiff.|Ogni boss battuto per la prima volta ti dà un disegno per la nave.
+1418|A parcel survives one hit. Not two.|Um pacote aguenta uma batida. Duas, não.|Un colis supporte un choc. Pas deux.|Ein Paket übersteht einen Treffer. Zwei nicht.|Un pacco regge un colpo. Due no.
+1419|If the ship stops climbing it needs more engine… or it's time to replace it.|Se a nave parar de subir, falta motor… ou já é hora de trocar.|Si l'engin ne monte plus, il lui faut du moteur… ou un remplaçant.|Steigt das Schiff nicht mehr, fehlt Schub … oder es ist Zeit für ein neues.|Se la nave smette di salire, le manca motore… o è ora di cambiarla.
+1420|Currents push you sideways. Thermals lift you for free.|As correntes empurram para os lados. As térmicas sobem você de graça.|Les courants poussent sur les côtés. Les thermiques te font monter gratis.|Strömungen schieben zur Seite. Thermik hebt dich gratis.|Le correnti spingono di lato. Le termiche ti sollevano gratis.
+1421|Each hit rips off a part. The turbo gives it back.|Cada batida arranca uma peça. O turbo devolve.|Chaque choc t'arrache une pièce. Le turbo te les rend.|Jeder Treffer reißt ein Teil ab. Der Turbo gibt es zurück.|Ogni colpo ti stacca un pezzo. Il turbo te lo ridà.
+1422|These days a sleigh goes by dropping presents. It flies low.|Nestes dias passa um trenó soltando presentes. Voa baixo.|Ces jours-ci, un traîneau passe en lâchant des cadeaux. Il vole bas.|Dieser Tage fliegt ein Schlitten vorbei und wirft Geschenke ab. Er fliegt tief.|In questi giorni passa una slitta che lancia regali. Vola bassa.
+1423|This is where tomorrow's weather is made|Aqui se fabrica o tempo de amanhã|C'est ici qu'on fabrique la météo de demain|Hier wird das Wetter von morgen gemacht|Qui si fabbrica il tempo di domani
+1424|No clouds up here, just ozone|Acima já não há nuvens, só ozônio|Au-dessus, plus de nuages, que de l'ozone|Hier oben keine Wolken mehr, nur Ozon|Sopra non ci sono più nuvole, solo ozono
+1425|By day, the sky turns black|De dia, o céu fica preto|En plein jour, le ciel devient noir|Am helllichten Tag wird der Himmel schwarz|Di giorno, il cielo diventa nero
+1426|Here you fall non-stop and never reach the ground|Aqui você cai sem parar e nunca chega ao chão|Ici, tu tombes sans fin et n'atteins jamais le sol|Hier fällst du pausenlos und kommst nie unten an|Qui cadi senza sosta e non arrivi mai a terra
+1427|Apollo 11 took three days to do it|A Apollo 11 levou três dias para fazer isso|Apollo 11 a mis trois jours|Apollo 11 brauchte dafür drei Tage|L'Apollo 11 ci mise tre giorni
+1428|All of it now fits behind your thumb|Já cabe inteira atrás do seu polegar|Elle tient tout entière derrière ton pouce|Sie passt schon ganz hinter deinen Daumen|Ormai sta tutta dietro il tuo pollice
+1429|A few atoms per cubic centimetre|Uns poucos átomos por centímetro cúbico|Quelques atomes par centimètre cube|Ein paar Atome pro Kubikzentimeter|Pochi atomi per centimetro cubo
+1430|Nobody has come this far|Até aqui ninguém chegou|Personne n'est venu jusqu'ici|So weit war noch niemand|Fin qui non è arrivato nessuno
+1431|A real trip takes about seven months|Uma viagem de verdade dura uns sete meses|Un vrai voyage dure environ sept mois|Eine echte Reise dauert rund sieben Monate|Un viaggio vero dura circa sette mesi
+1432|Sunsets are blue there|Lá os entardeceres são azuis|Là-bas, les couchers de soleil sont bleus|Dort sind die Sonnenuntergänge blau|Lì i tramonti sono blu
+1433|Cloth, fire and a basket. No engine, no noise: up there all you hear is the burner.|Pano, fogo e um cesto. Sem motor e sem barulho: lá em cima só se ouve o maçarico.|De la toile, du feu et un panier. Ni moteur ni bruit : là-haut, on n'entend que le brûleur.|Stoff, Feuer und ein Korb. Kein Motor, kein Lärm: Oben hört man nur den Brenner.|Tela, fuoco e un cesto. Niente motore né rumore: lassù si sente solo il bruciatore.
+1434|A pocket zeppelin. It's heavy, it's tough and it's in no hurry at all.|Um zepelim de bolso. Pesa, aguenta e não tem pressa nenhuma.|Un zeppelin de poche. Lourd, solide et pas pressé du tout.|Ein Zeppelin im Taschenformat. Schwer, zäh und nie in Eile.|Uno zeppelin tascabile. Pesa, resiste e non ha nessuna fretta.
+1435|A barrel, two extinguishers and lots of faith. It shoots up and runs out just as fast.|Um tambor, dois extintores e muita fé. Sobe como um tiro e acaba igualmente rápido.|Un bidon, deux extincteurs et beaucoup de foi. Elle file vers le haut et s'épuise aussi vite.|Ein Fass, zwei Feuerlöscher und viel Vertrauen. Schießt hoch und ist genauso schnell leer.|Un bidone, due estintori e molta fede. Sale come un proiettile e finisce altrettanto in fretta.
+1436|A proper rocket, with stages. It climbs to where the satellites are.|Um foguete de verdade, por estágios. Sobe até onde estão os satélites.|Une vraie fusée, à étages. Elle monte jusqu'aux satellites.|Eine echte Rakete mit Stufen. Steigt bis zu den Satelliten.|Un razzo vero, a stadi. Sale fin dove stanno i satelliti.
+1437|A manta ray that swims in the void. It slips through any gap.|Uma arraia que nada no vácuo. Passa por qualquer fresta.|Une raie manta qui nage dans le vide. Elle se glisse partout.|Ein Manta, der durchs Nichts schwimmt. Schlüpft durch jede Lücke.|Una manta che nuota nel vuoto. Si infila in ogni varco.
+1438|Built for one thing only: getting to Mars.|Feita para uma coisa só: chegar a Marte.|Conçu pour une seule chose : aller sur Mars.|Für eine einzige Sache gebaut: zum Mars zu kommen.|Fatta per una cosa sola: arrivare su Marte.
+1439|A chair, a rotor and very little sense. It turns where it likes.|Uma cadeira, um rotor e muito pouco juízo. Vira onde quer.|Une chaise, un rotor et très peu de bon sens. Il tourne où il veut.|Ein Stuhl, ein Rotor und sehr wenig Verstand. Dreht, wo er will.|Una sedia, un rotore e pochissimo giudizio. Gira dove vuole.
+1440|Two wings, in case one fails. It builds up speed and keeps it.|Duas asas, caso uma falhe. Pega velocidade e não solta.|Deux ailes, au cas où l'une lâche. Il prend de la vitesse et la garde.|Zwei Flügelpaare, falls eins ausfällt. Gewinnt Tempo und behält es.|Due ali, nel caso una ceda. Prende velocità e non la molla.
+1441|Half plane, half rocket. It brushes space without ruffling its hair.|Metade avião, metade foguete. Roça o espaço sem despentear.|Moitié avion, moitié fusée. Il frôle l'espace sans se décoiffer.|Halb Flugzeug, halb Rakete. Streift den Weltraum, ohne die Frisur zu ruinieren.|Metà aereo, metà razzo. Sfiora lo spazio senza spettinarsi.
+1442|It uses no engine: sunlight pushes it along.|Não gasta motor: a luz do Sol a empurra.|Pas de moteur : c'est la lumière du Soleil qui la pousse.|Braucht keinen Motor: Das Sonnenlicht schiebt es an.|Non consuma motore: la spinge la luce del Sole.
+1443|A small sun inside the hull. For the planets at the far end.|Um pequeno sol dentro do casco. Para os planetas do fundo.|Un petit soleil dans la coque. Pour les planètes du fond.|Eine kleine Sonne im Rumpf. Für die Planeten ganz hinten.|Un piccolo sole dentro lo scafo. Per i pianeti in fondo.
+1444|It doesn't travel through space: it folds it.|Não viaja pelo espaço: dobra o espaço.|Il ne traverse pas l'espace : il le plie.|Reist nicht durch den Raum: Es faltet ihn.|Non viaggia nello spazio: lo piega.
+1445|A canopy, a seat and a fan on your back. Now you're really steering.|Uma vela, uma cadeira e um ventilador nas costas. Agora sim quem dirige é você.|Une voile, une sellette et un ventilateur dans le dos. Cette fois, c'est toi qui diriges.|Ein Schirm, ein Sitz und ein Ventilator im Rücken. Jetzt lenkst du wirklich selbst.|Una vela, un sedile e un ventilatore sulla schiena. Adesso sì che guidi tu.
+1446|A fighter from the fifties. Faster than everything before it put together.|Um caça dos anos cinquenta. Corre mais que tudo o que veio antes junto.|Un chasseur des années cinquante. Plus rapide que tous les précédents réunis.|Ein Jäger aus den Fünfzigern. Schneller als alles davor zusammen.|Un caccia degli anni Cinquanta. Corre più di tutto ciò che è venuto prima.
+1447|A huge tank, two boosters and a hold for your sandwiches. This one does reach the Moon.|Um tanque enorme, dois propulsores e um porão para o lanche. Com este se chega à Lua.|Un énorme réservoir, deux boosters et une soute pour le goûter. Avec elle, on va sur la Lune.|Ein riesiger Tank, zwei Booster und Platz für die Brotzeit. Damit kommt man wirklich zum Mond.|Un serbatoio enorme, due booster e una stiva per la merenda. Con questa si arriva sulla Luna.
+1448|Built to haul entire stations. A real reactor, hot horns and all.|Feito para rebocar estações inteiras. Um reator de verdade, com chifres quentes.|Conçu pour tirer des stations entières. Un vrai réacteur, avec ses cornes brûlantes.|Gebaut, um ganze Stationen zu schleppen. Ein echter Reaktor mit heißen Hörnern.|Fatto per trainare stazioni intere. Un reattore vero, con le corna roventi.
+1449|No engines: it swims through the void in beats. The deeper it goes, the brighter it glows.|Sem motores: nada pelo vácuo em pulsos. Quanto mais fundo vai, mais brilha.|Pas de moteur : elle nage dans le vide par pulsations. Plus elle va loin, plus elle brille.|Ohne Motor: Sie pulsiert durchs Nichts. Je tiefer sie kommt, desto heller leuchtet sie.|Niente motori: nuota nel vuoto a battiti. Più va a fondo, più brilla.
+1450|A mother-of-pearl hull, wings of light and a star in its chest. Nothing lovelier has been built.|Casco de madrepérola, asas de luz e uma estrela no peito. Nunca se construiu nada mais bonito.|Une coque de nacre, des ailes de lumière et une étoile dans la poitrine. On n'a rien construit de plus beau.|Ein Rumpf aus Perlmutt, Flügel aus Licht und ein Stern in der Brust. Etwas Schöneres wurde nie gebaut.|Scafo di madreperla, ali di luce e una stella nel petto. Non si è mai costruito niente di più bello.
+1451|Your armchair, a bunch of balloons and no plan for getting down. Someone really did it.|Sua poltrona, um cacho de balões e nenhum plano para descer. Alguém fez isso de verdade.|Ton fauteuil, une grappe de ballons et aucun plan pour redescendre. Quelqu'un l'a vraiment fait.|Dein Sessel, ein Bündel Ballons und kein Plan für den Rückweg. Das hat wirklich mal jemand gemacht.|La tua poltrona, un grappolo di palloncini e nessun piano per scendere. Qualcuno l'ha fatto davvero.
+1452|The ship is you. Tiny and lightning fast, but it drinks fuel like a lorry.|A nave é você. Minúscula e rapidíssima, mas bebe combustível como um caminhão.|L'engin, c'est toi. Minuscule et ultrarapide, mais il boit comme un camion.|Das Schiff bist du. Winzig und blitzschnell, säuft aber wie ein Laster.|La nave sei tu. Minuscola e velocissima, ma beve carburante come un camion.
+1453|You found it in the desert with the keys in. It switches sides mid-air without braking.|Você o encontrou no deserto com as chaves no contato. Muda de lado no ar, sem frear.|Tu l'as trouvée dans le désert, clés sur le contact. Elle change de côté en l'air, sans freiner.|Du hast sie in der Wüste gefunden, der Schlüssel steckte. Wechselt in der Luft die Seite, ohne zu bremsen.|L'hai trovato nel deserto con le chiavi inserite. Cambia lato in aria, senza frenare.
+1454|It lands in any meadow and takes off from any other. For going your own way.|Pousa em qualquer pasto e decola de qualquer outro. Para andar por conta própria.|Il se pose dans n'importe quel pré et redécolle d'un autre. Pour voler libre.|Landet auf jeder Wiese und startet von jeder anderen. Für alle, die ihr eigenes Ding machen.|Atterra in qualsiasi prato e decolla da qualsiasi altro. Per andare per conto proprio.
+1455|Half plane, half boat. It carries everything, even a fishing rod.|Metade avião, metade barco. Leva de tudo, até vara de pescar.|Moitié avion, moitié bateau. Il y a de tout à bord, même une canne à pêche.|Halb Flugzeug, halb Boot. Hat alles dabei, sogar eine Angel.|Metà aereo, metà barca. Porta di tutto, anche la canna da pesca.
+1456|A huge engine with wings. Paint teeth on it and it flies angrier.|Um motor enorme com asas. Se pintar dentes, voa mais bravo.|Un énorme moteur avec des ailes. Avec des dents peintes, il vole plus fâché.|Ein riesiger Motor mit Flügeln. Mit Zähnen fliegt er wütender.|Un motore enorme con le ali. Se gli metti i denti, vola più arrabbiato.
+1457|It crosses an ocean in the time it takes to have lunch. It flies above the clouds.|Cruza um oceano no tempo de um almoço. Voa mais alto que as nuvens.|Il traverse un océan le temps d'un déjeuner. Il vole au-dessus des nuages.|Überquert einen Ozean während deines Mittagessens. Fliegt höher als die Wolken.|Attraversa un oceano nel tempo di un pranzo. Vola più in alto delle nuvole.
+1458|Slide your finger sideways to move|Deslize o dedo para os lados para se mover|Glisse le doigt sur les côtés pour bouger|Wisch zur Seite, um dich zu bewegen|Scorri il dito di lato per muoverti
+1459|Follow the coin trails|Siga os caminhos de moedas|Suis les chemins de pièces|Folge den Münzspuren|Segui i sentieri di monete
+1460|Get close without touching: that earns coins too|Chegue perto sem tocar: também dá moedas|Approche sans toucher : ça rapporte aussi des pièces|Nah ran, ohne zu berühren: Auch das bringt Münzen|Avvicinati senza toccare: anche così guadagni monete
+1461|Close one!|Por pouco!|De justesse !|Knapp!|Per un pelo!
+1462|Skimmed it!|Raspando!|Frôlé !|Gestreift!|Sfiorato!
+1463|Phew!|Ufa!|Ouf !|Puh!|Uff!
+1464|Rows|Filas|Rangées|Reihen|File
+1465|Complete a row of coins|Complete uma fila de moedas|Complète une rangée de pièces|Schaffe eine Münzreihe|Completa una fila di monete
+1466|Complete {0} rows of coins in one flight|Complete {0} filas de moedas em um voo|Complète {0} rangées de pièces en un vol|Schaffe {0} Münzreihen in einem Flug|Completa {0} file di monete in un volo
+1467|Near misses|Raspando|Frôlements|Gestreift|Sfiorati
+1468|Skim past {0} things in one flight|Passe raspando em {0} coisas em um voo|Frôle {0} choses en un vol|Streife {0} Dinge in einem Flug|Sfiora {0} cose in un volo
+1469|Streak|Sequência|Série|Serie|Serie
+1470|Get a ×{0} streak|Consiga uma sequência ×{0}|Obtiens une série ×{0}|Schaffe eine Serie von ×{0}|Fai una serie ×{0}
+1471|Big coins|Moedas grandes|Grosses pièces|Große Münzen|Monete grandi
+1472|Collect {0} big coins|Pegue {0} moedas grandes|Ramasse {0} grosses pièces|Sammle {0} große Münzen|Raccogli {0} monete grandi
+1473|Fly for {0} seconds without a hit|Voe {0} segundos sem uma batida|Vole {0} secondes sans un choc|Flieg {0} Sekunden ohne Treffer|Vola {0} secondi senza un colpo
+1474|With the turbo|Com o turbo|Avec le turbo|Mit Turbo|Col turbo
+1475|Smash {0} things with the turbo|Quebre {0} coisas com o turbo|Casse {0} choses avec le turbo|Zerbrich {0} Dinge mit dem Turbo|Rompi {0} cose col turbo
+1476|Grab {0} fuel cans|Pegue {0} galões|Ramasse {0} bidons|Schnapp dir {0} Kanister|Prendi {0} taniche
+1477|Earn {0} coins in one flight|Ganhe {0} moedas em um voo|Gagne {0} pièces en un vol|Verdiene {0} Münzen in einem Flug|Guadagna {0} monete in un volo
+1478|Make {0} flights|Faça {0} voos|Fais {0} vols|Mach {0} Flüge|Fai {0} voli
+1479|Fit a part on the ship|Monte uma peça na nave|Monte une pièce sur l'engin|Bau ein Teil ins Schiff ein|Monta un pezzo sulla nave
+1480|Fit {0} parts on the ship|Monte {0} peças na nave|Monte {0} pièces sur l'engin|Bau {0} Teile ins Schiff ein|Monta {0} pezzi sulla nave
+1481|Reach a new place in the notebook|Chegue a um lugar novo do caderno|Atteins un nouveau lieu du carnet|Erreiche einen neuen Ort im Notizbuch|Raggiungi un luogo nuovo del taccuino
+1482|Cross a solar storm without a hit|Cruze uma tempestade solar sem uma batida|Traverse une tempête solaire sans un choc|Durchquere einen Sonnensturm ohne Treffer|Attraversa una tempesta solare senza un colpo
+1483|Dodges|Desvios|Esquives|Ausgewichen|Schivate
+1485|Turbos|Turbos|Turbos|Turbos|Turbo
+1486|Grab a turbo|Pegue um turbo|Ramasse un turbo|Schnapp dir einen Turbo|Prendi un turbo
+1487|Grab {0} turbos|Pegue {0} turbos|Ramasse {0} turbos|Schnapp dir {0} Turbos|Prendi {0} turbo
+1488|Climb to {0}|Suba até {0}|Monte à {0}|Steig bis: {0s}|Sali fin qui: {0s}
+1489|Climb to {0} without a hit|Suba até {0} sem uma batida|Monte à {0} sans un choc|Steig ohne Treffer bis: {0s}|Sali senza un colpo fin qui: {0s}
+1490|Bosses|Chefes|Boss|Bosse|Boss
+1491|Beat a boss|Vença um chefe|Bats un boss|Besiege einen Boss|Batti un boss
+1492|Beat {0} bosses|Vença {0} chefes|Bats {0} boss|Besiege {0} Bosse|Batti {0} boss
+1493|Attacks dodged|Ataques desviados|Attaques esquivées|Angriffe ausgewichen|Attacchi schivati
+1494|Dodge {0} boss attacks|Desvie de {0} ataques de chefes|Esquive {0} attaques de boss|Weiche {0} Bossangriffen aus|Schiva {0} attacchi dei boss
+1495|Coins|Moedas|Pièces|Münzen|Monete
+1496|Collect {0} loose coins|Pegue {0} moedas soltas|Ramasse {0} pièces isolées|Sammle {0} einzelne Münzen|Raccogli {0} monete sciolte
+1497|Beat your last flight|Supere seu último voo|Dépasse ton dernier vol|Übertriff deinen letzten Flug|Supera il tuo ultimo volo
+1498|Take a photo: {0s}|Tire uma foto: {0s}|Prends une photo : {0s}|Mach ein Foto: {0s}|Scatta una foto: {0s}
+1499|Samples|Amostras|Échantillons|Proben|Campioni
+1500|Collect {0} samples|Colete {0} amostras|Récolte {0} échantillons|Sammle {0} Proben|Raccogli {0} campioni
+1501|Deliver a parcel: {0s}|Leve um pacote: {0s}|Livre un colis : {0s}|Bring ein Paket: {0s}|Porta un pacco: {0s}
+1502|Power-ups|Ajudas|Bonus|Hilfen|Aiuti
+1503|Grab {0} power-ups: magnet, shield or ×2|Pegue {0} ajudas: ímã, escudo ou ×2|Ramasse {0} bonus : aimant, bouclier ou ×2|Schnapp dir {0} Hilfen: Magnet, Schild oder ×2|Prendi {0} aiuti: magnete, scudo o ×2
+1504|a Concorde|um Concorde|un Concorde|eine Concorde|un Concorde
+1505|the record balloon|o balão do recorde|le ballon du record|der Rekordballon|il pallone del record
+1506|Baumgartner's jump|o salto de Baumgartner|le saut de Baumgartner|der Baumgartner-Sprung|il salto di Baumgartner
+1507|a GPS satellite|um satélite GPS|un satellite GPS|ein GPS-Satellit|un satellite GPS
+1508|a TV satellite|um satélite de TV|un satellite télé|ein Fernsehsatellit|un satellite della TV
+1509|Half a row sounds out of tune.|Uma fila pela metade soa desafinada.|Une rangée à moitié, ça sonne faux.|Eine halbe Reihe klingt schief.|Una fila a metà suona stonata.
+1510|The closer, the better.|Quanto mais perto, melhor.|Plus c'est près, mieux c'est.|Je näher, desto besser.|Più vicino è, meglio è.
+1511|Don't let the music stop.|Que a música não pare.|Que la musique ne s'arrête pas.|Die Musik darf nicht aufhören.|Che la musica non si fermi.
+1512|I'll take the fat ones.|As gordas são minhas.|Les grosses sont pour moi.|Die dicken gehören mir.|Quelle grosse sono mie.
+1513|Not a single dent, please.|Sem um amassado, por favor.|Sans une bosse, s'il te plaît.|Ohne eine Beule, bitte.|Senza un'ammaccatura, per favore.
+1514|Endurance test. The test is you.|Teste de resistência. O teste é você.|Test de résistance. Le test, c'est toi.|Belastungstest. Getestet wirst du.|Prova di resistenza. La prova sei tu.
+1515|The workshop needs a bit of everything.|Na oficina faz falta de tudo.|À l'atelier, on a besoin de tout.|In der Werkstatt fehlt es an allem.|In officina serve di tutto.
+1516|Grass doesn't pay for itself.|O pasto não se paga sozinho.|L'herbe ne se paie pas toute seule.|Das Gras bezahlt sich nicht von selbst.|L'erba non si paga da sola.
+1517|You learn to fly by flying.|A voar se aprende voando.|C'est en volant qu'on apprend à voler.|Fliegen lernt man beim Fliegen.|A volare si impara volando.
+1518|That ship is begging for a new part.|Essa nave está me pedindo uma peça.|Cet engin me réclame une pièce.|Dieses Schiff bettelt um ein neues Teil.|Quella nave mi sta chiedendo un pezzo.
+1519|There's a blank spot there on my map.|No meu mapa ali tem um buraco.|Il y a un blanc à cet endroit sur ma carte.|Auf meiner Karte ist da eine Lücke.|Sulla mia mappa lì c'è un buco.
+1520|It's my brother-in-law. Give it all you've got.|É meu cunhado. Pode caprichar.|C'est mon beau-frère. Vas-y franchement.|Das ist mein Schwager. Gib alles.|È mio cognato. Dacci dentro.
+1521|I need data. And I need you back.|Preciso de dados. E que você volte.|J'ai besoin de données. Et que tu reviennes.|Ich brauche Daten. Und dich zurück.|Mi servono dati. E che torni.
+1522|No stunts, no applause.|Sem acrobacias não há aplausos.|Pas d'acrobaties, pas d'applaudissements.|Ohne Kunststücke kein Applaus.|Senza acrobazie niente applausi.
+1523|I want to know what you can see from there.|Quero saber o que se vê dali.|Je veux savoir ce qu'on voit de là-haut.|Ich will wissen, was man von dort sieht.|Voglio sapere cosa si vede da lì.
+1524|Clean and first time, cadet.|Limpo e de primeira, cadete.|Propre et du premier coup, cadet.|Sauber und auf Anhieb, Kadett.|Pulito e al primo colpo, cadetto.
+1525|Somebody has to do it, cadet.|Alguém tem que fazer, cadete.|Il faut bien que quelqu'un le fasse, cadet.|Irgendwer muss es tun, Kadett.|Qualcuno deve farlo, cadetto.
+1526|Relax, their aim is terrible.|Calma, eles miram muito mal.|Du calme, ils visent très mal.|Keine Sorge, die zielen miserabel.|Tranquillo, mirano malissimo.
+1527|Coin by coin you buy a meadow.|De moeda em moeda se compra um pasto.|Pièce après pièce, on s'achète un pré.|Münze für Münze kauft man eine Wiese.|Moneta dopo moneta si compra un prato.
+1528|You only ever compete with yourself.|Só se compete consigo mesmo.|On ne se mesure qu'à soi-même.|Man tritt nur gegen sich selbst an.|Si gareggia solo con sé stessi.
+1529|It soaked my bagpipes. It's personal.|Molhou minha gaita. É pessoal.|Il a mouillé ma cornemuse. C'est personnel.|Sie hat meinen Dudelsack nass gemacht. Das ist persönlich.|Mi ha bagnato la cornamusa. È una questione personale.
+1530|For the album. Keep it centred.|Para o álbum. Que saia centralizada.|Pour l'album. Bien centrée, hein.|Fürs Album. Schön mittig, bitte.|Per l'album. Che venga centrata.
+1531|It's for the lab. Don't taste it.|É para o laboratório. Não prove.|C'est pour le labo. N'y goûte pas.|Ist fürs Labor. Nicht probieren.|È per il laboratorio. Non assaggiarlo.
+1532|Fragile. Don't shake it, don't bump it.|Frágil. Não agite nem bata.|Fragile. Ne pas secouer, ne pas cogner.|Zerbrechlich. Nicht schütteln, nicht stoßen.|Fragile. Non agitare, non urtare.
+1533|Try them out, see if they hold.|Teste, para ver se aguentam.|Essaie-les, voir si ça tient.|Teste sie, mal sehen, ob sie halten.|Provali, vediamo se reggono.
+1534|Rookie|Novato|Débutant|Neuling|Novellino
+1535|Apprentice|Aprendiz|Apprenti|Lehrling|Apprendista
+1536|5% more coins|5% mais moedas|5 % de pièces en plus|5 % mehr Münzen|5% di monete in più
+1537|Pilot|Piloto|Pilote|Pilot|Pilota
+1538|Shield at take-off: absorbs the first hit|Escudo na decolagem: aguenta a primeira batida|Bouclier au décollage : encaisse le premier choc|Schild beim Start: fängt den ersten Treffer ab|Scudo al decollo: regge il primo colpo
+1539|Veteran|Veterano|Vétéran|Veteran|Veterano
+1540|The magnet reaches 20% further|O ímã alcança 20% mais longe|L'aimant porte 20 % plus loin|Der Magnet reicht 20 % weiter|Il magnete arriva il 20% più lontano
+1541|Captain|Capitão|Capitaine|Kapitän|Capitano
+1542|Stunts recharge 25% sooner|As acrobacias recarregam 25% antes|Les acrobaties se rechargent 25 % plus vite|Kunststücke laden 25 % schneller|Le acrobazie si ricaricano il 25% prima
+1543|Commander|Comandante|Commandant|Kommandant|Comandante
+1544|Turbos last one second longer|Os turbos duram um segundo a mais|Les turbos durent une seconde de plus|Turbos halten eine Sekunde länger|I turbo durano un secondo in più
+1545|Legend|Lenda|Légende|Legende|Leggenda
+1546|You take one more hit|Você aguenta mais uma batida|Tu encaisses un choc de plus|Du hältst einen Treffer mehr aus|Resisti a un colpo in più
+1547|Easy|Fácil|Facile|Leicht|Facile
+1548|Normal|Normal|Normal|Normal|Normale
+1549|Hard|Difícil|Difficile|Schwer|Difficile
+1550|Set complete! There's a chest waiting|Rodada completa! Um baú espera por você|Série terminée ! Un coffre t'attend|Runde geschafft! Eine Truhe wartet|Serie completa! Ti aspetta un forziere
+1551|Errand done|Tarefa cumprida|Mission accomplie|Auftrag erledigt|Incarico completato
+1552|{0}: {1} of {2}|=|{0} : {1} sur {2}|{0}: {1} von {2}|{0}: {1} di {2}
+1553|Done|Feito|Fait|Erledigt|Fatto
+1554|Set {0} complete|Rodada {0} completa|Série {0} terminée|Runde {0} geschafft|Serie {0} completata
+1555|Tap the chest to open it|Toque no baú para abrir|Touche le coffre pour l'ouvrir|Tippe auf die Truhe, um sie zu öffnen|Tocca il forziere per aprirlo
+1556|New rank|Nova patente|Nouveau grade|Neuer Rang|Nuovo grado
+1557|to|para|pour|bis|per
+1558|1 set to go|Falta 1 rodada|Encore 1 série|Noch 1 Runde|Manca 1 serie
+1559|{0} sets to go|Faltam {0} rodadas|Encore {0} séries|Noch {0} Runden|Mancano {0} serie
+1560|One hit and out|Uma batida e fora|Un choc et c'est fini|Ein Treffer und raus|Un colpo e fuori
+1562|Full throttle|A toda velocidade|À fond|Vollgas|A tutto gas
+1563|You go 30% faster.|Você vai 30% mais rápido.|Tu vas 30 % plus vite.|Du bist 30 % schneller.|Vai il 30% più veloce.
+1564|You only see what your light reaches.|Você só vê o que o seu farol ilumina.|Tu ne vois que ce qu'éclaire ton phare.|Du siehst nur, was dein Licht beleuchtet.|Vedi solo ciò che illumina il tuo faro.
+1565|Reversed controls|Controles invertidos|Commandes inversées|Verkehrte Steuerung|Comandi al contrario
+1566|Left is right and right is left.|Esquerda é direita e direita é esquerda.|La gauche est à droite et la droite à gauche.|Links ist rechts und rechts ist links.|Sinistra è destra e destra è sinistra.
+1567|Rock shower|Chuva de rochas|Pluie de roches|Felsregen|Pioggia di rocce
+1568|Everything falls from above, and fast.|Tudo cai de cima, e cai rápido.|Tout tombe d'en haut, et vite.|Alles kommt von oben, und zwar schnell.|Tutto cade dall'alto, e in fretta.
+1571|Bronze|Bronze|Bronze|Bronze|Bronzo
+1572|Silver|Prata|Argent|Silber|Argento
+1573|Gold in today's challenge. There's another tomorrow.|Ouro no desafio de hoje. Amanhã tem outro.|L'or au défi du jour. Il y en a un autre demain.|Gold in der heutigen Aufgabe. Morgen kommt die nächste.|Oro nella sfida di oggi. Domani ce n'è un'altra.
+1574|Gold again. New challenge tomorrow.|Ouro de novo. Amanhã tem outro desafio.|Encore l'or. Un autre défi demain.|Wieder Gold. Morgen gibt es eine neue Aufgabe.|Di nuovo oro. Domani c'è un'altra sfida.
+1575|You were {0} s short of {1}.|Faltaram {0} s para {1}.|Il t'a manqué {0} s pour {1}.|Dir fehlten {0} s bis {1}.|Ti sono mancati {0} s per {1}.
+1576|bronze|o bronze|le bronze|Bronze|il bronzo
+1577|silver|a prata|l'argent|Silber|l'argento
+1578|gold|o ouro|l'or|Gold|l'oro
+1579|the Eiffel Tower|a Torre Eiffel|la tour Eiffel|der Eiffelturm|la Torre Eiffel
+1580|It opened in 1889 and was the world's tallest structure for 41 years.|Foi inaugurada em 1889 e por 41 anos foi a construção mais alta do mundo.|Inaugurée en 1889, elle fut la plus haute construction du monde pendant 41 ans.|1889 eröffnet, war er 41 Jahre lang das höchste Bauwerk der Welt.|Inaugurata nel 1889, fu la costruzione più alta del mondo per 41 anni.
+1581|the Burj Khalifa|o Burj Khalifa|le Burj Khalifa|der Burj Khalifa|il Burj Khalifa
+1582|It's in Dubai, has 163 floors and opened in 2010.|Fica em Dubai, tem 163 andares e abriu em 2010.|À Dubaï, 163 étages, ouvert en 2010.|Steht in Dubai, hat 163 Stockwerke und wurde 2010 eröffnet.|È a Dubai, ha 163 piani e ha aperto nel 2010.
+1583|The highest peak in the Cantabrian Mountains, between Asturias and León.|O pico mais alto da cordilheira Cantábrica, entre Astúrias e Leão.|Le plus haut sommet des monts Cantabriques, entre les Asturies et León.|Der höchste Gipfel des Kantabrischen Gebirges, zwischen Asturien und León.|La cima più alta dei Monti Cantabrici, tra Asturie e León.
+1584|Mount Teide|o Teide|le Teide|der Teide|il Teide
+1585|Spain's highest peak. Measured from the sea floor it's over 7000 m.|O pico mais alto da Espanha. Medido do fundo do mar, passa de 7000 m.|Le plus haut sommet d'Espagne. Depuis le fond de la mer, il dépasse 7000 m.|Spaniens höchster Berg. Vom Meeresboden gemessen über 7000 m.|La cima più alta di Spagna. Misurata dal fondo del mare supera i 7000 m.
+1586|Everest|o Everest|l'Everest|der Everest|l'Everest
+1587|Hillary and Tenzing were the first to reach the top and come back, in 1953.|Hillary e Tenzing foram os primeiros a chegar ao topo e voltar, em 1953.|Hillary et Tenzing furent les premiers à atteindre le sommet et à en revenir, en 1953.|Hillary und Tenzing waren 1953 die Ersten, die oben ankamen und zurückkehrten.|Hillary e Tenzing furono i primi ad arrivare in cima e tornare, nel 1953.
+1588|Concorde's altitude|a altitude do Concorde|l'altitude du Concorde|die Flughöhe der Concorde|la quota del Concorde
+1589|It flew from Paris to New York in about three and a half hours. It stopped in 2003.|Ia de Paris a Nova York em umas três horas e meia. Parou de voar em 2003.|Paris-New York en trois heures et demie environ. Il a cessé de voler en 2003.|Paris–New York in rund dreieinhalb Stunden. 2003 war Schluss.|Andava da Parigi a New York in circa tre ore e mezza. Smise di volare nel 2003.
+1590|the balloon record|o recorde de balão|le record en ballon|der Ballonrekord|il record in mongolfiera
+1591|Vijaypat Singhania climbed this high in 2005, from Mumbai.|Vijaypat Singhania subiu até aqui em 2005, saindo de Mumbai.|Vijaypat Singhania est monté jusqu'ici en 2005, depuis Bombay.|Vijaypat Singhania stieg 2005 von Mumbai aus bis hierher.|Vijaypat Singhania salì fin qui nel 2005, da Mumbai.
+1592|In 2012 he jumped from here and broke the sound barrier on the way down.|Em 2012 ele saltou daqui e rompeu a barreira do som caindo.|En 2012, il a sauté d'ici et franchi le mur du son en chute libre.|2012 sprang er von hier ab und durchbrach im Fall die Schallmauer.|Nel 2012 si lanciò da qui e ruppe il muro del suono cadendo.
+1593|the Kármán line|a linha de Kármán|la ligne de Kármán|die Kármán-Linie|la linea di Kármán
+1594|A border by agreement: from here on, we call it space.|É uma fronteira por convenção: daqui em diante se fala de espaço.|Une frontière par convention : à partir d'ici, on parle d'espace.|Eine Grenze per Vereinbarung: Ab hier spricht man vom Weltraum.|È un confine per convenzione: da qui in poi si parla di spazio.
+1595|the Space Station|a Estação Espacial|la Station spatiale|die Raumstation|la Stazione Spaziale
+1596|People have lived on it non-stop since November 2000.|Tem gente vivendo nela sem interrupção desde novembro de 2000.|Des gens y vivent sans interruption depuis novembre 2000.|Seit November 2000 leben dort ununterbrochen Menschen.|Ci vive gente senza interruzione dal novembre 2000.
+1597|In 1957, Laika was the first animal to orbit the Earth.|Em 1957, Laika foi o primeiro animal a dar a volta na Terra.|En 1957, Laïka fut le premier animal à faire le tour de la Terre.|1957 umrundete Laika als erstes Tier die Erde.|Nel 1957, Laika fu il primo animale a orbitare attorno alla Terra.
+1598|the GPS satellites|os satélites GPS|les satellites GPS|die GPS-Satelliten|i satelliti GPS
+1599|Their clocks run 38 microseconds fast each day, and it has to be corrected.|Os relógios adiantam 38 microssegundos por dia, e é preciso corrigir.|Leurs horloges avancent de 38 microsecondes par jour, et il faut corriger.|Ihre Uhren gehen täglich 38 Mikrosekunden vor, das muss man korrigieren.|I loro orologi anticipano di 38 microsecondi al giorno, e va corretto.
+1600|geostationary orbit|a órbita geoestacionária|l'orbite géostationnaire|die geostationäre Umlaufbahn|l'orbita geostazionaria
+1601|Here one lap takes a day. That's why satellite dishes don't move.|Aqui uma volta leva um dia. Por isso as parabólicas não se mexem.|Ici, un tour dure un jour. Voilà pourquoi les paraboles ne bougent pas.|Hier dauert eine Runde einen Tag. Deshalb müssen sich Satellitenschüsseln nicht drehen.|Qui un giro dura un giorno. Per questo le parabole non si muovono.
+1602|An airliner would take nine days to get here.|Um avião de passageiros levaria nove dias para chegar aqui.|Un avion de ligne mettrait neuf jours pour arriver ici.|Ein Linienflugzeug bräuchte neun Tage bis hierher.|Un aereo di linea ci metterebbe nove giorni ad arrivare qui.
+1603|the Moon's pull|o puxão da Lua|l'attraction de la Lune|der Sog des Mondes|l'attrazione della Luna
+1604|From this point on, if you stop you fall towards the Moon.|Deste ponto, se você parar, cai em direção à Lua.|À partir d'ici, si tu t'arrêtes, tu tombes vers la Lune.|Wer ab hier anhält, fällt zum Mond.|Da questo punto, se ti fermi, cadi verso la Luna.
+1605|the James Webb|o James Webb|le James-Webb|das James Webb|il James Webb
+1606|It launched on Christmas Day 2021 and watches the universe in infrared.|Decolou no Natal de 2021 e olha o universo em infravermelho.|Parti le jour de Noël 2021, il observe l'univers en infrarouge.|Startete an Weihnachten 2021 und betrachtet das All im Infraroten.|È partito il giorno di Natale del 2021 e guarda l'universo in infrarosso.
+1607|10 million km|os 10 milhões de km|les 10 millions de km|10 Millionen km|i 10 milioni di km
+1608|That's 26 times the distance from Earth to the Moon.|São 26 vezes a distância da Terra à Lua.|C'est 26 fois la distance de la Terre à la Lune.|Das ist 26-mal die Entfernung von der Erde zum Mond.|Sono 26 volte la distanza dalla Terra alla Luna.
+1609|the distance to Venus|a distância de Vênus|la distance de Vénus|die Entfernung zur Venus|la distanza di Venere
+1610|No other planet comes this close to Earth.|Nenhum outro planeta chega tão perto da Terra.|Aucune autre planète ne s'approche autant de la Terre.|Kein anderer Planet kommt der Erde so nah.|Nessun altro pianeta si avvicina così tanto alla Terra.
+1611|90 million km|os 90 milhões de km|les 90 millions de km|90 Millionen km|i 90 milioni di km
+1612|If you call home, the reply takes ten minutes.|Se você ligar para casa, a resposta demora dez minutos.|Si tu appelles la maison, la réponse met dix minutes.|Rufst du zu Hause an, dauert die Antwort zehn Minuten.|Se chiami a casa, la risposta ci mette dieci minuti.
+1613|the distance to the Sun|a distância do Sol|la distance du Soleil|die Entfernung zur Sonne|la distanza del Sole
+1614|Its light takes 8 minutes and 20 seconds to reach Earth.|A luz dele leva 8 minutos e 20 segundos para chegar à Terra.|Sa lumière met 8 minutes et 20 secondes pour atteindre la Terre.|Ihr Licht braucht 8 Minuten und 20 Sekunden bis zur Erde.|La sua luce ci mette 8 minuti e 20 secondi ad arrivare sulla Terra.
+1615|180 million km|os 180 milhões de km|les 180 millions de km|180 Millionen km|i 180 milioni di km
+1616|With this delay nobody can drive a robot live. The ones on Mars manage on their own.|Com esse atraso ninguém dirige um robô ao vivo. Os de Marte se viram sozinhos.|Avec ce délai, impossible de piloter un robot en direct. Ceux de Mars se débrouillent seuls.|Mit dieser Verzögerung kann niemand einen Roboter live steuern. Die auf dem Mars kommen allein klar.|Con questo ritardo nessuno può guidare un robot in diretta. Quelli su Marte si arrangiano da soli.
+1617|beating your record|bater seu recorde|battre ton record|zu deinem Rekord|battere il tuo record
+1618|{0} short of {1}.|Faltaram {0} para {1}.|Il t'a manqué {0} pour {1}.|Es fehlten {0}: {1}.|Ti sono mancati {0} per {1}.
+1619|Solar storm|Tempestade solar|Tempête solaire|Sonnensturm|Tempesta solare
+1620|Leave the strips before they burn|Saia das faixas antes que queimem|Quitte les bandes avant qu'elles brûlent|Raus aus den Streifen, bevor sie brennen|Esci dalle strisce prima che brucino
+1621|The coins mark the gap|As moedas marcam o vão|Les pièces indiquent le passage|Die Münzen zeigen die Lücke|Le monete segnano il varco
+1622|The great comet|O grande cometa|La grande comète|Der große Komet|La grande cometa
+1623|Move to the side that's free|Vá para o lado que ficar livre|Va du côté libre|Geh auf die freie Seite|Vai dal lato libero
+1624|Jet stream|Corrente de jato|Courant-jet|Jetstream|Corrente a getto
+1625|Go with the flow|Deixe-se levar|Laisse-toi porter|Lass dich treiben|Lasciati portare
+1626|Air delivery|Entrega aérea|Livraison aérienne|Luftfracht|Consegna aerea
+1627|It's dropping coins: follow it|Vai soltando moedas: siga|Il lâche des pièces : suis-le|Er wirft Münzen ab: Folge ihm|Lascia cadere monete: seguilo
+1628|Shooting stars|Chuva de estrelas|Pluie d'étoiles|Sternschnuppen|Pioggia di stelle
+1629|Catch the gold ones. The red ones burn|Pegue as douradas. As vermelhas queimam|Attrape les dorées. Les rouges brûlent|Fang die goldenen. Die roten brennen|Prendi quelle dorate. Le rosse scottano
+1630|The boss seagull|A gaivota chefe|La mouette en chef|Die Obermöwe|Il gabbiano capo
+1631|Throw it sandwiches and it'll leave you alone|Jogue sanduíches e ela deixa você em paz|Lance-lui des sandwichs et elle te laissera tranquille|Wirf ihr Sandwiches zu, dann lässt sie dich in Ruhe|Tiragli panini e ti lascerà in pace
+1632|It leaves with a full belly!|Vai embora de papo cheio!|Elle repart le ventre plein !|Sie zieht satt davon!|Se ne va a pancia piena!
+1633|It rules the harbour and everything flying below 5 km. It loses its head over a sandwich.|Manda no porto e em tudo o que voa abaixo de 5 km. Perde a cabeça por um sanduíche.|Elle règne sur le port et tout ce qui vole sous 5 km. Elle perd la tête pour un sandwich.|Herrscht über den Hafen und alles, was unter 5 km fliegt. Für ein Sandwich vergisst sie alles.|Comanda nel porto e su tutto ciò che vola sotto i 5 km. Per un panino perde la testa.
+1634|Grumblecloud|Nuvenzão|Grosnuage|Brummwolke|Nubolone
+1635|Collect its sparks and send them back|Pegue as faíscas e devolva|Ramasse ses étincelles et renvoie-les-lui|Sammle ihre Funken und wirf sie zurück|Raccogli le sue scintille e rimandagliele
+1636|Grumblecloud falls apart!|O Nuvenzão se desfaz!|Grosnuage se dissipe !|Die Brummwolke löst sich auf!|Nubolone si dissolve!
+1637|It's been in a bad mood for weeks. It always warns before a bolt: watch for sparks.|Está de mau humor há semanas. Sempre avisa antes de soltar um raio: olhe onde faísca.|De mauvaise humeur depuis des semaines. Il prévient toujours avant la foudre : regarde où ça crépite.|Seit Wochen schlecht gelaunt. Warnt immer vor dem Blitz: Achte auf die Funken.|È di cattivo umore da settimane. Avvisa sempre prima di un fulmine: guarda dove scintilla.
+1638|UFO mothership|Óvni-mãe|Ovni mère|UFO-Mutterschiff|UFO madre
+1639|Collect batteries to shoot it|Pegue pilhas para atirar nele|Ramasse des piles pour lui tirer dessus|Sammle Batterien, um zu schießen|Raccogli pile per sparargli
+1640|UFO down!|Óvni derrubado!|Ovni abattu !|UFO abgeschossen!|UFO abbattuto!
+1641|Three crew and no map. They've been circling the same orbit for years.|Três tripulantes e nenhum mapa. Há anos dão voltas na mesma órbita.|Trois membres d'équipage et aucune carte. Ils tournent sur la même orbite depuis des années.|Drei Mann Besatzung und keine Karte. Sie kreisen seit Jahren in derselben Bahn.|Tre membri d'equipaggio e nessuna mappa. Da anni girano sulla stessa orbita.
+1642|The stone guardian|O guardião de pedra|Le gardien de pierre|Der steinerne Wächter|Il guardiano di pietra
+1643|Collect cores and crack its armour|Pegue núcleos e quebre a couraça|Ramasse des noyaux et brise sa cuirasse|Sammle Kerne und knack seinen Panzer|Raccogli nuclei e rompigli la corazza
+1644|The guardian crumbles!|O guardião se despedaça!|Le gardien vole en éclats !|Der Wächter zerbricht!|Il guardiano va in pezzi!
+1645|It has guarded the way in since before there was anyone to guard against.|Vigia a entrada desde antes de haver alguém a quem vigiar.|Il garde l'entrée depuis avant qu'il y ait quelqu'un à surveiller.|Bewacht den Eingang schon länger, als es jemanden zu bewachen gab.|Sorveglia l'ingresso da prima che ci fosse qualcuno da sorvegliare.
+1646|Out of danger! +|Fora de perigo! +|Hors de danger ! +|Außer Gefahr! +|Fuori pericolo! +
+1647|Not a scratch! +|Nem um arranhão! +|Pas une égratignure ! +|Kein Kratzer! +|Neanche un graffio! +
+1648|Stunt!|Acrobacia!|Acrobatie !|Kunststück!|Acrobazia!
+1649|No gap: go through it|Não há vão: atravesse|Pas de trou : passe à travers|Keine Lücke: Flieg hindurch|Non c'è varco: attraversalo
+1650|It's spotted a fishing boat|Ela viu um barco pesqueiro|Elle a vu un bateau de pêche|Sie hat ein Fischerboot entdeckt|Ha visto un peschereccio
+1651|You leave it behind|Você o deixa para trás|Tu le sèmes|Du hängst ihn ab|Lo lasci indietro
+1652|It gets bored of you and leaves|Cansa de você e vai embora|Il se lasse de toi et s'en va|Er hat genug von dir und geht|Si stufa di te e se ne va
+1653|One more!|Mais um!|Encore un !|Noch einer!|Ancora uno!
+1654|Hit!|Acertou!|Touché !|Treffer!|Colpito!
+1655|Helios, the Sun|Hélios, o Sol|Hélios, le Soleil|Helios, die Sonne|Elio, il Sole
+1656|Collect ice and cool it down|Pegue gelo e baixe a bola dele|Ramasse de la glace et calme-le|Sammle Eis und kühl sie ab|Raccogli ghiaccio e raffreddagli i bollori
+1657|The Sun has calmed down!|O Sol se acalmou!|Le Soleil s'est calmé !|Die Sonne hat sich beruhigt!|Il Sole si è calmato!
+1658|Shining for 4.6 billion years and nobody has said thank you.|Brilha há 4,6 bilhões de anos e ninguém agradeceu.|Il brille depuis 4,6 milliards d'années et personne ne l'a remercié.|Scheint seit 4,6 Milliarden Jahren, und keiner hat sich je bedankt.|Brilla da 4,6 miliardi di anni e nessuno l'ha mai ringraziato.
+1659|The Great Red Spot|A Grande Mancha|La Grande Tache|Der Große Rote Fleck|La Grande Macchia
+1660|Collect lightning rods and stick them in|Pegue para-raios e finque nela|Ramasse des paratonnerres et plante-les-lui|Sammle Blitzableiter und steck sie hinein|Raccogli parafulmini e piantaglieli
+1661|The storm dies down!|A tempestade se acalma!|La tempête se calme !|Der Sturm legt sich!|La tempesta si placa!
+1662|It's been spinning on Jupiter for centuries, and it's wider than Earth.|Gira em Júpiter há séculos e é mais larga que a Terra.|Elle tourne sur Jupiter depuis des siècles, et elle est plus large que la Terre.|Wirbelt seit Jahrhunderten auf dem Jupiter und ist breiter als die Erde.|Gira su Giove da secoli, ed è più larga della Terra.
+1663|The ice kraken|O kraken de gelo|Le kraken de glace|Der Eiskrake|Il kraken di ghiaccio
+1664|Collect harpoons and return them|Pegue arpões e devolva|Ramasse des harpons et renvoie-les-lui|Sammle Harpunen und gib sie zurück|Raccogli arpioni e restituiscili
+1665|The kraken hides in the ice!|O kraken se esconde no gelo!|Le kraken se cache dans la glace !|Der Krake versteckt sich im Eis!|Il kraken si nasconde nel ghiaccio!
+1666|Nobody knows how many arms it has. Whoever started counting lost count, and the ship.|Ninguém sabe quantos braços tem. Quem começou a contar perdeu a conta, e a nave.|Personne ne sait combien il a de bras. Celui qui s'est mis à compter a perdu le fil, et son vaisseau.|Niemand weiß, wie viele Arme er hat. Wer anfing zu zählen, verlor den Faden und das Schiff.|Nessuno sa quante braccia abbia. Chi ha provato a contarle ha perso il conto, e la nave.
+1667|The Orion whale|A baleia de Órion|La baleine d'Orion|Der Orionwal|La balena di Orione
+1668|Feed it stars|Dê estrelas para ela comer|Donne-lui des étoiles à manger|Füttere ihn mit Sternen|Dalle stelle da mangiare
+1669|It leaves singing!|Vai embora cantando!|Elle repart en chantant !|Er zieht singend davon!|Se ne va cantando!
+1670|Bigger than a planet, it feeds on newborn stars. It doesn't want to hurt you: it just can't see you.|É maior que um planeta e se alimenta de estrelas recém-nascidas. Não quer machucar você: é que não vê você.|Plus grande qu'une planète, elle se nourrit d'étoiles toutes neuves. Elle ne te veut pas de mal : elle ne te voit pas.|Größer als ein Planet, frisst er frische Sterne. Er will dir nichts tun: Er sieht dich nur nicht.|È più grande di un pianeta e mangia stelle appena nate. Non vuole farti male: è che non ti vede.
+1671|The abyss|O abismo|L'abîme|Der Abgrund|L'abisso
+1672|Feed it light: it can't take that much|Jogue luz: ele não aguenta tanta|Envoie-lui de la lumière : il n'en supporte pas tant|Wirf Licht hinein: So viel verträgt er nicht|Buttagli luce: non ne regge così tanta
+1673|It choked!|Ele engasgou!|Il s'est étranglé !|Er hat sich verschluckt!|Gli è andata di traverso!
+1674|It isn't evil. It's just that everything falls into it.|Não é mau. É que tudo cai dentro dele.|Il n'est pas méchant. C'est que tout lui tombe dedans.|Er ist nicht böse. Es fällt nur alles hinein.|Non è cattivo. È che tutto gli cade dentro.
+1675|The paper dragon|O dragão de papel|Le dragon de papier|Der Papierdrache|Il drago di carta
+1676|Collect scissors and cut its strings|Pegue tesouras e corte os fios|Ramasse des ciseaux et coupe ses fils|Sammle Scheren und schneide seine Schnüre durch|Raccogli forbici e tagliagli i fili
+1677|The party's over!|Fim da festa!|Fin de la fête !|Das Fest ist vorbei!|La festa è finita!
+1678|It was let loose at a fair thirty years ago and nobody has got it down. It eats firecrackers.|Soltaram em uma festa há trinta anos e ninguém conseguiu baixar. Come rojões.|Lâché lors d'une fête il y a trente ans, personne n'a réussi à le faire descendre. Il mange des pétards.|Vor dreißig Jahren auf einem Fest losgelassen, bekam ihn nie jemand herunter. Er frisst Böller.|Lo liberarono a una festa trent'anni fa e nessuno è riuscito a tirarlo giù. Mangia petardi.
+1679|The pirate zeppelin|O zepelim pirata|Le zeppelin pirate|Der Piratenzeppelin|Lo zeppelin pirata
+1680|Collect gunpowder and return the greeting|Pegue pólvora e devolva o cumprimento|Ramasse de la poudre et rends-leur leur salut|Sammle Pulver und grüß zurück|Raccogli polvere da sparo e ricambia il saluto
+1681|It's deflating!|Está murchando!|Il se dégonfle !|Ihm geht die Luft aus!|Si sgonfia!
+1682|It charges a toll to anyone crossing the stratosphere. It has more patches than cloth.|Cobra pedágio de quem cruza a estratosfera. Tem mais remendo que pano.|Il fait payer un péage à tous ceux qui traversent la stratosphère. Plus de pièces que de toile.|Kassiert Maut von allen, die durch die Stratosphäre wollen. Mehr Flicken als Stoff.|Fa pagare il pedaggio a chi attraversa la stratosfera. Ha più toppe che tela.
+1683|The scrap spider|A aranha de sucata|L'araignée de ferraille|Die Schrottspinne|Il ragno di rottami
+1684|Collect magnets and take it apart|Pegue ímãs e desmonte|Ramasse des aimants et démonte-la|Sammle Magnete und nimm sie auseinander|Raccogli magneti e smontalo
+1685|It's run out of legs!|Ficou sem patas!|Elle n'a plus de pattes !|Sie hat keine Beine mehr!|È rimasto senza zampe!
+1686|It built itself out of old satellites. Everything lost in orbit ends up in its web.|Fez a si mesma com satélites velhos. Tudo o que se perde em órbita acaba na teia.|Elle s'est faite toute seule avec de vieux satellites. Tout ce qui se perd en orbite finit dans sa toile.|Hat sich selbst aus alten Satelliten gebaut. Was im Orbit verloren geht, landet in ihrem Netz.|Si è fatto da solo con vecchi satelliti. Tutto ciò che si perde in orbita finisce nella sua tela.
+1687|The crystal queen|A rainha de cristal|La reine de cristal|Die Kristallkönigin|La regina di cristallo
+1688|Collect tuning forks: she can't stand that note|Pegue diapasões: ela não aguenta essa nota|Ramasse des diapasons : elle ne supporte pas cette note|Sammle Stimmgabeln: Diesen Ton erträgt sie nicht|Raccogli diapason: non sopporta quella nota
+1689|She's shattered into a thousand pieces!|Quebrou em mil pedaços!|Elle s'est brisée en mille morceaux !|Sie ist in tausend Stücke zersprungen!|Si è rotta in mille pezzi!
+1690|On Uranus and Neptune it rains diamonds. She says they're hers.|Em Urano e Netuno chovem diamantes. Ela diz que são dela.|Sur Uranus et Neptune, il pleut des diamants. Elle dit qu'ils sont à elle.|Auf Uranus und Neptun regnet es Diamanten. Sie sagt, es sind ihre.|Su Urano e Nettuno piovono diamanti. Lei dice che sono suoi.
+1691|The tin colossus|O colosso de lata|Le colosse de fer-blanc|Der Blechkoloss|Il colosso di latta
+1692|Collect spanners and loosen its screws|Pegue chaves e afrouxe os parafusos|Ramasse des clés et desserre ses vis|Sammle Schraubenschlüssel und lockere seine Schrauben|Raccogli chiavi e allentagli le viti
+1693|It's wound down!|Acabou a corda!|Il n'est plus remonté !|Seine Feder ist abgelaufen!|Gli è finita la carica!
+1694|A hundred-metre wind-up toy. Nobody knows who left it behind.|Um brinquedo de corda de cem metros. Ninguém sabe quem o esqueceu.|Un jouet mécanique de cent mètres. Personne ne sait qui l'a oublié là.|Ein hundert Meter großes Aufziehspielzeug. Niemand weiß, wer es vergessen hat.|Un giocattolo a molla di cento metri. Nessuno sa chi l'abbia dimenticato.
+1695|a firecracker|um rojão|un pétard|ein Böller|un petardo
+1696|a bomb|uma bomba|une bombe|eine Bombe|una bomba
+1697|a spark|uma faísca|une étincelle|ein Funke|una scintilla
+1698|a cannonball|uma bala de canhão|un boulet de canon|eine Kanonenkugel|una palla di cannone
+1699|a nut|uma porca|un écrou|eine Schraubenmutter|un dado
+1700|a shard|uma lasca|un éclat|ein Splitter|una scheggia
+1701|Burp!|Burp!|Burp !|Rülps!|Burp!
+1702|Pfff!|Pfff!|Pfff !|Pfff!|Pfff!
+1703|New paint: |Pintura nova: |Nouvelle peinture : |Neue Lackierung: |Nuova verniciatura: 
+1704|Your record|Seu recorde|Ton record|Dein Rekord|Il tuo record
+1705|the coast|o litoral|la côte|die Küste|la costa
+1706|the mountains|a montanha|la montagne|die Berge|la montagna
+1707|the city|a cidade|la ville|die Stadt|la città
+1708|the desert|o deserto|le désert|die Wüste|il deserto
+1709|the islands|as ilhas|les îles|die Inseln|le isole
+1710|the snow|a neve|la neige|der Schnee|la neve
+1711|LAST|ÚLTIMO|DERNIÈRE|LETZTE|ULTIMO
+1712|PETROL|POSTO|STATION|TANKE|BENZINAIO
+1713|Giant magnet|Ímã gigante|Aimant géant|Riesenmagnet|Magnete gigante
+1714|Pulls in everything on screen|Atrai tudo o que há na tela|Attire tout ce qui est à l'écran|Zieht alles auf dem Bildschirm an|Attira tutto ciò che c'è sullo schermo
+1715|Double coins|Moedas em dobro|Pièces doublées|Doppelte Münzen|Monete doppie
+1716|Everything counts double|Tudo vale o dobro|Tout compte double|Alles zählt doppelt|Tutto vale il doppio
+1717|Shield|Escudo|Bouclier|Schild|Scudo
+1718|Absorbs the next hit|Aguenta a próxima batida|Encaisse le prochain choc|Fängt den nächsten Treffer ab|Regge il prossimo colpo
+1719|Delivered!|Entregue!|Livré !|Geliefert!|Consegnato!
+1720|Click!|Clique!|Clic !|Klick!|Clic!
+1721|The parcel is broken|O pacote quebrou|Le colis est cassé|Das Paket ist kaputt|Il pacco si è rotto
+1722|Mind the parcel!|Cuidado com o pacote!|Attention au colis !|Vorsicht mit dem Paket!|Attento al pacco!
+1723|Got you! +|Peguei! +|Attrapé ! +|Erwischt! +|Preso! +
+1724|Piggy bank!|Cofrinho!|Tirelire !|Sparschwein!|Salvadanaio!
+1725|Dawn|Amanhecer|Aube|Morgen|Alba
+1726|Midday|Meio-dia|Midi|Mittag|Mezzogiorno
+1727|Dusk|Entardecer|Crépuscule|Abend|Tramonto
+1728|Night|Noite|Nuit|Nacht|Notte
+1729|with wind|com vento|avec du vent|mit Wind|con vento
+1730|with rain|com chuva|avec de la pluie|mit Regen|con pioggia
+1731|with snow|com neve|avec de la neige|mit Schnee|con neve
+1732|with fog|com neblina|avec du brouillard|mit Nebel|con nebbia
+1733|with solar wind|com vento solar|avec du vent solaire|mit Sonnenwind|con vento solare
+1734|Quiet sky|Céu tranquilo|Ciel calme|Ruhiger Himmel|Cielo tranquillo
+1735|A flight like any other|Um voo como os de sempre|Un vol comme les autres|Ein Flug wie immer|Un volo come sempre
+1736|Coin shower|Chuva de moedas|Pluie de pièces|Münzregen|Pioggia di monete
+1737|They fall loose all over the place|Caem soltas por toda parte|Elles tombent de partout|Sie fallen überall herunter|Cadono sciolte dappertutto
+1738|Giant coins|Moedas gigantes|Pièces géantes|Riesenmünzen|Monete giganti
+1739|Many more of the big ones|Saem muito mais das grandes|Beaucoup plus de grosses pièces|Viel mehr große Münzen|Ne escono molte più di quelle grandi
+1740|Turbos in pairs|Turbos aos pares|Turbos par paires|Turbos im Doppelpack|Turbo a coppie
+1741|Twice as many turbos appear|Aparecem o dobro de turbos|Deux fois plus de turbos|Doppelt so viele Turbos|Compaiono il doppio dei turbo
+1742|Fuel delivery|Distribuição de galões|Livraison de bidons|Kanisterlieferung|Consegna di taniche
+1743|Fuel all along the way|Combustível pelo caminho todo|Du carburant tout le long|Treibstoff auf dem ganzen Weg|Carburante lungo tutto il percorso
+1744|Everything huge|Tudo em grande|Tout en grand|Alles in Groß|Tutto in grande
+1745|Enormous obstacles, but fewer|Obstáculos enormes, mas menos|Obstacles énormes, mais moins nombreux|Riesige Hindernisse, dafür weniger|Ostacoli enormi, ma meno
+1746|Everything tiny|Tudo em miniatura|Tout en miniature|Alles in Klein|Tutto in miniatura
+1747|Small obstacles, but more|Obstáculos pequenos, mas mais|Petits obstacles, mais plus nombreux|Kleine Hindernisse, dafür mehr|Ostacoli piccoli, ma di più
+1748|Balloon party|Festa de balões|Fête des ballons|Ballonfest|Festa di palloni
+1749|Balloons and kites everywhere|Balões e pipas por toda parte|Des ballons et des cerfs-volants partout|Überall Ballons und Drachen|Palloni e aquiloni dappertutto
+1750|Rush hour|Hora do rush|Heure de pointe|Stoßzeit|Ora di punta
+1751|Everyone is passing through today|Hoje todo mundo cruza por aqui|Aujourd'hui, tout le monde passe par ici|Heute will jeder hier durch|Oggi passano tutti di qui
+1752|Great migration|Grande migração|Grande migration|Große Wanderung|Grande migrazione
+1753|Whole flocks go by|Passam bandos inteiros|Des volées entières passent|Ganze Schwärme ziehen vorbei|Passano stormi interi
+1754|Dancing coins|Moedas dançantes|Pièces dansantes|Tanzende Münzen|Monete ballerine
+1755|The rows won't keep still|As filas não ficam quietas|Les rangées ne tiennent pas en place|Die Reihen halten nicht still|Le file non stanno ferme
+1756|Light touch|Mão leve|Main légère|Leichte Hand|Mano leggera
+1757|The ship responds twice as fast|A nave responde duas vezes mais rápido|L'engin répond deux fois plus vite|Das Schiff reagiert doppelt so schnell|La nave risponde al doppio della velocità
+1758|All or nothing|Tudo ou nada|Tout ou rien|Alles oder nichts|Tutto o niente
+1759|Double coins, half the hits|Moedas em dobro, metade das batidas|Pièces doublées, moitié moins de chocs|Doppelte Münzen, halb so viele Treffer|Monete doppie, metà dei colpi
+1760|Flying start|Sequência inicial|Série de départ|Fliegender Start|Serie di partenza
+1761|You start with a ×3 streak|Você começa com a sequência em ×3|Tu commences avec une série de ×3|Du startest mit einer Serie von ×3|Parti con la serie a ×3
+1762|You climb 15% faster|Você sobe 15% mais rápido|Tu montes 15 % plus vite|Du steigst 15 % schneller|Sali il 15% più veloce
+1763|Current to the {0}: correct for it|Corrente para a {0}: compense|Courant vers la {0} : compense|Strömung nach {0}: Steuere dagegen|Corrente verso {0}: compensala
+1764|right|direita|droite|rechts|destra
+1765|left|esquerda|gauche|links|sinistra
+1766|Thermal!|Térmica!|Thermique !|Thermik!|Termica!
+1767|Cold air|Ar frio|Air froid|Kaltluft|Aria fredda
+1768|+{0}% speed|+{0}% de velocidade|+{0} % de vitesse|+{0} % Tempo|+{0}% di velocità
+1769|+{0} s of flight|+{0} s de voo|+{0} s de vol|+{0} s Flugzeit|+{0} s di volo

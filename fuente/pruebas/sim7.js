@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');
+const SK=[{n:'torpe',react:.36,look:340,err:.26,noise:50},{n:'medio',react:.24,look:400,err:.14,noise:30},{n:'bueno',react:.13,look:470,err:.05,noise:14}];
+(async()=>{const b=await chromium.launch({channel:'chrome',args:['--no-sandbox']});
+await Promise.all((process.argv[2]||'0,1,2').split(',').map(async i=>{const sk=SK[+i];const p=await b.newPage({locale:process.env.LOC||'es-ES',viewport:{width:390,height:760}});p.on('pageerror',e=>console.log('ERR',e.message,e.stack.slice(0,400)));
+await p.goto('file://'+require('path').resolve('test.html'));await p.waitForTimeout(500);
+const o=await p.evaluate(([sk,LIM,LIMMS])=>{const {G,step,launch,hangar,buy,build,cost,T,PW,CATS,pieces,SHIPS,vmax,shipR,evDanger,trick,TRK}=T_;window.requestAnimationFrame=()=>0;window.setTimeout=()=>0;const E_=window.E_;
+ T_.G.mode='hangar';document.getElementById('title').hidden=true;T_.S={...JSON.parse(JSON.stringify(T_.S)),mus:false,sfx:false,vib:false};const {ORDER,pos,maxL}=T_;const NX=()=>ORDER[pos(T_.S.ship)+1],LK=T_.LOCK;hangar();const MJ_=()=>E_('for(const i of mjPend()){const L=cartas(i);L.length?mjTake(i,L[Math.floor(Math.random()*L.length)]):i>3?S.bq=0:S.mq[i]=1}');const by=SHIPS.map(()=>({f:0,s:0,c:0,top:0,ds:[],cause:{}}));let tot=0,moon=0,first=[];
+ const arr=[];const T00=Date.now();while(T_.S.flights<LIM&&!T_.S.ww[12]&&Date.now()-T00<LIMMS){const nw=T_.S.ww.filter(Boolean).length;const S0=T_.S,ship=S0.ship,c0=S0.coins;E_('newWx()');launch();let think=0,n=0;const L=Math.max(230,Math.min(sk.look,vmax()*1.1));
+  while(G.mode==='fly'||G.mode==='dead'){if(G.mode==='dead'&&!G.cc){G.cc=1;G.cc=1,by[ship].df=(by[ship].df||0)+T_.S.df,by[ship].cause[G.cause]=(by[ship].cause[G.cause]||0)+1}if(G.mode==='fly')G.cc=0;think-=1/60;if(think<=0&&G.mode==='fly'){think=sk.react;let best=-1e9,bx=G.x;
+    for(let x=24;x<=PW-24;x+=12){let s=-Math.abs(x-G.x)*.1;if(evDanger(x))s-=420;for(const e of G.ents){const dd=e.d-G.d;if(dd<-60||dd>L)continue;const t=Math.max(0,dd)/Math.max(100,G.v-e.vd),ex=e.x+e.vx*t,q=Math.abs(ex-x),near=1-Math.max(0,dd)/L;
+      if(e.k==='coin'){if(q<24)s+=6*near}else if(e.k==='big'){if(q<28)s+=26*near}else if(e.k==='can'||e.k==='tb'||e.it||'im x2 es mu ft hu al'.includes(e.k)){if(q<30)s+=60*near}else if(G.tb>0||!T[e.k]){}
+      else{const w=Math.max(...T[e.k].h.map(h=>Math.abs(h[0])+h[2]))*(e.z||1)+shipR()+6;if(q<w)s-=220*(near+.1)}}if(s>best){best=s;bx=x}}
+    if(TRK[ship]&&G.tc<=0&&!G.tk&&Math.random()<.6-sk.err&&(evDanger(G.x)&&G.ev&&G.ev.bm&&G.ev.bm.some(b=>b.t>b.w-.2)||G.plg&&G.plg.bm.some(b=>b.t>b.w-.2)&&evDanger(G.x)||G.ev&&G.ev.wl&&G.ev.wl.some(w=>w.y>G.ry-60&&w.y<G.ry)||G.ents.some(e=>T[e.k]&&Math.abs(e.x-G.x)<T[e.k].r+10&&e.d-G.d>0&&e.d-G.d<70+G.v*.12)))trick();if(Math.random()>sk.err)G.tx=bx+(Math.random()-.5)*sk.noise}step(1/60);n++}
+  const S=T_.S,B=by[ship];B.f++;B.s+=n/60;B.c+=S.coins-c0;B.top=Math.max(B.top,G.top);B.ds.push(G.top|0);tot+=n/60;if(S.ww.filter(Boolean).length>nw)arr.push(`${T_.WORLDS[nw].n} v${S.flights} ${SHIPS[ship].n} ${tot/60|0}min`);if(S.flights<=8)first.push((G.top|0)+'/'+(n/60|0)+'s/'+(S.coins-c0));
+  {let t=S.ww.findIndex(v=>!v);if(t===1&&pos(S.ship)<17)t=0;S.world=t<0?12:t}
+  G.mode='hangar';if(T_.S.ms.ch){document.getElementById('chest').hidden=true;T_.chest();T_.chestOpen()}
+  MJ_();for(;;){G.mode='hangar';if(pieces()>=20){const id=NX(),N=SHIPS[id];if(N&&S.coins>=N.P&&!(LK[id]!==undefined&&!S.ww[LK[id]])){S.coins-=N.P;S.ship=id;S.lv={motor:0,tank:0,hull:0,mag:0};S.mq=[0,0,0,0];S.df*=.5;E_('mjUse(1)');continue}if(S.ship!==17)break}
+   const Bf=S.lv;const o=CATS.filter(k=>S.lv[k]<maxL()).map(k=>[cost(k,S.lv[k]),k]).sort((a,b)=>a[0]-b[0]);if(!o.length||S.coins<o[0][0])break;T_.buy(o[0][1]);document.getElementById('ask').hidden=true;MJ_()}
+ }
+ return{tandas:T_.S.ms.set,bs:T_.S.bs.join('/'),dg:T_.S.st.dodge,ev:T_.S.st.boss,mis:T_.S.ms.n,first,arr,lv:JSON.stringify(T_.S.lv),flights:T_.S.flights,min:tot/60|0,by:ORDER.map(i=>[by[i],i]).map(([B,i])=>B.f&&`${SHIPS[i].n}: ${B.f} vuelos, ${(B.s/B.f)|0}s, ${(B.c/B.f)|0} mon/vuelo, mediana ${B.ds.sort((a,b)=>a-b)[B.f>>1]} max ${B.top|0} df ${(B.df/B.f).toFixed(2)} ${JSON.stringify(B.cause)}`)}},[sk,+(process.argv[3]||320),+(process.argv[4]||400)*1000]);
+console.log(sk.n,'misiones',o.mis,'tandas',o.tandas,'jefes',o.bs,'esquivas',o.dg,'vuelos',o.flights,'min',o.min,o.lv,'\n  '+o.arr.join(' · '),'\n primeros',o.first.join(' '),'\n  '+o.by.filter(Boolean).join('\n  '))}));
+await b.close()})();

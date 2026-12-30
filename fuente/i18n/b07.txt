@@ -1,0 +1,332 @@
+2130|Opens its bay doors and swallows every coin and fuel can in sight.|Abre as comportas e engole todas as moedas e galões à vista.|Ouvre ses portes et avale toutes les pièces et tous les bidons en vue.|Öffnet die Tore und schluckt alle Münzen und Kanister in Sicht.|Apre i portelloni e inghiotte tutte le monete e le taniche in vista.
+2131|Fin sweep|Aletada|Coup d'aile|Flügelschlag|Colpo d'ala
+2132|One flap sweeps everything ahead to the sides.|Com uma aletada afasta para os lados tudo o que vem.|D'un battement, il écarte tout ce qui arrive.|Ein Schlag fegt alles, was kommt, zur Seite.|Con un colpo d'ala sposta di lato tutto ciò che arriva.
+2133|Own gravity|Gravidade própria|Gravité propre|Eigene Schwerkraft|Gravità propria
+2134|Its ring catches what comes close, spins it round and flings it away.|Seu anel pega o que se aproxima, faz girar e lança longe.|Son anneau attrape ce qui approche, le fait tourner et le lance au loin.|Sein Ring fängt, was nahe kommt, wirbelt es herum und schleudert es weg.|Il suo anello cattura ciò che si avvicina, lo fa girare e lo lancia lontano.
+2135|Wrecking ball|Bola de demolição|Boule de démolition|Abrissbirne|Palla da demolizione
+2136|Swings a steel ball on a cable. Leaves nothing in one piece.|Gira uma bola de aço presa a um cabo. Não deixa nada inteiro.|Fait tourner une boule d'acier au bout d'un câble. Rien n'en sort entier.|Schwingt eine Stahlkugel am Seil. Nichts bleibt heil.|Fa roteare una palla d'acciaio legata a un cavo. Non lascia niente intero.
+2137|Broadside|Salva|Bordée|Breitseite|Bordata
+2138|Locks on to up to eight targets and wipes them out in one volley.|Mira até oito alvos e acaba com eles de uma vez.|Verrouille jusqu'à huit cibles et les détruit d'une salve.|Erfasst bis zu acht Ziele und erledigt sie mit einer Salve.|Aggancia fino a otto bersagli e li distrugge con una salva.
+2139|For two seconds it closes like a glass bell and breaks whatever it touches.|Fecha-se por dois segundos como um sino de cristal e quebra tudo o que toca.|Se ferme deux secondes comme une cloche de verre et casse tout ce qu'elle touche.|Schließt sich zwei Sekunden wie eine Glasglocke und zerbricht alles, was sie berührt.|Si chiude per due secondi come una campana di vetro e rompe tutto ciò che tocca.
+2140|Out! +|Fora! +|Dehors ! +|Weg damit! +|Fuori! +
+2141|=|=|=|=|=
+2142|Bolt fixed it|Porca consertou|Boulon a réparé|Mutter hat es repariert|Dado l'ha riparato
+2143|Cat reflexes!|Reflexos de gata!|Réflexes de chat !|Katzenreflexe!|Riflessi da gatta!
+2144|Tardi stopped the hit|Tardi parou a batida|Tardi a arrêté le choc|Tardi hat den Treffer abgefangen|Tardi ha parato il colpo
+2145|Bubble blows!|Bolha sopra!|Bulle souffle !|Blubb pustet!|Bolla soffia!
+2146|A stork. In a hurry: it had a delivery.|Uma cegonha. Estava com pressa: tinha uma encomenda.|Une cigogne. Pressée : elle avait une livraison.|Ein Storch. In Eile: Er hatte eine Lieferung.|Una cicogna. Aveva fretta: c'era una consegna.
+2147|The stork was heading back to its bell tower.|A cegonha voltava para o campanário.|La cigogne rentrait à son clocher.|Der Storch wollte zurück auf den Kirchturm.|La cicogna tornava al campanile.
+2148|A firefighting seaplane. Luckily it was empty.|Um hidroavião dos que apagam incêndios. Sorte que ia vazio.|Un hydravion bombardier d'eau. Heureusement, il était vide.|Ein Löschflugzeug. Zum Glück war es leer.|Un idrovolante antincendio. Per fortuna era vuoto.
+2149|A goose, one of those that cross Europe in formation.|Um ganso dos que cruzam a Europa em formação.|Une oie, de celles qui traversent l'Europe en formation.|Eine Gans, die in Formation quer durch Europa zieht.|Un'oca, di quelle che attraversano l'Europa in formazione.
+2150|That was the lead goose. Now nobody knows the way.|Era o ganso que ia na frente. Agora ninguém sabe o caminho.|C'était l'oie de tête. Maintenant, plus personne ne connaît la route.|Das war die Leitgans. Jetzt kennt keiner mehr den Weg.|Era l'oca in testa. Ora nessuno sa più la strada.
+2151|A box kite. There was nothing inside.|Uma pipa de caixa. Não tinha nada dentro.|Un cerf-volant cellulaire. Il n'y avait rien dedans.|Ein Kastendrachen. Es war nichts drin.|Un aquilone a scatola. Dentro non c'era niente.
+2152|You're now wearing a box kite.|Você saiu vestindo uma pipa de caixa.|Tu repars avec un cerf-volant sur le nez.|Du trägst jetzt einen Kastendrachen.|Ti sei portato via un aquilone a scatola.
+2153|A bald eagle. It glared and carried on.|Uma águia-careca. Olhou feio e seguiu em frente.|Un aigle à tête blanche. Il t'a toisé et a continué.|Ein Weißkopfseeadler. Er hat böse geguckt und ist weitergeflogen.|Un'aquila calva. Ti ha guardato male e ha tirato dritto.
+2154|The eagle had right of way, and knew it.|A águia tinha a preferência, e sabia.|L'aigle avait la priorité, et il le savait.|Der Adler hatte Vorfahrt, und er wusste es.|L'aquila aveva la precedenza, e lo sapeva.
+2155|A giant doughnut. Glazed, at least.|Uma rosquinha gigante. Com cobertura, pelo menos.|Un donut géant. Glacé, au moins.|Ein Riesendonut. Immerhin mit Glasur.|Una ciambella gigante. Glassata, almeno.
+2156|Aerial advertising with a hole in it. You missed the hole.|Publicidade aérea com furo. Você errou o furo.|De la pub aérienne avec un trou. Tu as raté le trou.|Luftwerbung mit Loch. Du hast das Loch verfehlt.|Pubblicità aerea col buco. Hai mancato il buco.
+2157|A delivery drone. Someone's going without dinner.|Um drone de entrega. Alguém vai ficar sem jantar.|Un drone de livraison. Quelqu'un n'aura pas à dîner.|Eine Lieferdrohne. Irgendwer bleibt heute hungrig.|Un drone delle consegne. Qualcuno resta senza cena.
+2158|You've intercepted a takeaway burger.|Você interceptou um hambúrguer em domicílio.|Tu as intercepté un burger à emporter.|Du hast einen Burger auf dem Lieferweg abgefangen.|Hai intercettato un hamburger a domicilio.
+2159|A crane. They bring luck, but not like this.|Um grou. Traz sorte, mas não assim.|Une grue. Ça porte bonheur, mais pas comme ça.|Ein Kranich. Bringt Glück, aber nicht so.|Una gru. Porta fortuna, ma non così.
+2160|They say cranes live a thousand years. This one is still counting.|Dizem que os grous vivem mil anos. Este continua contando.|On dit que les grues vivent mille ans. Celle-ci compte encore.|Kraniche sollen tausend Jahre leben. Dieser zählt noch.|Dicono che le gru vivano mille anni. Questa sta ancora contando.
+2161|A carp. Made of cloth, and flying.|Uma carpa. De pano, e voando.|Une carpe. En tissu, et volante.|Ein Karpfen. Aus Stoff, und er fliegt.|Una carpa. Di stoffa, e volante.
+2162|You got tangled in a fish-shaped kite.|Você se enroscou em uma pipa em forma de peixe.|Tu t'es pris dans un cerf-volant en forme de poisson.|Du hast dich in einem Fischdrachen verheddert.|Ti sei impigliato in un aquilone a forma di pesce.
+2163|One of the big lanterns. It was carrying a wish.|Uma lanterna das grandes. Levava um desejo dentro.|Une grande lanterne. Elle portait un vœu.|Eine große Laterne. Sie trug einen Wunsch.|Una lanterna di quelle grandi. Dentro portava un desiderio.
+2164|You've put out somebody's wish.|Você apagou o desejo de alguém.|Tu as éteint le vœu de quelqu'un.|Du hast jemandes Wunsch ausgepustet.|Hai spento il desiderio di qualcuno.
+2165|An ibis. The pharaohs would have fined you.|Um íbis. Os faraós teriam multado você.|Un ibis. Les pharaons t'auraient mis une amende.|Ein Ibis. Die Pharaonen hätten dir einen Strafzettel gegeben.|Un ibis. I faraoni ti avrebbero multato.
+2166|The ibis didn't ruffle a feather.|O íbis nem se despenteou.|L'ibis n'a pas bougé une plume.|Dem Ibis wurde keine Feder gekrümmt.|L'ibis non ha mosso una piuma.
+2167|A flying carpet. Uninsured.|Um tapete voador. Sem seguro.|Un tapis volant. Sans assurance.|Ein fliegender Teppich. Nicht versichert.|Un tappeto volante. Senza assicurazione.
+2168|Carpet collision. The driver fled the scene.|Batida com tapete. O motorista fugiu.|Collision avec un tapis. Le conducteur a pris la fuite.|Zusammenstoß mit Teppich. Der Fahrer ist geflüchtet.|Scontro con un tappeto. Il conducente si è dato alla fuga.
+2169|A sandstorm. You'll have sand in your pockets for a month.|Uma tempestade de areia. Vai ter areia nos bolsos por um mês.|Une tempête de sable. Tu auras du sable dans les poches pendant un mois.|Ein Sandsturm. Du hast noch wochenlang Sand in den Taschen.|Una tempesta di sabbia. Avrai sabbia nelle tasche per un mese.
+2170|That cloud wasn't a cloud: it was desert.|A nuvem não era nuvem: era deserto.|Ce nuage n'en était pas un : c'était du désert.|Die Wolke war keine Wolke: Es war Wüste.|Quella nube non era una nube: era deserto.
+2171|A petrel. It lives on the ice and moves for nobody.|Um petrel. Vive no gelo e não sai da frente.|Un pétrel. Il vit sur la glace et ne s'écarte pas.|Ein Sturmvogel. Er lebt im Eis und macht keinen Platz.|Una procellaria. Vive sul ghiaccio e non si sposta.
+2172|The petrel hadn't seen anyone for 4000 km.|O petrel não via ninguém havia 4000 km.|Le pétrel n'avait vu personne depuis 4000 km.|Der Sturmvogel hatte seit 4000 km niemanden gesehen.|La procellaria non vedeva nessuno da 4000 km.
+2173|A penguin with a parachute. It was flying at last.|Um pinguim de paraquedas. Enfim voava.|Un manchot en parachute. Il volait enfin.|Ein Pinguin am Fallschirm. Endlich flog er.|Un pinguino col paracadute. Finalmente volava.
+2174|A flying penguin wasn't in any flight plan.|Pinguim voador não estava em nenhum plano de voo.|Le manchot volant ne figurait sur aucun plan de vol.|Ein fliegender Pinguin stand in keinem Flugplan.|Il pinguino volante non era in nessun piano di volo.
+2175|A blizzard. You can't see your own nose in there.|Uma nevasca. Lá dentro não se vê nem o nariz.|Un blizzard. Dedans, on ne voit pas son nez.|Ein Schneesturm. Da drin siehst du die eigene Nase nicht.|Una bufera. Dentro non si vede neanche il naso.
+2176|The blizzard was passing by at 200 an hour.|A nevasca passava por ali a 200 por hora.|Le blizzard passait par là à 200 à l'heure.|Der Schneesturm kam mit 200 Sachen vorbei.|La bufera passava di lì a 200 all'ora.
+2177|One of the base's weather balloons. So much for tomorrow's forecast.|Um balão meteorológico da base. Adeus à previsão de amanhã.|Un ballon météo de la base. Adieu le bulletin de demain.|Ein Wetterballon der Station. Das war es mit dem Wetterbericht für morgen.|Un pallone meteorologico della base. Addio bollettino di domani.
+2178|Clear {0} dangers with stunts|Livre-se de {0} perigos com acrobacias|Écarte {0} dangers avec des acrobaties|Räum {0} Gefahren mit Kunststücken weg|Togli di mezzo {0} pericoli con le acrobazie
+2179|Automatic|Automático|Automatique|Automatisch|Automatico
+2180|The scenery changes with each ship.|A paisagem muda com cada nave.|Le paysage change avec chaque engin.|Die Landschaft wechselt mit jedem Schiff.|Il paesaggio cambia con ogni nave.
+2181|Spain|Espanha|Espagne|Spanien|Spagna
+2182|Windmills, olive groves and Mount Teide in the distance.|Moinhos, olivais e o Teide ao fundo.|Des moulins, des oliviers et le Teide au loin.|Windmühlen, Olivenhaine und der Teide am Horizont.|Mulini, uliveti e il Teide sullo sfondo.
+2183|=|Sagrada Família|=|=|=
+2184|Begun in 1882. Its tallest tower is also the tallest of any church in the world.|Começou em 1882. Sua torre mais alta é também a mais alta de qualquer igreja do mundo.|Commencée en 1882. Sa plus haute tour est aussi la plus haute de toutes les églises du monde.|1882 begonnen. Ihr höchster Turm ist zugleich der höchste Kirchturm der Welt.|Iniziata nel 1882. La sua torre più alta è anche la più alta di qualsiasi chiesa al mondo.
+2185|Torre de Cristal, the tallest in Spain|Torre de Cristal, a mais alta da Espanha|Torre de Cristal, la plus haute d'Espagne|Torre de Cristal, der höchste Spaniens|Torre de Cristal, la più alta di Spagna
+2186|=|=|=|=|=
+2187|the Torre de Cristal|a Torre de Cristal|la Torre de Cristal|die Torre de Cristal|la Torre de Cristal
+2188|One of the four towers in the north of Madrid. There's a garden at the very top.|É uma das quatro torres do norte de Madri. No topo há um jardim.|L'une des quatre tours du nord de Madrid. Tout en haut, il y a un jardin.|Einer der vier Türme im Norden Madrids. Ganz oben gibt es einen Garten.|È una delle quattro torri a nord di Madrid. In cima c'è un giardino.
+2189|=|=|=|=|=
+2190|=|=|=|=|=
+2191|Mulhacén|o Mulhacén|le Mulhacén|der Mulhacén|il Mulhacén
+2192|The roof of the Iberian Peninsula. On clear days you can see Africa.|O teto da península Ibérica. Em dias claros se vê a África.|Le toit de la péninsule Ibérique. Par temps clair, on voit l'Afrique.|Das Dach der Iberischen Halbinsel. An klaren Tagen sieht man Afrika.|Il tetto della penisola iberica. Nei giorni limpidi si vede l'Africa.
+2193|Castles, lakes and the Alps.|Castelos, lagos e os Alpes.|Des châteaux, des lacs et les Alpes.|Burgen, Seen und die Alpen.|Castelli, laghi e le Alpi.
+2194|Berlin TV Tower|Torre de TV de Berlim|Tour de télévision de Berlin|Berliner Fernsehturm|Torre della TV di Berlino
+2195|Berlin Tower|torre de Berlim|tour de Berlin|Berliner Turm|torre di Berlino
+2196|the Berlin Tower|a torre de Berlim|la tour de Berlin|der Berliner Turm|la torre di Berlino
+2197|The ball turns: from the restaurant you go round the whole city while you eat.|A bola gira: do restaurante você dá a volta na cidade enquanto come.|La boule tourne : au restaurant, on fait le tour de la ville en mangeant.|Die Kugel dreht sich: Im Restaurant fährst du beim Essen einmal um die Stadt.|La sfera gira: dal ristorante fai il giro della città mentre mangi.
+2198|Matterhorn|Matterhorn|Cervin|Matterhorn|Cervino
+2199|Four faces, four ridges. First climbed in 1865.|Quatro faces, quatro arestas. Foi escalado pela primeira vez em 1865.|Quatre faces, quatre arêtes. Première ascension en 1865.|Vier Wände, vier Grate. 1865 zum ersten Mal bestiegen.|Quattro pareti, quattro creste. Scalato per la prima volta nel 1865.
+2200|Mont Blanc|Monte Branco|Mont Blanc|Mont Blanc|Monte Bianco
+2201|Its height changes a little each year, depending on the ice on top.|Sua altura muda um pouco a cada ano, conforme o gelo que tem em cima.|Sa hauteur change un peu chaque année, selon la glace au sommet.|Seine Höhe ändert sich jedes Jahr ein wenig, je nach Eis obendrauf.|La sua altezza cambia un po' ogni anno, a seconda del ghiaccio in cima.
+2202|Elbrus, the roof of Europe|Elbrus, o teto da Europa|Elbrouz, le toit de l'Europe|Elbrus, das Dach Europas|Elbrus, il tetto d'Europa
+2203|Elbrus|Elbrus|Elbrouz|Elbrus|Elbrus
+2204|Elbrus|o Elbrus|l'Elbrouz|der Elbrus|l'Elbrus
+2205|A sleeping volcano in the Caucasus, with two almost equal summits.|Um vulcão adormecido do Cáucaso, com dois picos quase iguais.|Un volcan endormi du Caucase, avec deux sommets presque égaux.|Ein schlafender Vulkan im Kaukasus mit zwei fast gleichen Gipfeln.|Un vulcano addormentato del Caucaso, con due cime quasi uguali.
+2206|Americas|América|Amérique|Amerika|America
+2207|Skyscrapers, prairies and the great canyon.|Arranha-céus, pradarias e o grande cânion.|Des gratte-ciel, des prairies et le grand canyon.|Wolkenkratzer, Prärie und der große Canyon.|Grattacieli, praterie e il grande canyon.
+2208|=|=|=|=|=
+2209|Built in 410 days. Lightning strikes it about twenty times a year.|Foi erguido em 410 dias. Cai um raio nele umas vinte vezes por ano.|Construit en 410 jours. La foudre le frappe une vingtaine de fois par an.|In 410 Tagen gebaut. Rund zwanzigmal im Jahr schlägt der Blitz ein.|Fu costruito in 410 giorni. Un fulmine lo colpisce una ventina di volte l'anno.
+2210|=|=|=|=|=
+2211|=|=|=|=|=
+2212|It's 1776 feet tall: the year the United States became independent.|Mede 1776 pés: o ano da independência dos Estados Unidos.|Il mesure 1776 pieds : l'année de l'indépendance des États-Unis.|1776 Fuß hoch: das Jahr der Unabhängigkeit der USA.|È alto 1776 piedi: l'anno dell'indipendenza degli Stati Uniti.
+2213|=|=|=|=|=
+2214|Popocatépetl|o Popocatépetl|le Popocatépetl|der Popocatépetl|il Popocatépetl
+2215|A wide-awake volcano 70 km from Mexico City. Its name means “smoking mountain”.|Um vulcão acordado a 70 km da Cidade do México. Seu nome significa “montanha que fumega”.|Un volcan bien réveillé à 70 km de Mexico. Son nom veut dire « montagne qui fume ».|Ein wacher Vulkan 70 km von Mexiko-Stadt. Sein Name bedeutet „rauchender Berg“.|Un vulcano sveglio a 70 km da Città del Messico. Il suo nome significa «monte che fuma».
+2216|Denali, the roof of North America|Denali, o teto da América do Norte|Denali, le toit de l'Amérique du Nord|Denali, das Dach Nordamerikas|Denali, il tetto del Nord America
+2217|=|=|=|=|=
+2218|It's in Alaska. Nearly 60 degrees below zero has been measured at the top.|Fica no Alasca. No topo já se mediram quase 60 graus negativos.|En Alaska. On y a mesuré près de 60 degrés sous zéro au sommet.|In Alaska. Oben wurden fast 60 Grad unter null gemessen.|È in Alaska. In cima si sono misurati quasi 60 gradi sotto zero.
+2219|Aconcagua, the roof of the Americas|Aconcágua, o teto da América|Aconcagua, le toit de l'Amérique|Aconcagua, das Dach Amerikas|Aconcagua, il tetto d'America
+2220|=|Aconcágua|=|=|=
+2221|The highest mountain in the world outside Asia.|A montanha mais alta do mundo fora da Ásia.|La plus haute montagne du monde hors d'Asie.|Der höchste Berg der Welt außerhalb Asiens.|La montagna più alta del mondo fuori dall'Asia.
+2222|Asia|Ásia|Asie|Asien|Asia
+2223|Pagodas, cherry trees and the highest peaks.|Pagodes, cerejeiras e os picos mais altos.|Des pagodes, des cerisiers et les plus hauts sommets.|Pagoden, Kirschbäume und die höchsten Gipfel.|Pagode, ciliegi e le cime più alte.
+2224|=|=|=|=|=
+2225|A 660-tonne ball hangs inside to damp the sway during typhoons.|Dentro pende uma bola de 660 toneladas que reduz o balanço nos tufões.|Une boule de 660 tonnes y est suspendue pour freiner le balancement pendant les typhons.|Innen hängt eine 660-Tonnen-Kugel, die bei Taifunen das Schwanken bremst.|Dentro è appesa una sfera da 660 tonnellate che frena l'oscillazione durante i tifoni.
+2226|Shanghai Tower|Torre de Xangai|Tour de Shanghai|Shanghai Tower|Torre di Shanghai
+2227|the Shanghai Tower|a Torre de Xangai|la tour de Shanghai|der Shanghai Tower|la Torre di Shanghai
+2228|It twists 120 degrees from bottom to top so the wind slides off.|Gira 120 graus de baixo para cima para o vento escorregar.|Elle tourne de 120 degrés de bas en haut pour que le vent glisse.|Dreht sich von unten nach oben um 120 Grad, damit der Wind abgleitet.|Ruota di 120 gradi dal basso in alto perché il vento scivoli via.
+2229|Mount Fuji|Monte Fuji|Mont Fuji|Fuji|Monte Fuji
+2230|=|=|=|=|=
+2231|Mount Fuji|o monte Fuji|le mont Fuji|der Fuji|il monte Fuji
+2232|It's a volcano. It last erupted in 1707.|É um vulcão. A última erupção foi em 1707.|C'est un volcan. Sa dernière éruption date de 1707.|Ein Vulkan. Zuletzt brach er 1707 aus.|È un vulcano. L'ultima eruzione è stata nel 1707.
+2233|The second highest and far harder. Nobody climbed it in winter until 2021.|A segunda mais alta e muito mais difícil. No inverno só foi escalada em 2021.|Le deuxième plus haut, et bien plus dur. Personne ne l'a gravi en hiver avant 2021.|Der zweithöchste und viel schwerer. Im Winter gelang es erst 2021.|La seconda più alta e molto più difficile. D'inverno nessuno l'ha scalata fino al 2021.
+2234|Desert|Deserto|Désert|Wüste|Deserto
+2235|Pyramids, palm trees and Kilimanjaro.|Pirâmides, palmeiras e o Kilimanjaro.|Des pyramides, des palmiers et le Kilimandjaro.|Pyramiden, Palmen und der Kilimandscharo.|Piramidi, palme e il Kilimangiaro.
+2236|Great Pyramid of Giza|Grande Pirâmide de Gizé|Grande Pyramide de Gizeh|Große Pyramide von Gizeh|Grande Piramide di Giza
+2237|Great Pyramid|Grande Pirâmide|Grande Pyramide|Große Pyramide|Grande Piramide
+2238|the Great Pyramid|a Grande Pirâmide|la Grande Pyramide|die Große Pyramide|la Grande Piramide
+2239|For about 3800 years people built nothing taller.|Por uns 3800 anos não houve nada mais alto feito por pessoas.|Pendant environ 3800 ans, l'homme n'a rien construit de plus haut.|Rund 3800 Jahre lang bauten Menschen nichts Höheres.|Per circa 3800 anni non ci fu niente di più alto costruito dall'uomo.
+2240|=|=|=|=|=
+2241|The highest peak in North Africa, in Morocco's Atlas Mountains.|O pico mais alto do norte da África, no Atlas do Marrocos.|Le plus haut sommet d'Afrique du Nord, dans l'Atlas marocain.|Der höchste Gipfel Nordafrikas, im marokkanischen Atlas.|La cima più alta del Nord Africa, nell'Atlante marocchino.
+2242|Mount Kenya|Monte Quênia|Mont Kenya|Mount Kenya|Monte Kenya
+2243|Mount Kenya|o monte Quênia|le mont Kenya|der Mount Kenya|il monte Kenya
+2244|What's left of a volcano that was once much taller.|O que resta de um vulcão que foi muito mais alto.|Ce qui reste d'un volcan autrefois bien plus haut.|Was von einem einst viel höheren Vulkan übrig ist.|Quel che resta di un vulcano che fu molto più alto.
+2245|Kilimanjaro, the roof of Africa|Kilimanjaro, o teto da África|Kilimandjaro, le toit de l'Afrique|Kilimandscharo, das Dach Afrikas|Kilimangiaro, il tetto d'Africa
+2246|=|=|Kilimandjaro|Kilimandscharo|Kilimangiaro
+2247|It has glaciers three degrees from the equator. Fewer every year.|Tem geleiras a três graus do equador. A cada ano, menos.|Il a des glaciers à trois degrés de l'équateur. Chaque année un peu moins.|Gletscher nur drei Grad vom Äquator. Jedes Jahr weniger.|Ha ghiacciai a tre gradi dall'equatore. Ogni anno di meno.
+2248|Antarctica|Antártida|Antarctique|Antarktis|Antartide
+2249|Ice, icebergs and southern lights.|Gelo, icebergs e auroras do sul.|De la glace, des icebergs et des aurores australes.|Eis, Eisberge und Südlichter.|Ghiaccio, iceberg e aurore australi.
+2250|Ross Ice Shelf|Barreira de gelo de Ross|Barrière de glace de Ross|Ross-Schelfeis|Barriera di ghiaccio di Ross
+2251|Ross Shelf|barreira de Ross|barrière de Ross|Ross-Schelfeis|barriera di Ross
+2252|the Ross Ice Shelf|a barreira de Ross|la barrière de Ross|das Ross-Schelfeis|la barriera di Ross
+2253|A cliff of floating ice almost as big as France.|Um penhasco de gelo flutuante quase do tamanho da França.|Une falaise de glace flottante presque aussi grande que la France.|Eine schwimmende Eisklippe, fast so groß wie Frankreich.|Una scogliera di ghiaccio galleggiante grande quasi quanto la Francia.
+2254|Observation Hill cross|Cruz de Observation Hill|Croix d'Observation Hill|Kreuz auf dem Observation Hill|Croce di Observation Hill
+2255|=|=|=|=|=
+2256|the Observation Hill cross|a cruz de Observation Hill|la croix d'Observation Hill|das Kreuz auf dem Observation Hill|la croce di Observation Hill
+2257|It was put up in 1913 in memory of Scott and his companions.|Foi colocada em 1913 em memória de Scott e seus companheiros.|Dressée en 1913 à la mémoire de Scott et de ses compagnons.|1913 zum Gedenken an Scott und seine Gefährten aufgestellt.|Fu messa nel 1913 in memoria di Scott e dei suoi compagni.
+2258|Mount Erebus|Monte Érebo|Mont Erebus|Mount Erebus|Monte Erebus
+2259|=|Érebo|=|=|=
+2260|Mount Erebus|o monte Érebo|le mont Erebus|der Mount Erebus|il monte Erebus
+2261|The southernmost active volcano on the planet. It has a lava lake.|O vulcão ativo mais ao sul do planeta. Tem um lago de lava.|Le volcan actif le plus au sud de la planète. Il a un lac de lave.|Der südlichste aktive Vulkan der Erde. Er hat einen Lavasee.|Il vulcano attivo più a sud del pianeta. Ha un lago di lava.
+2262|Mount Kirkpatrick|Monte Kirkpatrick|Mont Kirkpatrick|Mount Kirkpatrick|Monte Kirkpatrick
+2263|Mount Kirkpatrick|o monte Kirkpatrick|le mont Kirkpatrick|der Mount Kirkpatrick|il monte Kirkpatrick
+2264|Antarctica's first meat-eating dinosaur was found on its slopes.|Na encosta dele apareceu o primeiro dinossauro carnívoro da Antártida.|On a trouvé sur ses pentes le premier dinosaure carnivore d'Antarctique.|An seinem Hang fand man den ersten Fleischfresser unter den Dinosauriern der Antarktis.|Sulle sue pendici fu trovato il primo dinosauro carnivoro dell'Antartide.
+2265|Vinson, the roof of Antarctica|Vinson, o teto da Antártida|Vinson, le toit de l'Antarctique|Vinson, das Dach der Antarktis|Vinson, il tetto dell'Antartide
+2266|=|=|=|=|=
+2267|the Vinson Massif|o maciço Vinson|le massif Vinson|das Vinson-Massiv|il massiccio Vinson
+2268|Nobody had seen it until 1958. It was climbed eight years later.|Ninguém o tinha visto até 1958. Foi escalado oito anos depois.|Personne ne l'avait vu avant 1958. Il fut gravi huit ans plus tard.|Bis 1958 hatte ihn niemand gesehen. Acht Jahre später wurde er bestiegen.|Nessuno l'aveva visto fino al 1958. Fu scalato otto anni dopo.
+2269|Make 10 flights|Faça 10 voos|Fais 10 vols|Mach 10 Flüge|Fai 10 voli
+2270|Climb to 10 km|Suba a 10 km|Monte à 10 km|Steig auf 10 km|Sali a 10 km
+2271|Big Head|O cabeçudo|La Grosse Tête|Der Dickkopf|Il Testone
+2272|Throw water balloons at it: it's made of cardboard|Jogue balões de água: ele é de papelão|Lance-lui des bombes à eau : elle est en carton|Wirf Wasserbomben: Er ist aus Pappe|Tiragli gavettoni: è di cartapesta
+2273|It's turned to papier mâché!|Virou papel molhado!|Elle n'est plus que du papier mouillé !|Jetzt ist er nur noch nasses Papier!|È diventato carta bagnata!
+2274|It ran away from a street festival and has chased everyone since. It's hollow inside.|Fugiu de uma festa e desde então persegue todo mundo que vê. Por dentro é oco.|Échappée d'une fête de village, elle poursuit tout le monde depuis. Elle est creuse.|Lief von einem Straßenfest weg und jagt seitdem jeden. Innen ist er hohl.|È scappato da una festa di paese e da allora insegue chiunque. Dentro è vuoto.
+2275|The gargoyle|A gárgula|La gargouille|Der Wasserspeier|Il gargoyle
+2276|Collect bells: the ringing cracks it|Pegue sinos: o repique a racha|Ramasse des cloches : le carillon la fissure|Sammle Glocken: Das Läuten lässt ihn rissig werden|Raccogli campane: i rintocchi lo incrinano
+2277|It's turned back to stone!|Voltou a ser de pedra!|Elle est redevenue de pierre !|Er ist wieder aus Stein!|È tornato di pietra!
+2278|Eight centuries spouting water from the same cathedral. One Tuesday it decided to see the world.|Oito séculos jorrando água da mesma catedral. Uma terça-feira decidiu conhecer o mundo.|Huit siècles à cracher de l'eau de la même cathédrale. Un mardi, elle a voulu voir du pays.|Acht Jahrhunderte lang spie er Wasser von derselben Kathedrale. An einem Dienstag wollte er die Welt sehen.|Otto secoli a sputare acqua dalla stessa cattedrale. Un martedì ha deciso di girare il mondo.
+2279|The tornado|O tornado|La tornade|Der Tornado|Il tornado
+2280|Feed it anvils: they're too heavy for it|Dê bigornas: são pesadas demais para ele|Donne-lui des enclumes : trop lourdes pour elle|Gib ihm Ambosse: Die sind ihm zu schwer|Dagli incudini: pesano troppo per lui
+2281|It's down to a breeze!|Virou uma brisa!|Ce n'est plus qu'une brise !|Nur noch ein laues Lüftchen!|È diventato una brezza!
+2282|It collects cows, letterboxes and roofs. It gives nearly everything back, but never in the right place.|Coleciona vacas, caixas de correio e telhados. Devolve quase tudo, mas nunca no lugar.|Elle collectionne vaches, boîtes aux lettres et toits. Elle rend presque tout, mais jamais au bon endroit.|Sammelt Kühe, Briefkästen und Dächer. Gibt fast alles zurück, aber nie am richtigen Ort.|Colleziona mucche, cassette postali e tetti. Restituisce quasi tutto, ma mai al suo posto.
+2283|The golden scarab|O escaravelho de ouro|Le scarabée d'or|Der goldene Skarabäus|Lo scarabeo d'oro
+2284|Collect mirrors and send its sunlight back|Pegue espelhos e devolva o sol|Ramasse des miroirs et renvoie-lui le soleil|Sammle Spiegel und wirf ihm die Sonne zurück|Raccogli specchi e rimandagli il sole
+2285|It crumbles into sand!|Ele se desfaz em areia!|Il se change en sable !|Er zerfällt zu Sand!|Si dissolve in sabbia!
+2286|It guarded a tomb with a hundred and twenty traps. Nobody ever got to the second.|Guardava uma tumba com cento e vinte armadilhas. Ninguém passou da segunda.|Il gardait un tombeau aux cent vingt pièges. Personne n'a jamais atteint le deuxième.|Bewachte ein Grab mit hundertzwanzig Fallen. Bis zur zweiten kam nie jemand.|Custodiva una tomba con centoventi trappole. Nessuno è mai arrivato alla seconda.
+2287|The emperor penguin|O pinguim-imperador|Le manchot empereur|Der Kaiserpinguin|Il pinguino imperatore
+2288|Throw it fish and it'll calm down|Jogue peixes e a raiva dele passa|Lance-lui des poissons et sa colère passera|Wirf ihm Fische zu, dann beruhigt er sich|Tiragli pesci e gli passerà la rabbia
+2289|It's so full it fell asleep!|Dormiu de tão cheio!|Il s'est endormi, le ventre plein !|Vor lauter Fisch ist er eingeschlafen!|È così pieno che si è addormentato!
+2290|A real emperor: crown, cape and four thousand subjects. Not being able to fly drives him mad.|Imperador de verdade: tem coroa, capa e quatro mil súditos. Não poder voar o deixa furioso.|Un vrai empereur : couronne, cape et quatre mille sujets. Ne pas pouvoir voler le rend fou.|Ein echter Kaiser: Krone, Umhang und viertausend Untertanen. Dass er nicht fliegen kann, nimmt er übel.|Un vero imperatore: ha corona, mantello e quattromila sudditi. Il fatto di non volare lo manda in bestia.
+2291|a sweet|uma bala|un bonbon|ein Bonbon|una caramella
+2292|a chunk of rubble|um pedaço de entulho|un gravat|ein Mauerbrocken|un calcinaccio
+2293|a cow|uma vaca|une vache|eine Kuh|una mucca
+2294|a ball of sand|uma bola de areia|une boule de sable|eine Sandkugel|una palla di sabbia
+2295|a snowball|uma bola de neve|une boule de neige|ein Schneeball|una palla di neve
+2296|an icicle|um pingente de gelo|une stalactite|ein Eiszapfen|un ghiacciolo
+2297|A whack with the festival broom.|Uma vassourada de festa.|Un coup de balai de fête.|Ein Hieb mit dem Festbesen.|Una scopata da festa di paese.
+2298|Swept away. Literally.|Varrido. Literalmente.|Balayé. Littéralement.|Weggefegt. Buchstäblich.|Spazzato via. Letteralmente.
+2299|A sweet the size of a melon.|Uma bala do tamanho de um melão.|Un bonbon gros comme un melon.|Ein Bonbon, so groß wie eine Melone.|Una caramella grossa come un melone.
+2300|Sweet, but hard.|Doce, mas dura.|Doux, mais dur.|Süß, aber hart.|Dolce, ma dura.
+2301|A jet of eight-century-old water.|Um jato de água de oito séculos.|Un jet d'eau vieux de huit siècles.|Ein Wasserstrahl aus acht Jahrhunderten.|Un getto d'acqua di otto secoli.
+2302|That's what gargoyles are for. Unfortunately.|As gárgulas servem para isso. Infelizmente.|Les gargouilles sont faites pour ça. Hélas.|Dafür sind Wasserspeier da. Leider.|I gargoyle servono a questo. Purtroppo.
+2303|A chunk of cathedral. One of a kind.|Um pedaço de catedral. Peça única.|Un morceau de cathédrale. Pièce unique.|Ein Brocken Kathedrale. Einzelstück.|Un pezzo di cattedrale. Esemplare unico.
+2304|A piece of history has fallen. On you.|Caiu um pedaço de história. Em cima.|Un bout d'histoire est tombé. Sur toi.|Ein Stück Geschichte ist heruntergefallen. Auf dich.|È caduto un pezzo di storia. Addosso a te.
+2305|The wind turned you upside down.|O vento virou você do avesso.|Le vent t'a retourné.|Der Wind hat dich umgedreht.|Il vento ti ha capovolto.
+2306|A three-hundred-an-hour gust.|Uma rajada de trezentos por hora.|Une rafale à trois cents à l'heure.|Eine Böe mit dreihundert Sachen.|Una raffica a trecento all'ora.
+2307|A cow. She doesn't get it either.|Uma vaca. Ela também não entende.|Une vache. Elle non plus ne comprend pas.|Eine Kuh. Sie versteht es auch nicht.|Una mucca. Neanche lei ci capisce niente.
+2308|You hit a cow at two thousand metres.|Você bateu em uma vaca a dois mil metros.|Tu as percuté une vache à deux mille mètres.|Du hast in zweitausend Metern Höhe eine Kuh gerammt.|Hai urtato una mucca a duemila metri.
+2309|A sunbeam. The punishing kind.|Um raio de sol. Dos que castigam.|Un rayon de soleil. Du genre qui tape.|Ein Sonnenstrahl. Einer von der strengen Sorte.|Un raggio di sole. Di quelli che picchiano.
+2310|The scarab found the angle.|O escaravelho achou o ângulo.|Le scarabée a trouvé l'angle.|Der Skarabäus hat den Winkel gefunden.|Lo scarabeo ha trovato l'angolo giusto.
+2311|A ball of sand. It took centuries to roll.|Uma bola de areia. Levava séculos fazendo.|Une boule de sable. Il y travaillait depuis des siècles.|Eine Sandkugel. Er rollte sie seit Jahrhunderten.|Una palla di sabbia. Ci lavorava da secoli.
+2312|It was a much-loved ball.|Era uma bola muito, muito querida.|C'était une boule très, très aimée.|Diese Kugel wurde sehr geliebt.|Era una palla molto, molto amata.
+2313|Polar breath. Your thoughts have frozen.|Hálito polar. Congelou suas ideias.|Un souffle polaire. Tes idées ont gelé.|Polaratem. Dir sind die Gedanken eingefroren.|Alito polare. Ti si sono congelate le idee.
+2314|Proper cold, the kind that hurts.|Frio de verdade, do que dói.|Du vrai froid, celui qui fait mal.|Echte Kälte, die wehtut.|Freddo vero, di quello che fa male.
+2315|A very well-aimed snowball.|Uma bola de neve com ótima pontaria.|Une boule de neige très bien visée.|Ein sehr gut gezielter Schneeball.|Una palla di neve con un'ottima mira.
+2316|You've lost the snowball fight.|Você perdeu a guerra de neve.|Tu as perdu la bataille de boules de neige.|Du hast die Schneeballschlacht verloren.|Hai perso la battaglia a palle di neve.
+2317|An icicle. It fell with enthusiasm.|Um pingente de gelo. Caía com vontade.|Une stalactite. Elle tombait de bon cœur.|Ein Eiszapfen. Er fiel mit Begeisterung.|Un ghiacciolo. Cadeva con entusiasmo.
+2318|Made of ice, and pointy.|De gelo e com ponta.|En glace, et pointue.|Aus Eis und spitz.|Di ghiaccio e a punta.
+2319|Poof!|Puf!|Pouf !|Puff!|Puf!
+2320|Yum!|Nham!|Miam !|Mampf!|Gnam!
+2321|Diamonds|Losangos|Losanges|Rauten|Rombi
+2322|Ashlar|Silhares|Pierres de taille|Quader|Conci
+2323|Squall|Ventania|Bourrasque|Böe|Ventata
+2324|Rays|Raios|Rayons|Strahlen|Raggi
+2325|Snowflakes|Flocos|Flocons|Flocken|Fiocchi
+2326|Big Head|o cabeçudo|la Grosse Tête|den Dickkopf|il Testone
+2327|the gargoyle|a gárgula|la gargouille|den Wasserspeier|il gargoyle
+2328|the tornado|o tornado|la tornade|den Tornado|il tornado
+2329|the scarab|o escaravelho|le scarabée|den Skarabäus|lo scarabeo
+2330|the penguin|o pinguim|le manchot|den Pinguin|il pinguino
+2331|Harlequin|Arlequim|Arlequin|Harlekin|Arlecchino
+2332|Cathedral|Catedral|Cathédrale|Kathedrale|Cattedrale
+2333|Prairie|Pradaria|Prairie|Prärie|Prateria
+2334|Pharaoh|Faraó|Pharaon|Pharao|Faraone
+2335|Polar|Polar|Polaire|Polar|Polare
+2336|Stork|Cegonha|Cigogne|Storch|Cicogna
+2337|Diamond kite|Pipa losango|Cerf-volant losange|Rautendrachen|Aquilone a rombo
+2338|Goose|Ganso|Oie|Gans|Oca
+2339|Box kite|Pipa de caixa|Cerf-volant cellulaire|Kastendrachen|Aquilone a scatola
+2340|Bald eagle|Águia-careca|Aigle à tête blanche|Weißkopfseeadler|Aquila calva
+2341|Giant doughnut|Rosquinha gigante|Donut géant|Riesendonut|Ciambella gigante
+2342|Crane|Grou|Grue|Kranich|Gru
+2343|Carp kite|Pipa de carpa|Cerf-volant carpe|Karpfendrachen|Aquilone a carpa
+2344|Ibis|Íbis|Ibis|Ibis|Ibis
+2345|Flying carpet|Tapete voador|Tapis volant|Fliegender Teppich|Tappeto volante
+2346|Petrel|Petrel|Pétrel|Sturmvogel|Procellaria
+2347|Parachuting penguin|Pinguim de paraquedas|Manchot en parachute|Fallschirmpinguin|Pinguino col paracadute
+2348|Flies around there|Voa por ali|Vole dans le coin|Fliegt dort herum|Vola da quelle parti
+2349|Beat the boss|Vença o chefe|Bats le boss|Besiege den Boss|Batti il boss
+2350|From the sky to the Moon|Do céu à Lua|Du ciel à la Lune|Vom Himmel zum Mond|Dal cielo alla Luna
+2351|The planets next door|Planetas vizinhos|Les planètes d'à côté|Die Nachbarplaneten|Pianeti vicini
+2352|The giants and the ice|Os gigantes e o gelo|Les géantes et la glace|Riesen und Eis|I giganti e il ghiaccio
+2353|Off the map|Fora do mapa|Hors de la carte|Jenseits der Karte|Fuori dalla mappa
+2354|Bosses of sky and space|Chefes do céu e do espaço|Boss du ciel et de l'espace|Bosse aus Himmel und Weltall|Boss del cielo e dello spazio
+2355|Page complete: {0}|Página completa: {0}|Page complète : {0}|Seite komplett: {0}|Pagina completa: {0}
+2356|{0}. {1}: {2} of {3}|=|{0}. {1} : {2} sur {3}|{0}. {1}: {2} von {3}|{0}. {1}: {2} di {3}
+2357|Album complete. There's nothing left to photograph.|Álbum completo. Não falta nada para fotografar.|Album complet. Il ne reste rien à photographier.|Album komplett. Es gibt nichts mehr zu fotografieren.|Album completo. Non resta niente da fotografare.
+2358|Fly past each place and grab the camera beside it.|Passe por cada lugar e pegue a câmera ao lado.|Passe devant chaque lieu et attrape l'appareil photo à côté.|Flieg an jedem Ort vorbei und schnapp dir die Kamera daneben.|Passa da ogni luogo e prendi la macchina fotografica accanto.
+2359|No photo|Sem foto|Pas de photo|Kein Foto|Nessuna foto
+2360|The first hit ends it.|Na primeira batida acaba.|Au premier choc, c'est fini.|Beim ersten Treffer ist Schluss.|Al primo colpo finisce.
+2361|Coin hunt|Caça-moedas|Chasse aux pièces|Münzjagd|Caccia alle monete
+2362|40 seconds. What counts is the share of coins you take.|40 segundos. Conta a parte das moedas que você leva.|40 secondes. Ce qui compte, c'est la part de pièces ramassées.|40 Sekunden. Es zählt, welchen Anteil der Münzen du holst.|40 secondi. Conta la parte di monete che prendi.
+2363|Time trial|Contrarrelógio|Contre-la-montre|Zeitrennen|A cronometro
+2364|Reach the finish as fast as you can. Each hit adds 2 seconds.|Chegue à meta o quanto antes. Cada batida soma 2 segundos.|Atteins l'arrivée au plus vite. Chaque choc ajoute 2 secondes.|Erreiche das Ziel so schnell wie möglich. Jeder Treffer kostet 2 Sekunden.|Arriva al traguardo prima possibile. Ogni colpo aggiunge 2 secondi.
+2365|Gale|Vendaval|Tempête|Sturm|Burrasca
+2366|The wind shifts without warning and drags you along.|O vento muda sem avisar e arrasta você.|Le vent tourne sans prévenir et t'emporte.|Der Wind dreht ohne Vorwarnung und reißt dich mit.|Il vento cambia senza avvisare e ti trascina.
+2367|40 seconds. Skim the obstacles without touching them.|40 segundos. Passe raspando nos obstáculos sem tocar.|40 secondes. Frôle les obstacles sans les toucher.|40 Sekunden. Streife die Hindernisse, ohne sie zu berühren.|40 secondi. Sfiora gli ostacoli senza toccarli.
+2368|Duel|Duelo|Duel|Duell|Duello
+2369|A boss is waiting right after take-off.|Um chefe espera você logo na saída.|Un boss t'attend dès le décollage.|Gleich nach dem Start wartet ein Boss.|Un boss ti aspetta appena partito.
+2370|Running on fumes|No limite|Ric-rac|Auf den letzten Tropfen|Con il minimo
+2371|You start with 9 seconds of fuel. Each can adds 4 more.|Você sai com 9 segundos de combustível. Cada galão dá mais 4.|Tu pars avec 9 secondes de carburant. Chaque bidon en ajoute 4.|Du startest mit Treibstoff für 9 Sekunden. Jeder Kanister gibt 4 dazu.|Parti con 9 secondi di carburante. Ogni tanica ne aggiunge 4.
+2372|Row by row|Fila a fila|Rangée par rangée|Reihe um Reihe|Fila dopo fila
+2373|60 seconds. Complete rows back to back without missing a coin.|60 segundos. Complete filas seguidas sem deixar escapar uma moeda.|60 secondes. Enchaîne les rangées sans rater une seule pièce.|60 Sekunden. Schaffe Reihen am Stück, ohne eine Münze zu verpassen.|60 secondi. Completa file di seguito senza perdere una moneta.
+2374|One hit, full throttle|Uma batida e a toda velocidade|Un seul choc et à fond|Ein Treffer und Vollgas|Un colpo solo e a tutto gas
+2375|Rocks in the dark|Rochas no escuro|Des roches dans le noir|Felsen im Dunkeln|Rocce al buio
+2376|Reversed and windy|Invertido e com vento|À l'envers et dans le vent|Verkehrt herum und windig|Al contrario e col vento
+2377|In the dark, everything loose|No escuro e tudo solto|Dans le noir, tout en vrac|Im Dunkeln, alles los|Al buio e tutto sciolto
+2378|Fast and windy|Rápido e com vento|Vite et dans le vent|Schnell und windig|Veloce e col vento
+2379|In the dark, one hit only|No escuro e uma só batida|Dans le noir, un seul choc|Im Dunkeln, nur ein Treffer|Al buio e un colpo solo
+2380|Double Sunday|Domingo em dobro|Dimanche double|Doppelsonntag|Domenica doppia
+2381|. Worth double.|. Vale o dobro.|. Ça compte double.|. Zählt doppelt.|. Vale il doppio.
+2383|Take half its life|Tire metade da vida|Enlève-lui la moitié de sa vie|Nimm ihm das halbe Leben|Togligli metà vita
+2384|Beat it|Vença|Bats-le|Besiege ihn|Battilo
+2385|Without a hit|Sem uma batida|Sans un choc|Ohne Treffer|Senza un colpo
+2386|Under |Antes de |Moins de |Unter |Meno di 
+2387|Gold!|Ouro!|L'or !|Gold!|Oro!
+2388|{0} s left. {1}|Restam {0} s. {1}|Encore {0} s. {1}|Noch {0} s. {1}|Mancano {0} s. {1}
+2389|{0}% to go. {1}{2}|Faltam {0}%. {1}{2}|Encore {0} %. {1}{2}|Noch {0} %. {1}{2}|Manca il {0}%. {1}{2}
+2390|Gold under |Ouro antes de |L'or avant |Gold unter |Oro entro 
+2391|Silver under |Prata antes de |L'argent avant |Silber unter |Argento entro 
+2392|Bronze under |Bronze antes de |Le bronze avant |Bronze unter |Bronzo entro 
+2393|Go for the finish|Rumo à meta|Droit vers l'arrivée|Ab ins Ziel|Verso il traguardo
+2394|the Confetti trail|o rastro Confete|la traînée Confettis|die Spur Konfetti|la scia Coriandoli
+2395|Félicette the cat|Félicette, a gata|Félicette, la chatte|Félicette, die Katze|Félicette, la gatta
+2396|the Pearl colour|a cor Pérola|la couleur Perle|die Farbe Perle|il colore Perla
+2397|the Hologram colour|a cor Holograma|la couleur Hologramme|die Farbe Hologramm|il colore Ologramma
+2398|You have to last the 40 seconds.|É preciso aguentar os 40 segundos.|Il faut tenir les 40 secondes.|Du musst die 40 Sekunden durchhalten.|Bisogna arrivare ai 40 secondi.
+2399|You didn't make it to the finish this time.|Desta vez você não chegou à meta.|Cette fois, tu n'as pas atteint l'arrivée.|Diesmal hast du das Ziel nicht erreicht.|Stavolta non sei arrivato al traguardo.
+2400|For {0}: {1}.|Para {0}: {1}.|Pour {0} : {1}.|Für {0}: {1}.|Per {0}: {1}.
+2401|It won|Ele venceu|Il a gagné|Er hat gewonnen|Ha vinto lui
+2402|Didn't make it|Sem chegar|Pas arrivé|Nicht am Ziel|Non arrivato
+2403|{0} With {1}, {2}.|{0} Com {1}, {2}.|{0} Avec {1}, {2}.|{0} Schiff: {1s}, {2}.|{0} Con {1}, {2}.
+2404|on the {0} map|no mapa {0}|sur la carte {0}|Karte {0}|sulla mappa {0}
+2405|Your best today: {0}. |Sua melhor marca de hoje: {0}. |Ton meilleur score du jour : {0}. |Dein Bestwert heute: {0}. |Il tuo miglior risultato di oggi: {0}. 
+2406|Try it as many times as you like. |Pode repetir quantas vezes quiser. |Tu peux le refaire autant que tu veux. |Du kannst es beliebig oft versuchen. |Puoi ripeterla quante volte vuoi. 
+2407|{0} days in a row with a medal: +{1}% coins.|{0} dias seguidos com medalha: +{1}% de moedas.|{0} jours de suite avec une médaille : +{1} % de pièces.|{0} Tage in Folge mit Medaille: +{1} % Münzen.|{0} giorni di fila con medaglia: +{1}% di monete.
+2408|And every 15 more:|E a cada 15 a mais:|Et tous les 15 de plus :|Und je 15 weitere:|E ogni 15 in più:
+2409|a chest of coins|um baú de moedas|un coffre de pièces|eine Truhe voll Münzen|un forziere di monete
+2410|Today's is already yours. If you miss a day, the count waits for you.|O de hoje já é seu. Se faltar um dia, a conta espera por você.|Celui d'aujourd'hui est à toi. Si tu rates un jour, le compte t'attend.|Das heutige gehört dir schon. Fehlst du einen Tag, wartet die Zählung auf dich.|Quello di oggi è già tuo. Se salti un giorno, il conto ti aspetta.
+2411|Today's gift is still unopened.|O presente de hoje ainda está fechado.|Le cadeau du jour n'est pas encore ouvert.|Das heutige Geschenk ist noch zu.|Il regalo di oggi è ancora chiuso.
+2412|for your next flight|para o próximo voo|pour le prochain vol|für den nächsten Flug|per il prossimo volo
+2413|Turbo at take-off|Turbo na decolagem|Turbo au décollage|Turbo beim Start|Turbo al decollo
+2414|on your next flight|no próximo voo|au prochain vol|beim nächsten Flug|nel prossimo volo
+2415|Today's gift|Presente de hoje|Cadeau du jour|Geschenk des Tages|Regalo di oggi
+2416|Day {0} of 7. Tap the chest to open it|Dia {0} de 7. Toque no baú para abrir|Jour {0} sur 7. Touche le coffre pour l'ouvrir|Tag {0} von 7. Tippe auf die Truhe|Giorno {0} di 7. Tocca il forziere per aprirlo
+2417|stars|estrelas|étoiles|Sterne|stelle
+2418|Tomorrow:|Amanhã:|Demain :|Morgen:|Domani:
+2419|the big chest|o baú grande|le grand coffre|die große Truhe|il forziere grande
+2420|1 flight|1 voo|1 vol|1 Flug|1 volo
+2421|Pick one of these three specialities. It lasts while you fly this ship.|Escolha uma destas três especialidades. Dura enquanto você voar com esta nave.|Choisis l'une de ces trois spécialités. Elle dure tant que tu voles avec cet engin.|Wähl eine dieser drei Spezialitäten. Sie gilt, solange du dieses Schiff fliegst.|Scegli una di queste tre specialità. Dura finché voli con questa nave.
+2422|You have {0} legacies waiting. |{0} heranças esperam por você. |{0} héritages t'attendent. |{0} Erbstücke warten auf dich. |Ti aspettano {0} eredità. 
+2423|Keep one. The shorter it lasts, the stronger it is.|Fique com uma. Quanto menos dura, mais forte é.|Gardes-en un. Moins il dure, plus il est fort.|Behalte eins. Je kürzer es hält, desto stärker ist es.|Tienine una. Meno dura, più è forte.
+2424|On the loose in Spain, between 1 and 5 km|Anda solto pela Espanha, entre 1 e 5 km|En liberté en Espagne, entre 1 et 5 km|Läuft frei durch Spanien, zwischen 1 und 5 km|Gira libero per la Spagna, tra 1 e 5 km
+2425|Watches over Europe's rooftops|Vigia os telhados da Europa|Surveille les toits d'Europe|Bewacht Europas Dächer|Sorveglia i tetti d'Europa
+2426|Spins across the American prairies|Dá voltas pelas pradarias da América|Tourne dans les prairies d'Amérique|Dreht sich über Amerikas Prärien|Gira per le praterie d'America
+2427|Flies over the desert at noon|Voa sobre o deserto ao meio-dia|Vole au-dessus du désert à midi|Fliegt mittags über die Wüste|Vola sul deserto a mezzogiorno
+2428|Reigns over Antarctica|Reina na Antártida|Règne sur l'Antarctique|Herrscht über die Antarktis|Regna sull'Antartide
+2429|Only shows up here: {0}.|Só aparece aqui: {0}.|Ne se montre qu'ici : {0}.|Zeigt sich nur hier: {0}.|Si fa vedere solo qui: {0}.
+2430|The photo is taken by itself when you win.|A foto é tirada sozinha ao vencer.|La photo se prend toute seule quand tu gagnes.|Das Foto entsteht von selbst, wenn du gewinnst.|La foto si scatta da sola quando vinci.
+2431|Flies loose here: {0}. It doesn't show up on every flight.|Voa solto aqui: {0}. Não aparece em todos os voos.|Vole en liberté ici : {0}. On ne le voit pas à chaque vol.|Fliegt hier frei herum: {0}. Nicht bei jedem Flug.|Vola libero qui: {0}. Non compare in ogni volo.
+2432|It's at {0}. Fly past and grab the camera.|Está a {0}. Passe por lá e pegue a câmera.|C'est à {0}. Passe par là et attrape l'appareil photo.|Liegt auf {0}. Flieg vorbei und schnapp dir die Kamera.|È a {0}. Passa di lì e prendi la macchina fotografica.
+2433|The same game on your phone and tablet.|A mesma partida no celular e no tablet.|La même partie sur le téléphone et la tablette.|Derselbe Spielstand auf Handy und Tablet.|La stessa partita su telefono e tablet.
+2434|just now|agora mesmo|à l'instant|gerade eben|proprio ora
+2435|Offline. It will sync as soon as you're back.|Sem conexão. Sincroniza assim que voltar.|Hors ligne. Ça se synchronisera au retour.|Offline. Wird abgeglichen, sobald du wieder online bist.|Senza connessione. Si sincronizza appena torna.
+2436|Synced {0}.|Sincronizada {0}.|Synchronisée {0}.|Abgeglichen: {0}.|Sincronizzata {0}.
+2437|Sync devices again|Sincronizar aparelhos de novo|Resynchroniser les appareils|Geräte wieder abgleichen|Sincronizza di nuovo i dispositivi
+2438|Text backup|Cópia de segurança em texto|Sauvegarde en texte|Sicherung als Text|Copia di sicurezza in testo
+2439|The same game on all your devices|A mesma partida em todos os seus aparelhos|La même partie sur tous tes appareils|Derselbe Spielstand auf allen Geräten|La stessa partita su tutti i tuoi dispositivi
+2440|Join this device|Conectar este aparelho|Relier cet appareil|Dieses Gerät verbinden|Collega questo dispositivo
+2441|The code has 12 letters or numbers|O código tem 12 letras ou números|Le code a 12 lettres ou chiffres|Der Code hat 12 Buchstaben oder Ziffern|Il codice ha 12 lettere o numeri
+2442|There's no game with that code|Não há nenhuma partida com esse código|Aucune partie avec ce code|Kein Spielstand mit diesem Code|Nessuna partita con quel codice
+2443|Offline. Try again|Sem conexão. Tente de novo|Hors ligne. Réessaie|Offline. Versuch es noch mal|Senza connessione. Riprova
+2444|{0}, flight {1}. Tap again to continue it here|{0}, voo {1}. Toque de novo para continuar aqui|{0}, vol {1}. Touche encore pour la continuer ici|{0}, Flug {1}. Noch mal tippen, um hier weiterzuspielen|{0}, volo {1}. Tocca di nuovo per continuarla qui
+2445|=|=|=|=|=
+2446|My Far Out game|Minha partida de Far Out|Ma partie de Far Out|Mein Far-Out-Spielstand|La mia partita di Far Out
+2447|Link copied|Link copiado|Lien copié|Link kopiert|Link copiato
+2448|Send the link|Enviar o link|Envoyer le lien|Link senden|Invia il link
+2449|Copy the code above|Copie o código acima|Copie le code ci-dessus|Kopiere den Code oben|Copia il codice qui sopra
+2450|Your game stays here but stops syncing. Tap again|Sua partida fica aqui, mas para de sincronizar. Toque de novo|Ta partie reste ici, mais ne se synchronise plus. Touche encore|Dein Spielstand bleibt hier, wird aber nicht mehr abgeglichen. Noch mal tippen|La tua partita resta qui, ma smette di sincronizzarsi. Tocca di nuovo
+2451|Stop syncing this device|Parar de sincronizar este aparelho|Ne plus synchroniser cet appareil|Dieses Gerät nicht mehr abgleichen|Smetti di sincronizzare questo dispositivo
+2452|Play on several devices|Jogar em vários aparelhos|Jouer sur plusieurs appareils|Auf mehreren Geräten spielen|Gioca su più dispositivi
+2453|Create a code and type it once on your tablet or another phone. From then on they stay in step, and you can play offline too.|Crie um código e digite uma vez no tablet ou em outro celular. Daí em diante seguem juntos, e sem conexão também dá para jogar.|Crée un code et tape-le une fois sur ta tablette ou un autre téléphone. Ensuite, tout suit tout seul, et tu peux aussi jouer hors ligne.|Erstell einen Code und gib ihn einmal auf dem Tablet oder einem anderen Handy ein. Danach läuft alles von allein, und offline spielen geht auch.|Crea un codice e scrivilo una volta sul tablet o su un altro telefono. Da lì vanno insieme da soli, e puoi giocare anche senza connessione.
+2454|Create my code|Criar meu código|Créer mon code|Meinen Code erstellen|Crea il mio codice
+2455|Already have one? Type it here.|Já tem um? Digite aqui.|Tu en as déjà un ? Tape-le ici.|Hast du schon einen? Gib ihn hier ein.|Ne hai già uno? Scrivilo qui.
+2456|Sync now|Sincronizar agora|Synchroniser maintenant|Jetzt abgleichen|Sincronizza ora
+2457|It's the key to your game: don't post it.|É a chave da sua partida: não publique.|C'est la clé de ta partie : ne la publie pas.|Das ist der Schlüssel zu deinem Spielstand: Teil ihn nicht öffentlich.|È la chiave della tua partita: non pubblicarla.
+2458|Daily gift|Presente por entrar|Cadeau quotidien|Tägliches Geschenk|Regalo giornaliero
+2459|Open the gift|Abrir o presente|Ouvrir le cadeau|Geschenk öffnen|Apri il regalo
+2460|Photos|Fotos|Photos|Fotos|Foto
+2461|=|=|=|=|=
+2462|Duel: {0}|Duelo: {0}|Duel : {0}|Duell: {0}|Duello: {0}

@@ -1,36 +1,202 @@
 {
+ "id": "/",
  "name": "Far Out",
  "short_name": "Far Out",
  "description": "Empiezas en una caja de cartón y acabas más allá de los agujeros negros. 26 naves, 14 destinos y 19 jefes.",
- "start_url": "./",
- "scope": "./",
+ "lang": "es",
+ "dir": "ltr",
+ "start_url": "/",
+ "scope": "/",
  "display": "fullscreen",
  "display_override": [
   "fullscreen",
   "standalone"
  ],
  "orientation": "portrait",
- "background_color": "#1b4793",
+ "background_color": "#0a1550",
  "theme_color": "#1b4793",
- "lang": "es",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "prefer_related_applications": false,
+ "launch_handler": {
+  "client_mode": "focus-existing"
+ },
  "icons": [
   {
-   "src": "icon-192.png",
+   "src": "iconos/icono-48.png",
+   "sizes": "48x48",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-72.png",
+   "sizes": "72x72",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-96.png",
+   "sizes": "96x96",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-128.png",
+   "sizes": "128x128",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-144.png",
+   "sizes": "144x144",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-152.png",
+   "sizes": "152x152",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-167.png",
+   "sizes": "167x167",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "iconos/icono-256.png",
+   "sizes": "256x256",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-384.png",
+   "sizes": "384x384",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/icono-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "iconos/icono-1024.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "iconos/mascara-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "iconos/mascara-384.png",
+   "sizes": "384x384",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "iconos/mascara-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  },
+  {
+   "src": "iconos/mascara-1024.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "iconos/mono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "monochrome"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "capturas/telefono-1.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "El taller: cuatro mejoras para cada nave"
+  },
+  {
+   "src": "capturas/telefono-2.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Esquiva y recoge monedas"
+  },
+  {
+   "src": "capturas/telefono-4.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Jefes con ataques propios"
+  },
+  {
+   "src": "capturas/telefono-6.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "De camino a Saturno"
+  },
+  {
+   "src": "capturas/telefono-7.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "El agujero negro del centro de la galaxia"
+  },
+  {
+   "src": "capturas/pc-1.jpg",
+   "sizes": "1920x1080",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "El taller en pantalla grande"
+  },
+  {
+   "src": "capturas/pc-2.jpg",
+   "sizes": "1920x1080",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Un vuelo en pantalla grande"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Reto del día",
+   "short_name": "Reto",
+   "description": "La prueba de hoy",
+   "url": "/?ir=reto",
+   "icons": [
+    {
+     "src": "iconos/icono-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
   }
  ]
 }

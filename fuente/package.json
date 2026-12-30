@@ -1,0 +1,5 @@
+{
+ "private": true,
+ "description": "Construcción y pruebas de Far Out",
+ "devDependencies": { "acorn": "^8.14.0", "esbuild": "0.28.2", "playwright": "^1.49.0" }
+}

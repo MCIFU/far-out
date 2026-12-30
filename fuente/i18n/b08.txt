@@ -1,0 +1,180 @@
+2463|Each pet can do something different. Pick yours by tapping your pilot.|Cada mascote sabe fazer uma coisa diferente. Escolha a sua tocando no piloto.|Chaque mascotte sait faire quelque chose. Choisis la tienne en touchant ton pilote.|Jeder Begleiter kann etwas anderes. Tippe auf deinen Piloten, um ihn zu wählen.|Ogni mascotte sa fare una cosa diversa. Sceglila toccando il tuo pilota.
+2464|{0} near miss|{0} raspão|{0} frôlement|{0}-mal knapp|{0} sfioramento
+2465|{0} near misses|{0} raspões|{0} frôlements|{0}-mal knapp|{0} sfioramenti
+2466|{0} row|{0} fila|{0} rangée|{0} Reihe|{0} fila
+2467|{0} rows|{0} filas|{0} rangées|{0} Reihen|{0} file
+2468|Under {0} s|Antes de {0} s|Moins de {0} s|Unter {0} s|Meno di {0} s
+2469|{0} in a row|{0} seguidas|{0} d'affilée|{0} am Stück|{0} di fila
+2470|on the trip: {0s}|na viagem: {0s}|en route : {0s}|auf der Reise: {0s}|in viaggio: {0s}
+2471|Stars:|Estrelas:|Étoiles :|Sterne:|Stelle:
+2472|Language|Idioma|Langue|Sprache|Lingua
+2473|To the Moon|Rumo à Lua|Cap sur la Lune|Kurs zum Mond|Rotta per la Luna
+2474|Launching from|Decola de|Tu pars de|Start in|Decolli da
+2475|Destination|Destino|Destination|Ziel|Destinazione
+2476|Start from|Sair de|Partir de|Starten ab|Parti da
+2477|Back to my game|Voltar à minha partida|Retour à ma partie|Zurück zu meinem Spiel|Torna alla mia partita
+2478|Take off|Decolar|Décoller|Abheben|Decolla
+2479|Paused|Em pausa|En pause|Pause|In pausa
+2480|The pilot takes the chance to stretch.|O piloto aproveita para esticar as pernas.|Le pilote en profite pour se dégourdir les jambes.|Der Pilot vertritt sich kurz die Beine.|Il pilota ne approfitta per sgranchirsi le gambe.
+2481|Where do you take off from?|De onde você decola?|D'où décolles-tu ?|Von wo hebst du ab?|Da dove decolli?
+2482|The scenery, the landmarks, what you run into and the boss all change. The difficulty doesn't.|Mudam a paisagem, os monumentos, o que cruza seu caminho e o chefe. A dificuldade, não.|Le paysage, les monuments, ce que tu croises et le boss changent. Pas la difficulté.|Landschaft, Bauwerke, Hindernisse und Boss ändern sich. Die Schwierigkeit nicht.|Cambiano il paesaggio, i monumenti, quello che incontri e il boss. La difficoltà no.
+2483|Play area: slide your finger to move the rocket|Área de jogo: deslize o dedo para mover o foguete|Zone de jeu : fais glisser ton doigt pour déplacer la fusée|Spielfläche: Wische, um die Rakete zu bewegen|Area di gioco: scorri il dito per muovere il razzo
+2484|Hits it can take|Batidas que aguenta|Chocs encaissables|Treffer, die es aushält|Colpi che regge
+2485|Pause|Pausa|Pause|Pause|Pausa
+2486|Choose where you take off from|Escolher de onde decolar|Choisir d'où décoller|Startort wählen|Scegli da dove decollare
+2487|Errands and daily challenge|Tarefas e desafio do dia|Missions et défi du jour|Aufträge und Tagesaufgabe|Incarichi e sfida del giorno
+2488|Pilot, pet, paint and trail|Piloto, mascote, pintura e rastro|Pilote, mascotte, peinture et traînée|Pilot, Begleiter, Lackierung und Spur|Pilota, mascotte, vernice e scia
+2489|Venera 13|a Venera 13|Venera 13|Venera 13|la Venera 13
+2490|Helios 2|a Helios 2|Helios 2|Helios 2|la Helios 2
+2491|Voyager 2|a Voyager 2|Voyager 2|Voyager 2|la Voyager 2
+2492|Voyager 1|a Voyager 1|Voyager 1|Voyager 1|la Voyager 1
+2493|1 flight left|resta 1 voo|encore 1 vol|noch 1 Flug|resta 1 volo
+2494|<b>{0}</b> in {1} {1?flight:flights}. You earn {2} coins.|<b>{0}</b> em {1} {1?voo:voos}. Você ganha {2} moedas.|<b>{0}</b> en {1} {1?vol:vols}. Tu gagnes {2} pièces.|<b>{0}</b> in {1} {1?Flug:Flügen}. Du bekommst {2} Münzen.|<b>{0}</b> in {1} {1?volo:voli}. Guadagni {2} monete.
+2495|Helios|Hélio|Hélios|Helios|Elio
+2496|the Great Red Spot|a Grande Mancha|la Grande Tache|den Großen Fleck|la Grande Macchia
+2497|Floaty|Flutuante|Flottant|Schwebend|Fluttuante
+2498|Under sail|À vela|À la voile|Unter Segeln|A vela
+2499|In pulses|Aos pulsos|Par à-coups|In Schüben|A impulsi
+2500|Flat out. Always flat out.|A fundo. Sempre a fundo.|À fond. Toujours à fond.|Vollgas. Immer Vollgas.|A tutto gas. Sempre a tutto gas.
+2501|Sputnik 2|o Sputnik 2|Spoutnik 2|Sputnik 2|lo Sputnik 2
+2502|the Sagrada Familia|a Sagrada Família|la Sagrada Familia|die Sagrada Familia|la Sagrada Familia
+2503|the Matterhorn|o Matterhorn|le Cervin|das Matterhorn|il Cervino
+2504|Mont Blanc|o Monte Branco|le mont Blanc|der Mont Blanc|il Monte Bianco
+2505|the Empire State|o Empire State|l'Empire State|das Empire State|l'Empire State
+2506|One World Trade Center|o One World Trade Center|le One World Trade Center|das One World Trade Center|il One World Trade Center
+2507|Denali|o Denali|le Denali|der Denali|il Denali
+2508|Aconcagua|o Aconcágua|l'Aconcagua|der Aconcagua|l'Aconcagua
+2509|Taipei 101|o Taipei 101|Taipei 101|der Taipei 101|il Taipei 101
+2510|K2|o K2|le K2|der K2|il K2
+2511|Toubkal|o Toubkal|le Toubkal|der Toubkal|il Toubkal
+2512|Mount Kenya|monte Quênia|mont Kenya|Mount Kenya|monte Kenya
+2513|Kilimanjaro|o Kilimanjaro|le Kilimandjaro|der Kilimandscharo|il Kilimangiaro
+2514|Mount Kirkpatrick|monte Kirkpatrick|mont Kirkpatrick|Mount Kirkpatrick|monte Kirkpatrick
+2515|In the dark|No escuro|Dans le noir|Im Dunkeln|Al buio
+2516|<i>Streak ×{0}</i>|<i>Sequência ×{0}</i>|<i>Série ×{0}</i>|<i>Serie ×{0}</i>|<i>Serie ×{0}</i>
+2517|{0} to {1} s|{0} a {1} s|{0} à {1} s|{0} bis {1} s|da {0} a {1} s
+2518|<b>Legacies:</b> {0}.|<b>Heranças:</b> {0}.|<b>Héritages :</b> {0}.|<b>Erbstücke:</b> {0}.|<b>Eredità:</b> {0}.
+2519|{0} min ago|há {0} min|il y a {0} min|vor {0} min|{0} min fa
+2520|{0} h ago|há {0} h|il y a {0} h|vor {0} h|{0} h fa
+2521|{0} d ago|há {0} d|il y a {0} j|vor {0} T|{0} g fa
+2522|{0}!|{0}!|{0} !|{0}!|{0}!
+2523|Europe |Europa |Europe |Europa |Europa 
+2524|{0} With {1}.|{0} Com {1}.|{0} Avec {1}.|{0} Schiff: {1s}.|{0} Con {1}.
+2525|{0}%|{0}%|{0} %|{0} %|{0}%
+2526|=|=|{0} : {1}|=|=
+2527|<b>Specialities:</b> {0}. |<b>Especialidades:</b> {0}. |<b>Spécialités :</b> {0}. |<b>Spezialitäten:</b> {0}. |<b>Specialità:</b> {0}. 
+2529|Searching…|Procurando…|Recherche…|Suche läuft…|Ricerca…
+2528|Syncing…|Sincronizando…|Synchronisation…|Wird abgeglichen…|Sincronizzazione…
+2530|Press back again to leave|Toque em voltar de novo para sair|Appuie encore sur retour pour quitter|Zum Verlassen noch mal Zurück drücken|Premi ancora indietro per uscire
+
+2531|Common|Comum|Commune|Normal|Comune
+2532|Rare|Rara|Rare|Selten|Rara
+2533|=|=|=|=|=
+2534|You climb {0}% faster.|Você sobe {0}% mais rápido.|Tu montes {0} % plus vite.|Du steigst {0} % schneller.|Sali il {0}% più veloce.
+2535|Turbos last {0} s longer.|Os turbos duram {0} s a mais.|Les turbos durent {0} s de plus.|Turbos halten {0} s länger.|I turbo durano {0} s in più.
+2536|Flying start|Arrancada de feira|Départ canon|Blitzstart|Partenza a razzo
+2537|For the first ten seconds you climb {0}% faster.|Nos primeiros dez segundos você sobe {0}% mais rápido.|Pendant les dix premières secondes, tu montes {0} % plus vite.|In den ersten zehn Sekunden steigst du {0} % schneller.|Nei primi dieci secondi sali il {0}% più veloce.
+2538|{0}% more turbos show up.|Aparecem {0}% mais turbos.|Il y a {0} % de turbos en plus.|Es tauchen {0} % mehr Turbos auf.|Compaiono il {0}% di turbo in più.
+2539|The ship answers your finger {0}% faster.|A nave responde {0}% mais rápido ao dedo.|Le vaisseau répond {0} % plus vite au doigt.|Das Schiff reagiert {0} % schneller auf den Finger.|La nave risponde al dito il {0}% più in fretta.
+2540|New springs|Molas novas|Ressorts neufs|Neue Federn|Molle nuove
+2541|Stunts recharge {0}% sooner.|As acrobacias recarregam {0}% antes.|Les acrobaties se rechargent {0} % plus vite.|Kunststücke laden {0} % schneller nach.|Le acrobazie si ricaricano il {0}% prima.
+2542|The launch boost lasts three seconds longer.|O impulso de largada dura três segundos a mais.|L’élan du départ dure trois secondes de plus.|Der Startschub hält drei Sekunden länger.|La spinta di partenza dura tre secondi in più.
+2543|You fly {0}% longer.|Você voa {0}% mais tempo.|Tu voles {0} % plus longtemps.|Du fliegst {0} % länger.|Voli il {0}% più a lungo.
+2544|Fuel cans fill {0}% more.|Os galões enchem {0}% mais.|Les bidons remplissent {0} % de plus.|Kanister füllen {0} % mehr.|Le taniche riempiono il {0}% in più.
+2545|{0}% more fuel cans show up.|Aparecem {0}% mais galões.|Il y a {0} % de bidons en plus.|Es tauchen {0} % mehr Kanister auf.|Compaiono il {0}% di taniche in più.
+2546|When you run dry, {0}% of a tank extra. Once per flight.|Ao ficar sem combustível, {0}% de tanque extra. Uma vez por voo.|À sec, {0} % de réservoir en plus. Une fois par vol.|Wenn der Tank leer ist: {0} % extra. Einmal pro Flug.|Quando resti a secco, un {0}% di serbatoio extra. Una volta per volo.
+2547|Every full row of coins gives you {0} s of fuel.|Cada fila de moedas completa dá {0} s de combustível.|Chaque rangée de pièces complète te donne {0} s de carburant.|Jede volle Münzreihe gibt dir {0} s Treibstoff.|Ogni fila di monete completa ti dà {0} s di carburante.
+2548|You can take {0} more hits.|Você aguenta mais {0} batidas.|Tu encaisses {0} chocs de plus.|Du hältst {0} Treffer mehr aus.|Resisti a {0} colpi in più.
+2549|After a hit, {0} s more of safety.|Depois de uma batida, {0} s a mais em segurança.|Après un choc, {0} s de plus à l’abri.|Nach einem Treffer {0} s länger geschützt.|Dopo un colpo, {0} s in più al sicuro.
+2550|Takes up {0}% less room: it fits through narrower gaps.|Ocupa {0}% menos: passa por vãos mais estreitos.|Prend {0} % de place en moins : il passe dans des trous plus étroits.|Braucht {0} % weniger Platz und passt durch engere Lücken.|Occupa il {0}% in meno: passa in varchi più stretti.
+2551|Repairs one hit every {0} seconds.|Conserta uma batida a cada {0} segundos.|Répare un choc toutes les {0} secondes.|Repariert alle {0} Sekunden einen Treffer.|Ripara un colpo ogni {0} secondi.
+2552|Go {0} seconds without a hit and you get a shield.|Fique {0} segundos sem bater e ganhe um escudo.|Tiens {0} secondes sans choc et tu gagnes un bouclier.|Bleib {0} Sekunden ohne Treffer und du bekommst einen Schild.|Resta {0} secondi senza colpi e ottieni uno scudo.
+2553|The magnet reaches {0}% farther.|O ímã alcança {0}% mais longe.|L’aimant porte {0} % plus loin.|Der Magnet reicht {0} % weiter.|Il magnete arriva il {0}% più lontano.
+2554|{0}% more coins.|{0}% mais moedas.|{0} % de pièces en plus.|{0} % mehr Münzen.|Il {0}% di monete in più.
+2555|One in every {0} coins is a big one.|Uma em cada {0} moedas sai grande.|Une pièce sur {0} est une grosse.|Eine von {0} Münzen ist eine große.|Una moneta su {0} è grande.
+2556|The giant magnet and double coins last {0}% longer.|O ímã gigante e as moedas em dobro duram {0}% mais.|L’aimant géant et les pièces doubles durent {0} % de plus.|Riesenmagnet und doppelte Münzen halten {0} % länger.|Il magnete gigante e le monete doppie durano il {0}% in più.
+2557|Every {0} seconds it pulls in everything on screen.|A cada {0} segundos atrai tudo o que está na tela.|Toutes les {0} secondes, il attire tout ce qui est à l’écran.|Alle {0} Sekunden zieht er alles auf dem Bildschirm an.|Ogni {0} secondi attira tutto ciò che c’è sullo schermo.
+2558|Parts cost you {0}% less.|As peças custam {0}% menos.|Les pièces te coûtent {0} % de moins.|Teile kosten dich {0} % weniger.|I pezzi ti costano il {0}% in meno.
+2559|While you fly this ship|Enquanto usar esta nave|Tant que tu as ce vaisseau|Solange du dieses Schiff fliegst|Finché usi questa nave
+2560|Loot: {0} coins and an upgrade to choose in the workshop|Saque: {0} moedas e uma melhoria para escolher na oficina|Butin : {0} pièces et une amélioration à choisir à l’atelier|Beute: {0} Münzen und eine Verbesserung zur Wahl in der Werkstatt|Bottino: {0} monete e un miglioramento da scegliere in officina
+2561|Dust storms|Tempestades de poeira|Tempêtes de poussière|Staubstürme|Tempeste di polvere
+2562|When it blows, steer the other way|Quando soprar, compense para o outro lado|Quand ça souffle, compense de l’autre côté|Wenn es weht, steuere dagegen|Quando soffia, compensa dall’altra parte
+2563|Flares|Labaredas|Éruptions|Flammenstöße|Fiammate
+2564|Leave the lane before it burns|Saia da faixa antes que ela queime|Sors du couloir avant qu’il brûle|Raus aus der Bahn, bevor sie brennt|Esci dalla corsia prima che bruci
+2565|Jupiter lightning|Raios de Júpiter|Éclairs de Jupiter|Jupiterblitze|Fulmini di Giove
+2566|Where it sparks, it strikes|Onde faísca, cai|Là où ça crépite, ça tombe|Wo es funkt, schlägt es ein|Dove scintilla, cade
+2567|Ice rain|Chuva de gelo|Pluie de glace|Eisregen|Pioggia di ghiaccio
+2568|Find the gap in each row|Procure o vão de cada fila|Cherche le trou de chaque rangée|Such die Lücke in jeder Reihe|Cerca il varco in ogni fila
+2569|Diamond rain|Chuva de diamantes|Pluie de diamants|Diamantregen|Pioggia di diamanti
+2570|Supersonic wind|Vento supersônico|Vent supersonique|Überschallwind|Vento supersonico
+2571|It pushes you and brings ice|Empurra você e traz gelo|Il te pousse et apporte de la glace|Er schiebt dich und bringt Eis|Ti spinge e porta ghiaccio
+2572|Pitch dark|Noite fechada|Nuit noire|Stockfinster|Buio pesto
+2573|You only see what is close|Você só vê o que está perto|Tu ne vois que ce qui est proche|Du siehst nur, was nah ist|Vedi solo ciò che è vicino
+2574|Cosmic rays|Raios cósmicos|Rayons cosmiques|Kosmische Strahlen|Raggi cosmici
+2575|Leave the lane before they burn|Saia da faixa antes que queimem|Sors du couloir avant qu’ils brûlent|Raus aus der Bahn, bevor sie brennen|Esci dalla corsia prima che brucino
+2576|Bad-tempered star|Estrela de mau humor|Étoile de mauvais poil|Schlecht gelaunter Stern|Stella di cattivo umore
+2577|It blows and throws flares|Sopra e solta labaredas|Elle souffle et crache des flammes|Er bläst und spuckt Flammen|Soffia e lancia fiammate
+2578|Nebula dust|Poeira de nebulosa|Poussière de nébuleuse|Nebelstaub|Polvere di nebulosa
+2579|It blocks the view and brings plasma|Tapa a vista e traz plasma|Elle cache la vue et apporte du plasma|Er nimmt die Sicht und bringt Plasma|Copre la vista e porta plasma
+2580|Gravity tugs|Puxões de gravidade|Coups de gravité|Schwerkraftrucke|Strattoni di gravità
+2581|Everything wants to fall to the centre|Tudo quer cair no centro|Tout veut tomber vers le centre|Alles will ins Zentrum fallen|Tutto vuole cadere al centro
+2582|Anything can happen here|Aqui pode acontecer de tudo|Ici, tout peut arriver|Hier kann alles passieren|Qui può succedere di tutto
+2583|Uncharted territory|Território sem mapa|Territoire sans carte|Gebiet ohne Karte|Territorio senza mappa
+2584|Wind: steer against it|Vento: compense|Vent : compense|Wind: gegensteuern|Vento: compensa
+2585|{0} upgrades to choose|{0} melhorias para escolher|{0} améliorations à choisir|{0} Verbesserungen zur Wahl|{0} miglioramenti da scegliere
+2586|Boss loot to open|Saque de chefe para abrir|Butin de boss à ouvrir|Bossbeute zum Öffnen|Bottino del boss da aprire
+2587|Upgrade to choose|Melhoria para escolher|Amélioration à choisir|Verbesserung zur Wahl|Miglioramento da scegliere
+2588|You won it from a boss|Você ganhou de um chefe|Tu l’as gagnée contre un boss|Von einem Boss gewonnen|L’hai vinto a un boss
+2589|For completing a section of the ship|Por completar uma seção da nave|Pour avoir complété une partie du vaisseau|Für einen fertigen Schiffsbereich|Per aver completato una sezione della nave
+2590|All five parts fitted|As cinco peças montadas|Les cinq pièces montées|Alle fünf Teile montiert|Tutti e cinque i pezzi montati
+2591|Choose upgrade|Escolher melhoria|Choisir|Auswählen|Scegli
+2592|Boss loot|Saque do chefe|Butin de boss|Bossbeute|Bottino del boss
+2593|You beat a boss: take an upgrade.|Você venceu um chefe: leve uma melhoria.|Tu as battu un boss : prends une amélioration.|Du hast einen Boss besiegt: Nimm eine Verbesserung.|Hai battuto un boss: prendi un miglioramento.
+2594|You fitted all five parts: take an upgrade.|Você montou as cinco peças: leve uma melhoria.|Tu as monté les cinq pièces : prends une amélioration.|Alle fünf Teile montiert: Nimm eine Verbesserung.|Hai montato i cinque pezzi: prendi un miglioramento.
+2596|Decide later|Decidir mais tarde|Décider plus tard|Später entscheiden|Decidi più tardi
+2597|Take it|Ficar com ela|La prendre|Nehmen|Prendilo
+2598|Upgrade earned|Melhoria ganha|Amélioration gagnée|Verbesserung verdient|Miglioramento ottenuto
+2599|Choose it whenever you like with the gold button|Escolha quando quiser no botão dourado|Choisis-la quand tu veux avec le bouton doré|Wähle sie, wann du willst, über den goldenen Knopf|Sceglilo quando vuoi con il pulsante dorato
+2600|Double-tap the screen, or use the button. Nothing hurts you while you do it, nor for the next second.|Toque duas vezes na tela, ou no botão. Nada machuca você durante a acrobacia, nem no segundo seguinte.|Touche deux fois l’écran, ou le bouton. Rien ne te blesse pendant la figure, ni la seconde d’après.|Tippe zweimal auf den Bildschirm oder nutze den Knopf. Währenddessen und eine Sekunde danach kann dir nichts passieren.|Tocca due volte lo schermo, o il pulsante. Niente ti ferisce mentre la fai, né nel secondo dopo.
+2601|Active upgrades|Melhorias ativas|Améliorations actives|Aktive Verbesserungen|Miglioramenti attivi
+2602|<p>{0}: +{1}% coins forever.</p>|<p>{0}: +{1}% de moedas para sempre.</p>|<p>{0} : +{1} % de pièces pour toujours.</p>|<p>{0}: +{1} % Münzen für immer.</p>|<p>{0}: +{1}% di monete per sempre.</p>
+2603|One boss beaten|Um chefe vencido|Un boss vaincu|Ein Boss besiegt|Un boss sconfitto
+2604|{0} different bosses beaten|{0} chefes diferentes vencidos|{0} boss différents vaincus|{0} verschiedene Bosse besiegt|{0} boss diversi sconfitti
+2605|Choose|Escolher|Choisir|Wählen|Scegli
+2606|The fifth part of each kind lets you choose one of three upgrades.|A quinta peça de cada tipo dá uma melhoria à escolha entre três.|La cinquième pièce de chaque type te donne une amélioration à choisir parmi trois.|Das fünfte Teil jeder Art bringt dir eine von drei Verbesserungen zur Wahl.|Il quinto pezzo di ogni tipo ti dà un miglioramento a scelta fra tre.
+2607|Upgrades that last only a few flights are the strongest.|As melhorias que duram poucos voos são as mais fortes.|Les améliorations qui durent peu de vols sont les plus fortes.|Verbesserungen, die nur wenige Flüge halten, sind die stärksten.|I miglioramenti che durano pochi voli sono i più forti.
+2608|From finished sections and bosses|De seções completas e de chefes|Des parties complètes et des boss|Aus fertigen Bereichen und von Bossen|Da sezioni complete e da boss
+2609|From finished sections|De seções completas|Des parties complètes|Aus fertigen Bereichen|Da sezioni complete
+2610|Tap a card|Toque em uma carta|Touche une carte|Tippe auf eine Karte|Tocca una carta
+2611|Copy|Copiar|Copier|Kopieren|Copia
+2612|Press and hold the text to copy it|Segure o texto e copie|Appuie longuement sur le texte et copie-le|Halte den Text gedrückt und kopiere ihn|Tieni premuto il testo e copialo
+2613|A piece of the text is missing|Falta um pedaço do texto|Il manque un bout du texte|Vom Text fehlt ein Stück|Manca un pezzo del testo
+2614|That is not a copy of the game|Isso não é uma cópia do jogo|Ce n’est pas une copie du jeu|Das ist keine Kopie des Spiels|Questa non è una copia del gioco
+2615|Back|Voltar|Retour|Zurück|Indietro
+2616|Backup|Cópia de segurança|Sauvegarde|Sicherung|Copia di sicurezza
+2617|Move your game|Passar o jogo|Transférer la partie|Spielstand übertragen|Trasferisci la partita
+2618|Game shared. |Jogo compartilhado. |Partie partagée. |Spielstand geteilt. |Partita condivisa. 
+2619|Type it on the other device, under Settings, Move your game. Good for {0} more.|Digite no outro aparelho, em Ajustes, Passar o jogo. Vale por mais {0}.|Écris-le sur l’autre appareil, dans Réglages, Transférer la partie. Valable encore {0}.|Gib ihn auf dem anderen Gerät ein: Einstellungen, Spielstand übertragen. Noch {0} gültig.|Scrivilo sull’altro dispositivo, in Impostazioni, Trasferisci la partita. Vale ancora {0}.
+2621|Give me another code|Me dê outro código|Donne-moi un autre code|Neuen Code holen|Dammi un altro codice
+2622|Give me a code|Me dê um código|Donne-moi un code|Code holen|Dammi un codice
+2623|One moment…|Um momento…|Un instant…|Einen Moment…|Un momento…
+2624|Too many tries. Wait a minute|Muitas tentativas. Espere um minuto|Trop d’essais. Attends une minute|Zu viele Versuche. Warte eine Minute|Troppi tentativi. Aspetta un minuto
+2625|Find the game|Buscar o jogo|Chercher la partie|Spielstand suchen|Cerca la partita
+2626|Type the code|Digite o código|Écris le code|Code eingeben|Scrivi il codice
+2627|That code does not exist or has expired|Esse código não existe ou expirou|Ce code n’existe pas ou a expiré|Diesen Code gibt es nicht oder er ist abgelaufen|Quel codice non esiste o è scaduto
+2628|{0}, flight {1}. Tap to continue it here|{0}, voo {1}. Toque para continuar aqui|{0}, vol {1}. Touche pour la continuer ici|{0}, Flug {1}. Tippe, um hier weiterzuspielen|{0}, volo {1}. Tocca per continuarla qui
+2629|Game moved: they now stay in step|Jogo trazido: agora andam juntos|Partie récupérée : elles avancent ensemble|Übertragen: Beide laufen jetzt gemeinsam|Partita trasferita: ora vanno insieme
+2630|Stop sharing on this device|Parar de compartilhar neste aparelho|Ne plus partager sur cet appareil|Auf diesem Gerät nicht mehr teilen|Smetti di condividere su questo dispositivo
+2631|Take it to another device|Levar para outro aparelho|L’emporter sur un autre appareil|Auf ein anderes Gerät bringen|Portala su un altro dispositivo
+2632|Bring it from another device|Trazer de outro aparelho|La récupérer d’un autre appareil|Von einem anderen Gerät holen|Prendila da un altro dispositivo
+2633|Inside Claude, your game goes with your account: open it on another device with the same account and there it is.|Dentro do Claude, seu jogo vai com a sua conta: abra em outro aparelho com a mesma conta e ele estará lá.|Dans Claude, ta partie suit ton compte : ouvre le jeu sur un autre appareil avec le même compte et elle sera là.|In Claude gehört der Spielstand zu deinem Konto: Öffne das Spiel mit demselben Konto auf einem anderen Gerät und er ist da.|Dentro Claude la partita segue il tuo account: apri il gioco su un altro dispositivo con lo stesso account e la troverai.
+2634|Continue on the web|Continuar o jogo na web|Continuer sur le web|Im Web weiterspielen|Continua sul web
+2635|Backup: keep this text wherever you like. With it you get your game back exactly as it is now.|Cópia de segurança: guarde este texto onde quiser. Com ele você recupera o jogo do jeito que está agora.|Sauvegarde : garde ce texte où tu veux. Il te rend la partie telle qu’elle est maintenant.|Sicherung: Bewahre diesen Text auf, wo du willst. Damit holst du den Spielstand genau so zurück.|Copia di sicurezza: conserva questo testo dove vuoi. Con esso recuperi la partita com’è adesso.
+2636|To get it back, paste the text here.|Para recuperar, cole o texto aqui.|Pour la récupérer, colle le texte ici.|Zum Zurückholen den Text hier einfügen.|Per recuperarla, incolla qui il testo.
+2637|=|=|=|=|=
+2639|Copy of your game|Cópia do jogo|Copie de la partie|Kopie des Spielstands|Copia della partita
+2640|Text of a backup|Texto de uma cópia|Texte d’une sauvegarde|Text einer Sicherung|Testo di una copia
+2641|I give you a short code to type on the other device.|Eu dou um código curto para digitar no outro aparelho.|Je te donne un code court à écrire sur l’autre appareil.|Du bekommst einen kurzen Code für das andere Gerät.|Ti do un codice corto da scrivere sull’altro dispositivo.
+2642|Short code|Código curto|Code court|Kurzer Code|Codice corto
+
+2643|Privacy|Privacidade|Confidentialité|Datenschutz|Privacy

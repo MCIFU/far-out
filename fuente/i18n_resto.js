@@ -1,0 +1,6 @@
+// textos en español que se han quedado sin pasar por la lista: node i18n_resto.js
+const fs=require('fs'),acorn=require('acorn');const h=fs.readFileSync('src.html','utf8'),i=h.lastIndexOf('<script>')+8,j=h.lastIndexOf('</script>'),S=h.slice(i,j),T=acorn.parse(S,{ecmaVersion:2023,locations:true});
+const V=new Set;for(const x of JSON.parse(fs.readFileSync('i18n/es.json','utf8')))for(const w of x.toLowerCase().match(/[a-záéíóúñü]{2,}/g)||[])V.add(w);
+const out=new Map;const chk=(x,n)=>{const y=x.replace(/<[^>]*>/g,' ').replace(/[\w-]+="[^"]*"?/g,' ');if(/#[0-9a-f]{3}|\dpx|rgba|sans-serif|^[MLHVQCAZmlhvqcaz0-9 .,-]+$/.test(y))return;const w=(y.toLowerCase().match(/[a-záéíóúñü]{3,}/g)||[]).filter(w=>V.has(w));if(w.length&&y.trim().length>2)out.set(x,n.loc.start.line)};
+const walk=(n,p,k)=>{if(!n||typeof n.type!=='string')return;if(n.type==='Literal'&&typeof n.value==='string'&&!(p&&p.type==='Property'&&k==='key'))chk(n.value,n);if(n.type==='TemplateLiteral')n.quasis.forEach(q=>chk(q.value.cooked,n));for(const q in n){const v=n[q];if(Array.isArray(v))v.forEach(x=>x&&walk(x,n,q));else if(v&&typeof v==='object')walk(v,n,q)}};walk(T);
+for(const[x,l]of out)console.log(l+'|'+JSON.stringify(x).slice(0,160));

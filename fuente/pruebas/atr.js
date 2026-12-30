@@ -1,0 +1,5 @@
+// botón atrás
+(async()=>{const{page}=await require('./lib').start();const p=await page(393,851,{ver:3,km:3,flights:7,coins:1234,ship:2,hn:99,cz:1});const er=[];p.on('pageerror',e=>er.push(e.message));await p.waitForTimeout(900);await p.evaluate(()=>E_('S.rgd=dkey()'));await p.tap('#title');await p.waitForTimeout(1500);
+const q=()=>p.evaluate(()=>[E_('G.mode+" "+!!G.paused'),[...document.querySelectorAll('.sheet:not([hidden]):not(.bye)')].map(x=>x.id).join(),document.getElementById('note')?.textContent,location.href.slice(0,20)].join(' | '));
+for(const b of['#cfg','#mbtn','#pbtn','#stat']){await p.tap(b);await p.waitForTimeout(500);const a=await q();await p.goBack({timeout:1500}).catch(()=>{});await p.waitForTimeout(500);console.log(b,a,'→',await q())}
+await p.tap('#go');await p.waitForTimeout(700);console.log('vuelo',await q());await p.goBack({timeout:1500}).catch(()=>{});await p.waitForTimeout(400);console.log('atrás',await q());await p.evaluate(()=>E_('pause(false)'));await p.waitForTimeout(300);console.log('sigue',await q(),er);process.exit(0)})().catch(e=>{console.log('FALLO',e.message.slice(0,500));process.exit(1)})

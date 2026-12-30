@@ -1,0 +1,330 @@
+0|Hills|Colinas|Collines|Hügel|Colline
+1|Clouds|Nuvens|Nuages|Wolken|Nuvole
+2|Stratosphere|Estratosfera|Stratosphère|Stratosphäre|Stratosfera
+3|Edge of space|Borda do espaço|Bord de l'espace|Rand des Weltraums|Confine dello spazio
+4|Orbit|Órbita|Orbite|Umlaufbahn|Orbita
+5|On the way to the Moon|A caminho da Lua|En route vers la Lune|Unterwegs zum Mond|In viaggio verso la Luna
+6|Eiffel Tower|Torre Eiffel|Tour Eiffel|Eiffelturm|Torre Eiffel
+7|Burj Khalifa, the tallest building|Burj Khalifa, o prédio mais alto|Burj Khalifa, le plus haut immeuble|Burj Khalifa, das höchste Gebäude|Burj Khalifa, l'edificio più alto
+8|=|=|=|=|=
+9|Torrecerredo, Picos de Europa|Torrecerredo, Picos da Europa|Torrecerredo, pics d'Europe|Torrecerredo, Picos de Europa|Torrecerredo, Picos de Europa
+10|=|=|=|=|=
+11|=|=|=|=|=
+12|=|=|=|=|=
+13|Concorde used to fly here|O Concorde voava aqui|Le Concorde volait ici|Hier flog die Concorde|Qui volava il Concorde
+14|=|=|=|=|=
+15|Hot-air balloon record|Recorde em balão de ar quente|Record en montgolfière|Rekord im Heißluftballon|Record in mongolfiera
+16|balloon record|recorde em balão|record en ballon|Ballonrekord|record in mongolfiera
+17|Felix Baumgartner's jump|Salto de Felix Baumgartner|Saut de Felix Baumgartner|Sprung von Felix Baumgartner|Lancio di Felix Baumgartner
+18|Baumgartner's jump|salto de Baumgartner|saut de Baumgartner|Baumgartners Sprung|lancio di Baumgartner
+19|Kármán line|Linha de Kármán|Ligne de Kármán|Kármán-Linie|Linea di Kármán
+20|100 km: space starts here|100 km: aqui começa o espaço|100 km : ici commence l'espace|100 km: Hier beginnt der Weltraum|100 km: qui comincia lo spazio
+21|Kármán line|linha de Kármán|ligne de Kármán|Kármán-Linie|linea di Kármán
+22|International Space Station|Estação Espacial Internacional|Station spatiale internationale|Internationale Raumstation|Stazione Spaziale Internazionale
+23|Space Station|Estação Espacial|Station spatiale|Raumstation|Stazione Spaziale
+24|Laika, aboard Sputnik 2|Laika, no Sputnik 2|Laïka, dans Spoutnik 2|Laika, in Sputnik 2|Laika, sullo Sputnik 2
+25|=|=|Spoutnik 2|=|=
+26|GPS satellites|Satélites GPS|Satellites GPS|GPS-Satelliten|Satelliti GPS
+27|GPS satellites|satélites GPS|satellites GPS|GPS-Satelliten|satelliti GPS
+28|Geostationary orbit|Órbita geoestacionária|Orbite géostationnaire|Geostationäre Bahn|Orbita geostazionaria
+29|Halfway there|Metade do caminho|À mi-chemin|Halbe Strecke|A metà strada
+30|halfway there|metade do caminho|mi-chemin|halbe Strecke|metà strada
+31|The Moon now pulls harder than Earth|A Lua já puxa mais que a Terra|La Lune attire déjà plus que la Terre|Der Mond zieht jetzt stärker als die Erde|La Luna attira già più della Terra
+32|Lunar orbit|Órbita lunar|Orbite lunaire|Mondumlaufbahn|Orbita lunare
+33|Goodbye, Earth|Adeus, Terra|Adieu la Terre|Tschüss, Erde|Addio, Terra
+34|The void|O vácuo|Le vide|Die Leere|Il vuoto
+35|Deep space|Espaço profundo|Espace profond|Tiefer Weltraum|Spazio profondo
+36|Heading red|Rumo vermelho|Cap sur le rouge|Kurs auf Rot|Rotta rossa
+37|Mars arrival|Chegada a Marte|Arrivée sur Mars|Ankunft am Mars|Arrivo su Marte
+38|James Webb telescope|Telescópio James Webb|Télescope James Webb|James-Webb-Teleskop|Telescopio James Webb
+39|=|=|=|=|=
+40|Light takes 33 seconds|A luz leva 33 segundos|La lumière met 33 secondes|Licht braucht 33 Sekunden|La luce ci mette 33 secondi
+41|Venus, at its closest|Vênus, no ponto mais próximo|Vénus, au plus près|Venus, wenn sie am nächsten ist|Venere, quando è più vicina
+42|Light takes 5 minutes|A luz leva 5 minutos|La lumière met 5 minutes|Licht braucht 5 Minuten|La luce ci mette 5 minuti
+43|As far as the Sun|Tão longe quanto o Sol|Aussi loin que le Soleil|So weit weg wie die Sonne|Lontano come il Sole
+44|Light takes 10 minutes|A luz leva 10 minutos|La lumière met 10 minutes|Licht braucht 10 Minuten|La luce ci mette 10 minuti
+45|Balloon|Balão|Montgolfière|Ballon|Mongolfiera
+46|Fire|Fogo|Feu|Feuer|Fuoco
+47|You climb faster|Você sobe mais rápido|Tu montes plus vite|Du steigst schneller|Sali più veloce
+48|Camping burner|Fogareiro de camping|Réchaud de camping|Campingbrenner|Fornello da campeggio
+49|Second flame|Segunda chama|Deuxième flamme|Zweite Flamme|Seconda fiamma
+50|Copper nozzle|Bico de cobre|Buse en cuivre|Kupferdüse|Ugello di rame
+51|Triple burner|Queimador triplo|Triple brûleur|Dreifachbrenner|Bruciatore triplo
+52|Blue flame|Chama azul|Flamme bleue|Blaue Flamme|Fiamma blu
+53|Air|Ar|Air|Luft|Aria
+54|You fly longer|Você voa por mais tempo|Tu voles plus longtemps|Du fliegst länger|Voli più a lungo
+55|Slightly bigger balloon|Balão um pouco maior|Ballon un peu plus grand|Etwas größerer Ballon|Pallone un po' più grande
+56|Medium balloon|Balão médio|Ballon moyen|Mittlerer Ballon|Pallone medio
+57|Wide balloon|Balão largo|Ballon large|Breiter Ballon|Pallone largo
+58|Big balloon|Balão grande|Grand ballon|Großer Ballon|Pallone grande
+59|Giant balloon|Balão gigante|Ballon géant|Riesenballon|Pallone gigante
+60|Fabric|Tecido|Toile|Stoff|Tela
+61|You take more hits|Você aguenta mais batidas|Tu encaisses plus de chocs|Du hältst mehr Treffer aus|Reggi più colpi
+62|Embroidered trim|Barra bordada|Frise brodée|Bestickte Borte|Bordo ricamato
+63|Wicker basket|Cesto de vime|Nacelle en osier|Weidenkorb|Cesta di vimini
+64|Red panels|Gomos vermelhos|Fuseaux rouges|Rote Bahnen|Spicchi rossi
+65|Golden cords|Cordões dourados|Cordons dorés|Goldene Kordeln|Cordoni dorati
+66|Party fabric|Tecido de festa|Toile de fête|Feststoff|Tela da festa
+67|Pickup|Coleta|Ramassage|Sammeln|Raccolta
+68|Pulls in coins|Atrai as moedas|Attire les pièces|Zieht Münzen an|Attira le monete
+69|Magnet on a string|Ímã com corda|Aimant sur ficelle|Magnet an der Schnur|Magnete con corda
+70|Bigger magnet|Ímã maior|Aimant plus gros|Größerer Magnet|Magnete più grande
+71|Speaker magnet|Ímã de alto-falante|Aimant de haut-parleur|Lautsprechermagnet|Magnete da altoparlante
+72|Golden magnet|Ímã dourado|Aimant doré|Goldener Magnet|Magnete dorato
+73|Electromagnet|Eletroímã|Électroaimant|Elektromagnet|Elettromagnete
+74|Airship|Dirigível|Dirigeable|Luftschiff|Dirigibile
+75|Propellers|Hélices|Hélices|Propeller|Eliche
+76|Left propeller|Hélice esquerda|Hélice gauche|Linker Propeller|Elica sinistra
+77|Right propeller|Hélice direita|Hélice droite|Rechter Propeller|Elica destra
+78|Metal blades|Pás de metal|Pales en métal|Metallblätter|Pale di metallo
+79|Red engines|Motores vermelhos|Moteurs rouges|Rote Motoren|Motori rossi
+80|Twin propellers|Hélices duplas|Hélices doubles|Doppelpropeller|Eliche doppie
+81|Helium|Hélio|Hélium|Helium|Elio
+82|Small tanks|Cilindros pequenos|Petites bouteilles|Kleine Flaschen|Bombole piccole
+83|Large tanks|Cilindros grandes|Grandes bouteilles|Große Flaschen|Bombole grandi
+84|Wider hull|Casco mais largo|Coque plus large|Breiterer Rumpf|Scafo più largo
+85|Golden tanks|Cilindros dourados|Bouteilles dorées|Goldene Flaschen|Bombole dorate
+86|Silver fabric|Tecido prateado|Toile argentée|Silberstoff|Tela argentata
+87|Frame|Estrutura|Structure|Gerüst|Struttura
+88|Steel nose|Bico de aço|Nez en acier|Stahlnase|Muso d'acciaio
+89|Leather straps|Tiras de couro|Sangles en cuir|Ledergurte|Cinghie di cuoio
+90|Aluminium ribs|Costelas de alumínio|Nervures en aluminium|Alurippen|Costole d'alluminio
+91|Large fins|Aletas grandes|Grands ailerons|Große Flossen|Pinne grandi
+92|Armoured gondola|Gôndola blindada|Nacelle blindée|Gepanzerte Gondel|Gondola blindata
+93|Magnet|Ímã|Aimant|Magnet|Magnete
+94|Hanging magnet|Ímã pendurado|Aimant suspendu|Hängender Magnet|Magnete appeso
+95|Large magnet|Ímã grande|Gros aimant|Großer Magnet|Magnete grande
+96|Crane magnet|Ímã de guindaste|Aimant de grue|Kranmagnet|Magnete da gru
+97|Homemade rocket|Foguete caseiro|Fusée maison|Eigenbau-Rakete|Razzo fatto in casa
+98|Propulsion|Propulsão|Propulsion|Antrieb|Propulsione
+99|Copper funnel|Funil de cobre|Entonnoir en cuivre|Kupfertrichter|Imbuto di rame
+100|Large funnel|Funil grande|Grand entonnoir|Großer Trichter|Imbuto grande
+101|Two fire extinguishers|Dois extintores|Deux extincteurs|Zwei Feuerlöscher|Due estintori
+102|Large extinguishers|Extintores grandes|Grands extincteurs|Große Feuerlöscher|Estintori grandi
+103|All steel|Tudo de aço|Tout en acier|Alles aus Stahl|Tutto d'acciaio
+104|Drums|Tambores|Bidons|Fässer|Bidoni
+105|Another drum|Outro tambor|Un autre bidon|Noch ein Fass|Un altro bidone
+106|Painted drums|Tambores pintados|Bidons peints|Lackierte Fässer|Bidoni dipinti
+107|Third drum|Terceiro tambor|Troisième bidon|Drittes Fass|Terzo bidone
+108|White stripe|Faixa branca|Bande blanche|Weißer Streifen|Striscia bianca
+109|Chrome drums|Tambores cromados|Bidons chromés|Verchromte Fässer|Bidoni cromati
+110|Bodges|Gambiarras|Bricolage|Bastelei|Rattoppi
+111|Duct tape|Fita adesiva|Ruban adhésif|Panzertape|Nastro americano
+112|Surfboard fins|Aletas de surfe|Ailerons de surf|Surfbrett-Flossen|Pinne da surf
+113|Rivets|Rebites|Rivets|Nieten|Rivetti
+114|Saucepan on the nose|Panela no bico|Casserole sur le nez|Kochtopf auf der Nase|Pentola sul muso
+115|Washing machine door|Porta de lavadora|Hublot de machine à laver|Waschmaschinentür|Oblò di lavatrice
+116|Fridge magnet|Ímã de geladeira|Aimant de frigo|Kühlschrankmagnet|Calamita da frigo
+117|Scrapyard magnet|Ímã de ferro-velho|Aimant de casse|Schrottplatzmagnet|Magnete da sfasciacarrozze
+118|Rocket|Foguete|Fusée|Rakete|Razzo
+119|Engine|Motor|Moteur|Motor|Motore
+120|Wide nozzle|Bocal largo|Tuyère large|Breite Düse|Ugello largo
+121|Two boosters|Dois propulsores|Deux propulseurs|Zwei Booster|Due booster
+122|Three nozzles|Três bocais|Trois tuyères|Drei Düsen|Tre ugelli
+123|Long boosters|Propulsores longos|Propulseurs longs|Lange Booster|Booster lunghi
+124|Four boosters|Quatro propulsores|Quatre propulseurs|Vier Booster|Quattro booster
+125|Tank|Tanque|Réservoir|Tank|Serbatoio
+126|Longer body|Corpo mais longo|Corps plus long|Längerer Rumpf|Corpo più lungo
+127|Stripe and valves|Faixa e válvulas|Bande et valves|Streifen und Ventile|Striscia e valvole
+128|Extra-long body|Corpo extralongo|Corps extra-long|Extralanger Rumpf|Corpo extra lungo
+129|Spherical tanks|Tanques esféricos|Réservoirs sphériques|Kugeltanks|Serbatoi sferici
+130|Hydrogen stage|Estágio de hidrogênio|Étage à hydrogène|Wasserstoffstufe|Stadio a idrogeno
+131|Hull|Casco|Coque|Rumpf|Scafo
+132|New fins|Aletas novas|Nouveaux ailerons|Neue Flossen|Pinne nuove
+133|Steel rings|Anéis de aço|Anneaux d'acier|Stahlringe|Anelli d'acciaio
+134|Heat tiles|Placas térmicas|Tuiles thermiques|Hitzekacheln|Piastrelle termiche
+135|Reinforced tip|Ponta reforçada|Pointe renforcée|Verstärkte Spitze|Punta rinforzata
+136|Full armour|Blindagem completa|Blindage complet|Vollpanzerung|Corazza completa
+137|Magnetic ring|Anel magnético|Anneau magnétique|Magnetring|Anello magnetico
+138|Second ring|Segundo anel|Deuxième anneau|Zweiter Ring|Secondo anello
+139|Antenna|Antena|Antenne|Antenne|Antenna
+140|Glowing rings|Anéis brilhantes|Anneaux brillants|Leuchtende Ringe|Anelli luminosi
+141|Magnetic field|Campo magnético|Champ magnétique|Magnetfeld|Campo magnetico
+142|Orbital manta|Manta orbital|Manta orbitale|Orbital-Manta|Manta orbitale
+143|Engines|Motores|Moteurs|Motoren|Motori
+144|Third engine|Terceiro motor|Troisième moteur|Dritter Motor|Terzo motore
+145|Wing engines|Motores nas asas|Moteurs dans les ailes|Motoren in den Flügeln|Motori nelle ali
+146|Afterburner|Pós-combustor|Postcombustion|Nachbrenner|Postbruciatore
+147|Plasma engine|Motor de plasma|Moteur à plasma|Plasmamotor|Motore al plasma
+148|Energy|Energia|Énergie|Energie|Energia
+149|Power cells|Células de energia|Cellules d'énergie|Energiezellen|Celle d'energia
+150|Solar panels|Painéis solares|Panneaux solaires|Solarmodule|Pannelli solari
+151|Twin tanks|Tanques gêmeos|Réservoirs jumeaux|Zwillingstanks|Serbatoi gemelli
+152|Jet|Jato|Avion à réaction|Düsenjäger|Jet
+153|Fuselage|Fuselagem|Fuselage|Rumpf|Fusoliera
+154|Ceramic nose|Bico cerâmico|Nez en céramique|Keramiknase|Muso in ceramica
+155|Wide wings|Asas largas|Ailes larges|Breite Flügel|Ali larghe
+156|Reinforced edges|Bordas reforçadas|Bords renforcés|Verstärkte Kanten|Bordi rinforzati
+157|Titanium plates|Placas de titânio|Plaques de titane|Titanplatten|Piastre di titanio
+158|Energy shield|Escudo de energia|Bouclier d'énergie|Energieschild|Scudo d'energia
+159|Field|Campo|Champ|Feld|Campo
+160|Nose emitter|Emissor no bico|Émetteur dans le nez|Emitter in der Nase|Emettitore sul muso
+161|Wing emitters|Emissores nas asas|Émetteurs dans les ailes|Emitter in den Flügeln|Emettitori nelle ali
+162|Magnetic hoop|Aro magnético|Cerceau magnétique|Magnetreif|Cerchio magnetico
+163|Second hoop|Segundo aro|Deuxième cerceau|Zweiter Reif|Secondo cerchio
+164|Tractor beam|Raio trator|Rayon tracteur|Traktorstrahl|Raggio traente
+165|Interplanetary ship|Nave interplanetária|Vaisseau interplanétaire|Interplanetarschiff|Nave interplanetaria
+166|Ions|Íons|Ions|Ionen|Ioni
+167|Second ion engine|Segundo motor iônico|Deuxième moteur ionique|Zweiter Ionenmotor|Secondo motore ionico
+168|Third ion engine|Terceiro motor iônico|Troisième moteur ionique|Dritter Ionenmotor|Terzo motore ionico
+169|Graphene nozzles|Bocais de grafeno|Tuyères en graphène|Graphendüsen|Ugelli di grafene
+170|Fusion engine|Motor de fusão|Moteur à fusion|Fusionsmotor|Motore a fusione
+171|Antimatter|Antimatéria|Antimatière|Antimaterie|Antimateria
+172|Xenon tanks|Tanques de xenônio|Réservoirs de xénon|Xenontanks|Serbatoi di xeno
+173|Large tanks|Tanques grandes|Grands réservoirs|Große Tanks|Serbatoi grandi
+174|Wide panels|Painéis largos|Panneaux larges|Breite Module|Pannelli larghi
+175|Fusion reactor|Reator de fusão|Réacteur à fusion|Fusionsreaktor|Reattore a fusione
+176|Ice shield|Escudo de gelo|Bouclier de glace|Eisschild|Scudo di ghiaccio
+177|Red ring|Anel vermelho|Anneau rouge|Roter Ring|Anello rosso
+178|Wide ring|Anel largo|Anneau large|Breiter Ring|Anello largo
+179|Gold foil|Folha de ouro|Feuille d'or|Goldfolie|Lamina d'oro
+180|Plasma shield|Escudo de plasma|Bouclier de plasma|Plasmaschild|Scudo di plasma
+181|Gravity|Gravidade|Gravité|Schwerkraft|Gravità
+182|Emitter|Emissor|Émetteur|Emitter|Emettitore
+183|Side emitters|Emissores laterais|Émetteurs latéraux|Seitenemitter|Emettitori laterali
+184|Large emitters|Emissores grandes|Grands émetteurs|Große Emitter|Emettitori grandi
+185|Golden emitters|Emissores dourados|Émetteurs dorés|Goldene Emitter|Emettitori dorati
+186|Gravity waves|Ondas de gravidade|Ondes de gravité|Schwerkraftwellen|Onde di gravità
+187|the Sun|o Sol|le Soleil|die Sonne|il Sole
+188|Venus, Mercury and the Sun|Vênus, Mercúrio e o Sol|Vénus, Mercure et le Soleil|Venus, Merkur und Sonne|Venere, Mercurio e il Sole
+189|Inwards|Para dentro|Vers l'intérieur|Nach innen|Verso l'interno
+190|It keeps getting hotter|Cada vez mais quente|Il fait de plus en plus chaud|Es wird immer heißer|Fa sempre più caldo
+191|On the way to Venus|A caminho de Vênus|En route vers Vénus|Unterwegs zur Venus|Verso Venere
+192|The Sun already looks bigger than at home|O Sol já parece maior que em casa|Le Soleil paraît déjà plus gros qu'à la maison|Die Sonne wirkt schon größer als daheim|Il Sole sembra già più grande che a casa
+193|Clouds of Venus|Nuvens de Vênus|Nuages de Vénus|Venuswolken|Nuvole di Venere
+194|They're made of sulphuric acid|São de ácido sulfúrico|C'est de l'acide sulfurique|Sie bestehen aus Schwefelsäure|Sono di acido solforico
+195|Mercury's orbit|Órbita de Mercúrio|Orbite de Mercure|Merkurbahn|Orbita di Mercurio
+196|Here the Sun burns six times stronger|Aqui o Sol queima seis vezes mais|Ici le Soleil brûle six fois plus|Hier brennt die Sonne sechsmal so stark|Qui il Sole brucia sei volte di più
+197|Solar wind|Vento solar|Vent solaire|Sonnenwind|Vento solare
+198|Particles at over 400 km per second|Partículas a mais de 400 km por segundo|Des particules à plus de 400 km par seconde|Teilchen mit über 400 km pro Sekunde|Particelle a oltre 400 km al secondo
+199|The corona|A coroa|La couronne|Die Korona|La corona
+200|Over a million degrees|Mais de um milhão de graus|Plus d'un million de degrés|Über eine Million Grad|Più di un milione di gradi
+201|SOHO|o SOHO|SOHO|SOHO|SOHO
+202|An observatory that has watched the Sun nonstop since 1996, with nothing in the way.|Um observatório que vigia o Sol desde 1996, sem nada na frente.|Un observatoire qui surveille le Soleil depuis 1996, sans rien devant lui.|Ein Observatorium, das seit 1996 freie Sicht auf die Sonne hat.|Un osservatorio che dal 1996 tiene d'occhio il Sole senza niente davanti.
+203|Light takes one minute|A luz leva um minuto|La lumière met une minute|Licht braucht eine Minute|La luce ci mette un minuto
+204|18 million km|os 18 milhões de km|les 18 millions de km|18 Millionen km|i 18 milioni di km
+205|Light covers 300,000 km every second. Getting this far still takes it a minute.|A luz percorre 300.000 km por segundo. Até aqui, já leva um minuto.|La lumière parcourt 300 000 km par seconde. Jusqu'ici, il lui faut déjà une minute.|Licht schafft 300.000 km pro Sekunde. Bis hierher braucht es schon eine Minute.|La luce percorre 300.000 km al secondo. Fin qui ci mette già un minuto.
+206|Venus|Vênus|Vénus|Venus|Venere
+207|The hottest planet: about 465 °C day and night. One of its days lasts longer than its year.|O planeta mais quente: uns 465 °C de dia e de noite. Um dia lá dura mais que o ano.|La planète la plus chaude : environ 465 °C jour et nuit. Son jour dure plus longtemps que son année.|Der heißeste Planet: rund 465 °C, Tag und Nacht. Ein Tag dauert dort länger als ein Jahr.|Il pianeta più caldo: circa 465 °C giorno e notte. Un suo giorno dura più del suo anno.
+208|=|=|=|=|=
+209|It landed on Venus in 1982 and lasted 127 minutes before it cooked.|Pousou em Vênus em 1982 e aguentou 127 minutos antes de torrar.|Elle s'est posée sur Vénus en 1982 et a tenu 127 minutes avant de griller.|Landete 1982 auf der Venus und hielt 127 Minuten durch, bevor sie verschmorte.|Atterrò su Venere nel 1982 e resistette 127 minuti prima di abbrustolirsi.
+210|Halfway to the Sun|Metade do caminho até o Sol|À mi-chemin du Soleil|Halbe Strecke zur Sonne|A metà strada dal Sole
+211|the halfway point|a metade do caminho|la moitié du chemin|die halbe Strecke|la metà strada
+212|At half the distance, the Sun feels four times hotter.|Na metade da distância, o Sol esquenta quatro vezes mais.|À mi-distance, le Soleil chauffe quatre fois plus.|Bei halbem Abstand wärmt die Sonne viermal so stark.|A metà distanza, il Sole scalda quattro volte di più.
+213|Mercury|Mercúrio|Mercure|Merkur|Mercurio
+214|The smallest planet. Its year lasts 88 days.|O menor planeta. Seu ano dura 88 dias.|La plus petite planète. Son année dure 88 jours.|Der kleinste Planet. Sein Jahr dauert 88 Tage.|Il pianeta più piccolo. Il suo anno dura 88 giorni.
+215|=|=|=|=|=
+216|In 1976 it passed 43 million km from the Sun. It took over 40 years to beat it.|Em 1976 passou a 43 milhões de km do Sol. Levaram mais de 40 anos para superá-la.|En 1976, elle est passée à 43 millions de km du Soleil. Il a fallu plus de 40 ans pour faire mieux.|Flog 1976 in 43 Millionen km an der Sonne vorbei. Erst über 40 Jahre später kam etwas näher heran.|Nel 1976 passò a 43 milioni di km dal Sole. Ci vollero più di 40 anni per superarla.
+217|=|=|=|=|=
+218|On 24 December 2024 it passed 6.1 million km from the Sun. Nothing human has ever been so close.|Em 24 de dezembro de 2024 passou a 6,1 milhões de km do Sol. Nada humano chegou tão perto.|Le 24 décembre 2024, elle est passée à 6,1 millions de km du Soleil. Rien d'humain n'en a été si près.|Flog am 24. Dezember 2024 in 6,1 Millionen km an der Sonne vorbei. Nichts von Menschenhand war je näher.|Il 24 dicembre 2024 è passata a 6,1 milioni di km dal Sole. Nulla di umano ci è mai stato così vicino.
+219|Jupiter|Júpiter|Jupiter|Jupiter|Giove
+220|Jupiter and its moons|Júpiter e suas luas|Jupiter et ses lunes|Jupiter und seine Monde|Giove e le sue lune
+221|Moons of Mars|Luas de Marte|Lunes de Mars|Marsmonde|Lune di Marte
+222|Phobos and Deimos, two orbiting potatoes|Fobos e Deimos, duas batatas em órbita|Phobos et Déimos, deux patates en orbite|Phobos und Deimos, zwei Kartoffeln im Orbit|Fobos e Deimos, due patate in orbita
+223|Asteroid belt|Cinturão de asteroides|Ceinture d'astéroïdes|Asteroidengürtel|Fascia degli asteroidi
+224|More gap than rock, though it doesn't look it|Tem mais vazio que rocha, embora não pareça|Plus de vide que de roche, même si ça ne se voit pas|Mehr Lücke als Fels, auch wenn's nicht so aussieht|C'è più vuoto che roccia, anche se non sembra
+225|Metal worlds|Mundos de metal|Mondes de métal|Metallwelten|Mondi di metallo
+226|One of them may be the core of a broken planet|Algum pode ser o coração de um planeta partido|L'un d'eux pourrait être le cœur d'une planète brisée|Einer könnte der Kern eines zerbrochenen Planeten sein|Uno potrebbe essere il cuore di un pianeta rotto
+227|The great void|O grande vazio|Le grand vide|Die große Leere|Il grande vuoto
+228|Months with nothing to see|Meses sem ver nada|Des mois sans rien voir|Monatelang nichts zu sehen|Mesi senza vedere niente
+229|Jupiter in sight|Júpiter à vista|Jupiter en vue|Jupiter in Sicht|Giove in vista
+230|Weighs over twice as much as all the other planets combined|Pesa mais que o dobro de todos os outros planetas juntos|Pèse plus de deux fois toutes les autres planètes réunies|Wiegt mehr als doppelt so viel wie alle anderen Planeten zusammen|Pesa più del doppio di tutti gli altri pianeti insieme
+231|Galileo's moons|Luas de Galileu|Lunes de Galilée|Galileis Monde|Lune di Galileo
+232|He saw them through a homemade telescope in 1610|Ele as viu com um telescópio caseiro em 1610|Il les a vues avec une lunette maison en 1610|Er sah sie 1610 durch ein selbst gebautes Fernrohr|Le vide con un telescopio fatto in casa nel 1610
+233|Phobos|Fobos|Phobos|Phobos|Fobos
+234|It's 22 km across and circles Mars three times a day.|Mede 22 km e dá três voltas em Marte por dia.|Elle mesure 22 km et fait trois fois le tour de Mars par jour.|22 km groß, umrundet den Mars dreimal am Tag.|Misura 22 km e fa tre giri di Marte al giorno.
+235|the belt|o cinturão|la ceinture|der Gürtel|la fascia
+236|the asteroid belt|o cinturão de asteroides|la ceinture d'astéroïdes|der Asteroidengürtel|la fascia degli asteroidi
+237|All of it together weighs 3% of what the Moon does.|Tudo junto pesa 3% do que pesa a Lua.|En tout, elle pèse 3 % de la masse de la Lune.|Alles zusammen wiegt nur 3 % des Mondes.|Tutta insieme pesa il 3% di quanto pesa la Luna.
+238|=|=|=|=|=
+239|The Dawn probe spent over a year circling it, between 2011 and 2012.|A sonda Dawn passou mais de um ano girando em volta dele, entre 2011 e 2012.|La sonde Dawn a tourné autour pendant plus d'un an, entre 2011 et 2012.|Die Sonde Dawn umkreiste sie 2011 und 2012 über ein Jahr lang.|La sonda Dawn le girò intorno per più di un anno, tra il 2011 e il 2012.
+240|=|=|Cérès|=|Cerere
+241|A 940 km dwarf planet. It was the first asteroid discovered, in 1801.|Planeta anão de 940 km. Foi o primeiro asteroide descoberto, em 1801.|Planète naine de 940 km. Premier astéroïde découvert, en 1801.|Zwergplanet mit 940 km. 1801 als erster Asteroid entdeckt.|Pianeta nano di 940 km. Fu il primo asteroide scoperto, nel 1801.
+242|Psyche|Psique|Psyché|Psyche|Psiche
+243|Largely made of metal. A probe named after it is on its way.|É em boa parte metal. Uma sonda com seu nome está a caminho.|En bonne partie métallique. Une sonde à son nom est en route.|Besteht zum großen Teil aus Metall. Eine Sonde gleichen Namens ist unterwegs.|È in buona parte metallo. Una sonda con il suo nome è in viaggio.
+244|Callisto|Calisto|Callisto|Kallisto|Callisto
+245|The most cratered surface we know of.|A superfície com mais crateras que se conhece.|La surface la plus criblée de cratères que l'on connaisse.|Die kraterreichste Oberfläche, die wir kennen.|La superficie con più crateri che si conosca.
+246|Ganymede|Ganimedes|Ganymède|Ganymed|Ganimede
+247|The largest moon in the solar system. It's bigger than Mercury.|A maior lua do sistema solar. É maior que Mercúrio.|La plus grande lune du système solaire. Plus grande que Mercure.|Der größte Mond im Sonnensystem. Größer als der Merkur.|La luna più grande del sistema solare. È più grande di Mercurio.
+248|=|=|Europe|=|=
+249|Under its ice hides an ocean with more water than all of Earth's.|Sob o gelo esconde um oceano com mais água que todos os da Terra.|Sous sa glace, un océan contient plus d'eau que tous ceux de la Terre.|Unter dem Eis liegt ein Ozean mit mehr Wasser als alle auf der Erde.|Sotto il ghiaccio nasconde un oceano con più acqua di tutti quelli della Terra.
+250|Saturn|Saturno|Saturne|Saturn|Saturno
+251|Saturn and Titan|Saturno e Titã|Saturne et Titan|Saturn und Titan|Saturno e Titano
+252|Jupiter's backyard|Quintal de Júpiter|L'arrière-cour de Jupiter|Jupiters Hinterhof|Cortile di Giove
+253|Its magnetic field reaches almost to Saturn|Seu campo magnético chega quase até Saturno|Son champ magnétique va presque jusqu'à Saturne|Sein Magnetfeld reicht fast bis zum Saturn|Il suo campo magnetico arriva quasi a Saturno
+254|Open sea|Mar aberto|Pleine mer|Offene See|Mare aperto
+255|Next stop: 600 million km away|A próxima parada fica a 600 milhões de km|Prochain arrêt dans 600 millions de km|Nächster Halt in 600 Millionen km|La prossima fermata è a 600 milioni di km
+256|Over one light-hour|Mais de uma hora-luz|Plus d'une heure-lumière|Über eine Lichtstunde|Più di un'ora luce
+257|No more live calls home|Já não dá para falar com casa ao vivo|Fini les appels en direct à la maison|Live nach Hause telefonieren geht nicht mehr|Niente più chiamate in diretta a casa
+258|Distant moons|Luas distantes|Lunes lointaines|Ferne Monde|Lune lontane
+259|Some orbit backwards|Algumas giram ao contrário|Certaines tournent à l'envers|Manche kreisen rückwärts|Alcune girano al contrario
+260|Saturn's backyard|Quintal de Saturno|L'arrière-cour de Saturne|Saturns Hinterhof|Cortile di Saturno
+261|It would float in a bathtub, if there were one big enough|Flutuaria numa banheira, se houvesse uma tão grande|Elle flotterait dans une baignoire, s'il y en avait une assez grande|Er würde in der Badewanne schwimmen, gäbe es eine so große|Galleggerebbe in una vasca, se ce ne fosse una così grande
+262|Haze of Titan|Bruma de Titã|Brume de Titan|Titans Dunst|Foschia di Titano
+263|It rains, but not water: methane|Chove, mas não é água: é metano|Il pleut, mais pas de l'eau : du méthane|Es regnet, aber kein Wasser, sondern Methan|Piove, ma non è acqua: è metano
+264|Io|Io|Io|Io|Io
+265|It has over 400 active volcanoes. Nothing else in the solar system comes close.|Tem mais de 400 vulcões ativos. Não há nada igual no sistema solar.|Plus de 400 volcans actifs. Rien de pareil dans le système solaire.|Über 400 aktive Vulkane. So etwas gibt es im Sonnensystem kein zweites Mal.|Ha più di 400 vulcani attivi. Nel sistema solare non c'è niente di simile.
+266|About 1,300 Earths would fit inside. Its red spot is a centuries-old storm.|Dentro dele caberiam umas 1300 Terras. Sua mancha vermelha é uma tempestade de séculos.|On y logerait environ 1300 Terres. Sa tache rouge est une tempête vieille de plusieurs siècles.|Rund 1300 Erden passen hinein. Sein roter Fleck ist ein jahrhundertealter Sturm.|Dentro ci starebbero circa 1300 Terre. La sua macchia rossa è una tempesta che dura da secoli.
+267|One billion km|Um bilhão de km|Un milliard de km|Eine Milliarde km|Un miliardo di km
+268|one billion km|um bilhão de km|le milliard de km|eine Milliarde km|un miliardo di km
+269|Light from home takes 56 minutes to get here.|A luz leva 56 minutos para chegar aqui de casa.|La lumière de chez nous met 56 minutes à arriver ici.|Licht von daheim braucht 56 Minuten bis hierher.|La luce di casa ci mette 56 minuti ad arrivare qui.
+270|=|=|=|=|=
+271|Cassini|a Cassini|Cassini|Cassini|la Cassini
+272|It took nearly seven years to reach Saturn and stayed for thirteen.|Levou quase sete anos para chegar a Saturno e ficou treze.|Il lui a fallu près de sept ans pour atteindre Saturne, et elle y est restée treize ans.|Brauchte fast sieben Jahre zum Saturn und blieb dreizehn.|Ci mise quasi sette anni ad arrivare a Saturno e ci restò tredici.
+273|Phoebe|Febe|Phœbé|Phoebe|Febe
+274|A captured moon: it orbits backwards from almost all the others.|Uma lua capturada: gira ao contrário de quase todas as outras.|Une lune capturée : elle tourne à l'envers de presque toutes les autres.|Ein eingefangener Mond: Er kreist andersherum als fast alle anderen.|Una luna catturata: gira al contrario di quasi tutte le altre.
+275|Iapetus|Jápeto|Japet|Iapetus|Giapeto
+276|One face black as coal, the other white as snow.|Uma face preta como carvão e a outra branca como neve.|Une face noire comme le charbon, l'autre blanche comme la neige.|Eine Seite schwarz wie Kohle, die andere weiß wie Schnee.|Una faccia nera come il carbone, l'altra bianca come la neve.
+277|Titan|Titã|Titan|Titan|Titano
+278|The Huygens probe landed here in 2005. It's the most distant landing ever made.|A sonda Huygens pousou aqui em 2005. É o pouso mais distante já feito.|La sonde Huygens s'est posée ici en 2005. L'atterrissage le plus lointain jamais réussi.|2005 landete hier die Sonde Huygens. Weiter weg ist nie etwas gelandet.|La sonda Huygens atterrò qui nel 2005. È l'atterraggio più lontano mai fatto.
+279|Uranus|Urano|Uranus|Uranus|Urano
+280|Uranus and Miranda|Urano e Miranda|Uranus et Miranda|Uranus und Miranda|Urano e Miranda
+281|Saturn's rings|Anéis de Saturno|Anneaux de Saturne|Saturnringe|Anelli di Saturno
+282|Ice, from grain-sized to house-sized|Gelo, do tamanho de um grão ao de uma casa|De la glace, du grain à la maison|Eis, vom Korn bis zur Hausgröße|Ghiaccio, da un granello a una casa
+283|Land of centaurs|Terra de centauros|Terre des centaures|Land der Zentauren|Terra dei centauri
+284|Half asteroid, half comet|Metade asteroide, metade cometa|Mi-astéroïde, mi-comète|Halb Asteroid, halb Komet|Metà asteroide, metà cometa
+285|Two light-hours|Duas horas-luz|Deux heures-lumière|Zwei Lichtstunden|Due ore luce
+286|The Sun is now just a very bright star|O Sol já é só uma estrela muito brilhante|Le Soleil n'est plus qu'une étoile très brillante|Die Sonne ist nur noch ein sehr heller Stern|Il Sole è ormai solo una stella molto luminosa
+287|Properly cold|Frio de verdade|Un vrai froid|Richtig kalt|Freddo vero
+288|Around 200 degrees below zero|Uns 200 graus abaixo de zero|Environ 200 degrés sous zéro|Rund 200 Grad unter null|Circa 200 gradi sotto zero
+289|Uranus's backyard|Quintal de Urano|L'arrière-cour d'Uranus|Uranus' Hinterhof|Cortile di Urano
+290|The planet that rolls on its side|O planeta que rola deitado|La planète qui roule couchée|Der Planet, der im Liegen rollt|Il pianeta che rotola sdraiato
+291|Shakespeare's moons|Luas de Shakespeare|Lunes de Shakespeare|Shakespeares Monde|Lune di Shakespeare
+292|Titania, Oberon, Puck, Miranda…|Titânia, Oberon, Puck, Miranda…|Titania, Obéron, Puck, Miranda…|Titania, Oberon, Puck, Miranda…|Titania, Oberon, Puck, Miranda…
+293|Enceladus|Encélado|Encelade|Enceladus|Encelado
+294|Jets of water shoot into space from cracks at its south pole.|Pelas rachaduras do polo sul saem jatos de água para o espaço.|Des jets d'eau s'échappent dans l'espace par les fissures de son pôle Sud.|Aus Rissen am Südpol schießt Wasser ins All.|Dalle crepe del polo sud escono getti d'acqua verso lo spazio.
+295|the rings|os anéis|les anneaux|die Ringe|gli anelli
+296|the rings of Saturn|os anéis de Saturno|les anneaux de Saturne|die Saturnringe|gli anelli di Saturno
+297|They span about 280,000 km, and in many places they're no more than 10 metres thick.|Medem uns 280.000 km de lado a lado e em muitos pontos não passam de 10 metros de espessura.|Ils font environ 280 000 km de large et souvent pas plus de 10 mètres d'épaisseur.|Rund 280.000 km breit und vielerorts keine 10 Meter dick.|Misurano circa 280.000 km da un lato all'altro e in molti punti non superano i 10 metri di spessore.
+298|Chiron|Quíron|Chiron|Chiron|Chirone
+299|Now and then it grows a tail, like a comet.|Às vezes ganha cauda, como um cometa.|Il lui pousse parfois une queue, comme à une comète.|Manchmal bekommt er einen Schweif wie ein Komet.|A volte gli spunta la coda, come a una cometa.
+300|Chariklo|Cáriclo|Chariclo|Chariklo|Cariclo
+301|It's about 250 km across and still has its own rings.|Mede uns 250 km e mesmo assim tem anéis próprios.|Il mesure environ 250 km et possède pourtant ses propres anneaux.|Rund 250 km groß und hat trotzdem eigene Ringe.|Misura circa 250 km eppure ha i suoi anelli.
+302|=|Titânia|=|=|=
+303|The largest moon of Uranus. Almost all of them are named after Shakespeare characters.|A maior de Urano. Quase todas as suas luas têm nomes de Shakespeare.|La plus grande d'Uranus. Presque toutes ses lunes portent des noms de Shakespeare.|Der größte Uranusmond. Fast alle heißen nach Figuren von Shakespeare.|La più grande di Urano. Quasi tutte le sue lune hanno nomi di Shakespeare.
+304|=|=|=|=|=
+305|It has a cliff about 20 km high. If you jumped, you'd fall for several minutes.|Tem um penhasco de uns 20 km. A queda levaria vários minutos.|Elle a une falaise d'environ 20 km. La chute durerait plusieurs minutes.|Hat eine rund 20 km hohe Klippe. Ein Stein fällt dort mehrere Minuten lang.|Ha una scogliera di circa 20 km. Un sasso ci metterebbe vari minuti ad arrivare in fondo.
+306|Neptune|Netuno|Neptune|Neptun|Nettuno
+307|Neptune and Triton|Netuno e Tritão|Neptune et Triton|Neptun und Triton|Nettuno e Tritone
+308|Uranus on its side|Urano de lado|Uranus sur le côté|Uranus auf der Seite|Urano di lato
+309|Each pole spends 42 years in the dark|Cada polo passa 42 anos de noite|Chaque pôle passe 42 ans dans la nuit|Jeder Pol hat 42 Jahre lang Nacht|Ogni polo passa 42 anni di notte
+310|Three light-hours|Três horas-luz|Trois heures-lumière|Drei Lichtstunden|Tre ore luce
+311|Ask and get an answer: six hours|Perguntar e ter resposta: seis horas|Poser une question et avoir la réponse : six heures|Fragen und Antwort bekommen: sechs Stunden|Chiedere e avere risposta: sei ore
+312|No man's land|Terra de ninguém|No man's land|Niemandsland|Terra di nessuno
+313|Only one craft has ever passed through here|Só uma nave passou por aqui|Un seul engin est passé par ici|Nur eine Sonde kam je hier vorbei|Solo una nave è passata di qui
+314|Blue darkness|Escuridão azul|Obscurité bleue|Blaue Dunkelheit|Oscurità blu
+315|The Sun shines 900 times fainter|O Sol ilumina 900 vezes menos|Le Soleil éclaire 900 fois moins|Die Sonne scheint 900-mal schwächer|Il Sole illumina 900 volte meno
+316|Neptune's backyard|Quintal de Netuno|L'arrière-cour de Neptune|Neptuns Hinterhof|Cortile di Nettuno
+317|The fastest winds in the solar system|Os ventos mais rápidos do sistema solar|Les vents les plus rapides du système solaire|Die schnellsten Winde im Sonnensystem|I venti più veloci del sistema solare
+318|Triton frost|Geada de Tritão|Givre de Triton|Tritons Raureif|Brina di Tritone
+319|Nitrogen snow|Neve de nitrogênio|Neige d'azote|Stickstoffschnee|Neve d'azoto
+320|It spins lying down, tilted 98 degrees. Nobody knows for sure what knocked it over.|Gira deitado, com o eixo a 98 graus. Ninguém sabe ao certo o que o derrubou.|Elle tourne couchée, son axe incliné à 98 degrés. Personne ne sait vraiment ce qui l'a renversée.|Dreht sich im Liegen, um 98 Grad gekippt. Was ihn umgeworfen hat, weiß niemand genau.|Gira sdraiato, con l'asse a 98 gradi. Nessuno sa con certezza cosa l'abbia rovesciato.
+321|=|=|=|=|=
+322|The only craft to visit Uranus, in 1986, and Neptune, in 1989.|A única que visitou Urano, em 1986, e Netuno, em 1989.|La seule à avoir visité Uranus, en 1986, et Neptune, en 1989.|Als Einzige besuchte sie Uranus (1986) und Neptun (1989).|L'unica ad aver visitato Urano, nel 1986, e Nettuno, nel 1989.
+323|Light takes 3 h 42 min|A luz leva 3 h 42 min|La lumière met 3 h 42 min|Licht braucht 3 h 42 min|La luce ci mette 3 h 42 min
+324|4 billion km|os 4 bilhões de km|les 4 milliards de km|4 Milliarden km|i 4 miliardi di km
+325|A video call from here would lag by seven and a half hours.|Uma chamada de vídeo daqui teria sete horas e meia de atraso.|Un appel vidéo d'ici aurait sept heures et demie de décalage.|Ein Videoanruf hätte siebeneinhalb Stunden Verzögerung.|Una videochiamata da qui avrebbe sette ore e mezza di ritardo.
+326|Nereid|Nereida|Néréide|Nereid|Nereide
+327|Its orbit is so stretched it takes almost a year to go round.|Sua órbita é tão alongada que leva quase um ano para dar uma volta.|Son orbite est si allongée qu'il lui faut presque un an pour en faire le tour.|Ihre Bahn ist so langgezogen, dass eine Runde fast ein Jahr dauert.|La sua orbita è così allungata che ci mette quasi un anno a fare un giro.
+328|Proteus|Proteu|Protée|Proteus|Proteo
+329|As big as a moon can get without being round.|Tão grande quanto uma lua pode ser sem chegar a ser redonda.|Aussi grande qu'une lune peut l'être sans devenir ronde.|So groß, wie ein Mond werden kann, ohne rund zu sein.|Grande quanto può esserlo una luna senza diventare rotonda.

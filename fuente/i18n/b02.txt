@@ -1,0 +1,310 @@
+330|Triton|Tritão|Triton|Triton|Tritone
+331|It spins the opposite way to Neptune and shoots nitrogen geysers several kilometres high.|Gira ao contrário de Netuno e solta gêiseres de nitrogênio de vários quilômetros.|Il tourne à l'envers de Neptune et crache des geysers d'azote de plusieurs kilomètres.|Er kreist andersherum als Neptun und speit kilometerhohe Geysire aus Stickstoff.|Gira al contrario di Nettuno e lancia geyser di azoto alti chilometri.
+332|Pluto|Plutão|Pluton|Pluto|Plutone
+333|Pluto and Charon|Plutão e Caronte|Pluton et Charon|Pluto und Charon|Plutone e Caronte
+334|Neptune falls behind|Netuno fica para trás|Neptune est derrière|Neptun bleibt zurück|Nettuno resta indietro
+335|It was the last planet. Officially|Era o último planeta. Oficialmente|C'était la dernière planète. Officiellement|Das war der letzte Planet. Offiziell|Era l'ultimo pianeta. Ufficialmente
+336|Kuiper belt|Cinturão de Kuiper|Ceinture de Kuiper|Kuipergürtel|Fascia di Kuiper
+337|Thousands of icy worlds|Milhares de mundos de gelo|Des milliers de mondes de glace|Tausende Welten aus Eis|Migliaia di mondi di ghiaccio
+338|Five light-hours|Cinco horas-luz|Cinq heures-lumière|Fünf Lichtstunden|Cinque ore luce
+339|The Sun looks like a dot|O Sol parece um ponto|Le Soleil n'est plus qu'un point|Die Sonne ist nur noch ein Punkt|Il Sole sembra un puntino
+340|Silence|Silêncio|Silence|Stille|Silenzio
+341|Nothing moves, nothing sounds|Nada se mexe, nada soa|Rien ne bouge, rien ne sonne|Nichts rührt sich, nichts klingt|Niente si muove, niente suona
+342|Pluto in sight|Plutão à vista|Pluton en vue|Pluto in Sicht|Plutone in vista
+343|It was demoted in 2006 and still hasn't heard|Foi rebaixado em 2006 e ainda não sabe|Déclassée en 2006, elle n'est pas au courant|2006 herabgestuft, und er weiß es noch nicht|L'hanno declassato nel 2006 e non lo sa ancora
+344|Frozen heart|Coração gelado|Cœur gelé|Gefrorenes Herz|Cuore ghiacciato
+345|Shaped like a heart, really|Em forma de coração, de verdade|En forme de cœur, pour de vrai|Geformt wie ein Herz, wirklich|A forma di cuore, davvero
+346|It was found in 1846 by doing sums, before anyone saw it through a telescope.|Foi achado em 1846 fazendo contas, antes de ser visto por um telescópio.|Trouvée en 1846 par le calcul, avant d'être vue au télescope.|1846 durch Rechnen gefunden, bevor ihn jemand im Fernrohr sah.|Trovato nel 1846 facendo i conti, prima di vederlo al telescopio.
+347|=|=|=|=|=
+348|the Kuiper belt|o cinturão de Kuiper|la ceinture de Kuiper|der Kuipergürtel|la fascia di Kuiper
+349|Many of the comets we see come from here.|Daqui saem muitos dos cometas que vemos.|Beaucoup des comètes que nous voyons viennent d'ici.|Von hier kommen viele der Kometen, die wir sehen.|Da qui arrivano molte delle comete che vediamo.
+350|=|=|=|=|=
+351|New Horizons|a New Horizons|New Horizons|New Horizons|la New Horizons
+352|It took nine and a half years to reach Pluto, then flew straight past.|Levou nove anos e meio para chegar a Plutão e passou direto.|Elle a mis neuf ans et demi pour atteindre Pluton, sans s'arrêter.|Sie brauchte neuneinhalb Jahre bis Pluto und flog einfach vorbei.|Ci ha messo nove anni e mezzo per arrivare a Plutone, e ha tirato dritto.
+353|Light takes 5 hours|A luz leva 5 horas|La lumière met 5 heures|Das Licht braucht 5 Stunden|La luce ci mette 5 ore
+354|5 light-hours|5 horas-luz|5 heures-lumière|5 Lichtstunden|5 ore luce
+355|five light-hours|as cinco horas-luz|les cinq heures-lumière|fünf Lichtstunden|le cinque ore luce
+356|What you see of Earth from here happened five hours ago.|O que você vê da Terra daqui aconteceu há cinco horas.|Ce que tu vois de la Terre d'ici s'est passé il y a cinq heures.|Was du von hier auf der Erde siehst, geschah vor fünf Stunden.|Quello che vedi della Terra da qui è successo cinque ore fa.
+357|Charon|Caronte|Charon|Charon|Caronte
+358|It's so big next to Pluto that the two spin around each other.|É tão grande ao lado de Plutão que os dois giram um em volta do outro.|Il est si gros à côté de Pluton que les deux tournent l'un autour de l'autre.|Er ist neben Pluto so groß, dass sich beide umeinander drehen.|È così grande accanto a Plutone che i due girano uno attorno all'altro.
+359|Its heart is a plain of frozen nitrogen bigger than France.|Seu coração é uma planície de nitrogênio congelado maior que a França.|Son cœur est une plaine d'azote gelé plus grande que la France.|Sein Herz ist eine Ebene aus gefrorenem Stickstoff, größer als Frankreich.|Il suo cuore è una pianura di azoto ghiacciato più grande della Francia.
+360|The edge of the solar system|A borda do sistema solar|Le bord du système solaire|Der Rand des Sonnensystems|Il confine del sistema solare
+361|Dwarf worlds|Mundos anões|Mondes nains|Zwergwelten|Mondi nani
+362|Haumea, Makemake and the rest|Haumea, Makemake e os que faltam|Hauméa, Makémaké et les autres|Haumea, Makemake und der Rest|Haumea, Makemake e gli altri
+363|Scattered disc|Disco disperso|Disque épars|Gestreute Scheibe|Disco diffuso
+364|Orbits lasting centuries|Órbitas de séculos|Des orbites de plusieurs siècles|Umlaufbahnen von Jahrhunderten|Orbite lunghe secoli
+365|Termination shock|Choque de terminação|Choc terminal|Randstoßwelle|Shock di terminazione
+366|The Sun's wind hits the brakes|O vento do Sol pisa no freio|Le vent du Soleil freine|Der Sonnenwind tritt auf die Bremse|Il vento del Sole frena
+367|Heliosheath|Heliobainha|Héliogaine|Heliohülle|Elioguaina
+368|The Sun's last bubble|A última bolha do Sol|La dernière bulle du Soleil|Die letzte Blase der Sonne|L'ultima bolla del Sole
+369|Heliopause|Heliopausa|Héliopause|Heliopause|Eliopausa
+370|Here the Sun ends and the rest begins|Aqui acaba o Sol e começa o resto|Ici finit le Soleil et commence le reste|Hier endet die Sonne, und der Rest beginnt|Qui finisce il Sole e comincia il resto
+371|Interstellar space|Espaço interestelar|Espace interstellaire|Interstellarer Raum|Spazio interstellare
+372|Only two craft have made it: the Voyagers|Só duas naves chegaram: as Voyager|Seuls deux engins y sont arrivés : les Voyager|Nur zwei Sonden waren hier: die Voyager|Ci sono arrivate solo due navi: le Voyager
+373|=|=|Hauméa|=|=
+374|It spins so fast, in under four hours, that it's egg-shaped.|Gira tão rápido, em menos de quatro horas, que tem forma de ovo.|Elle tourne si vite, en moins de quatre heures, qu'elle a la forme d'un œuf.|Sie dreht sich in unter vier Stunden und ist deshalb eiförmig.|Gira così in fretta, in meno di quattro ore, che ha la forma di un uovo.
+375|=|=|=|=|=
+376|The farthest thing ever visited. New Horizons flew by on 1 January 2019.|O lugar mais distante já visitado. A New Horizons passou em 1º de janeiro de 2019.|Le lieu le plus lointain jamais visité. New Horizons y est passée le 1er janvier 2019.|Das Fernste, was je besucht wurde. New Horizons flog am 1. Januar 2019 vorbei.|La cosa più lontana mai visitata. New Horizons ci è passata il 1º gennaio 2019.
+377|=|Éris|Éris|=|Eris
+378|Finding it forced everyone to decide what a planet is. That's why Pluto stopped being one.|Ao descobri-lo, foi preciso decidir o que é um planeta. Por isso Plutão deixou de ser um.|Sa découverte a obligé à définir ce qu'est une planète. Pluton n'en est plus une à cause d'elle.|Nach ihrer Entdeckung musste man klären, was ein Planet ist. Seitdem ist Pluto keiner mehr.|Dopo la sua scoperta si dovette decidere cos'è un pianeta. Per questo Plutone non lo è più.
+379|the shock|o choque|le choc|die Stoßwelle|lo shock
+380|the termination shock|o choque de terminação|le choc terminal|die Randstoßwelle|lo shock di terminazione
+381|Voyager 1 crossed it in 2004.|A Voyager 1 o cruzou em 2004.|Voyager 1 l'a franchi en 2004.|Voyager 1 durchquerte sie 2004.|Voyager 1 lo ha attraversato nel 2004.
+382|the heliopause|a heliopausa|l'héliopause|die Heliopause|l'eliopausa
+383|Voyager 1 crossed it in August 2012: the first craft to leave the Sun's bubble.|A Voyager 1 a cruzou em agosto de 2012: a primeira nave a sair da bolha do Sol.|Voyager 1 l'a franchie en août 2012 : le premier engin sorti de la bulle du Soleil.|Voyager 1 durchquerte sie im August 2012: als erste Sonde verließ sie die Blase der Sonne.|Voyager 1 l'ha attraversata nell'agosto 2012: la prima nave a uscire dalla bolla del Sole.
+384|=|=|=|=|=
+385|On 18 November 2026 it got one light-day from Earth. It carries a gold record with greetings in 55 languages.|Em 18 de novembro de 2026 chegou a um dia-luz da Terra. Leva um disco de ouro com saudações em 55 idiomas.|Le 18 novembre 2026, elle était à un jour-lumière de la Terre. Elle porte un disque d'or avec des saluts en 55 langues.|Am 18. November 2026 war sie einen Lichttag von der Erde entfernt. An Bord: eine goldene Platte mit Grüßen in 55 Sprachen.|Il 18 novembre 2026 è arrivata a un giorno luce dalla Terra. Porta un disco d'oro con saluti in 55 lingue.
+386|Proxima Centauri|Próxima Centauri|Proxima du Centaure|Proxima Centauri|Proxima Centauri
+387|The nearest star|A estrela mais próxima|L'étoile la plus proche|Der nächste Stern|La stella più vicina
+388|Beyond everything|Além de tudo|Au-delà de tout|Jenseits von allem|Oltre tutto
+389|No road maps from here on|Daqui em diante não há mapas de estrada|À partir d'ici, plus de carte routière|Ab hier gibt es keine Straßenkarten|Da qui in poi niente mappe stradali
+390|Oort cloud|Nuvem de Oort|Nuage d'Oort|Oortsche Wolke|Nube di Oort
+391|Billions of ice balls, far apart|Trilhões de bolas de gelo, bem separadas|Des milliers de milliards de boules de glace, très espacées|Billionen Eiskugeln, weit verstreut|Migliaia di miliardi di palle di ghiaccio, molto distanti
+392|One light-year|Um ano-luz|Une année-lumière|Ein Lichtjahr|Un anno luce
+393|Nothing in between|Sem nada no meio|Rien entre les deux|Nichts dazwischen|Niente in mezzo
+394|The gap between stars|O vão entre as estrelas|Le vide entre les étoiles|Die Lücke zwischen den Sternen|Il vuoto tra le stelle
+395|Half the way is empty. So is the other half|Metade do caminho é vazio. A outra metade também|La moitié du chemin est vide. L'autre aussi|Der halbe Weg ist leer. Die andere Hälfte auch|Metà strada è vuota. L'altra metà pure
+396|Red glow|Brilho vermelho|Lueur rouge|Rotes Leuchten|Bagliore rosso
+397|A red dwarf with a foul temper|Uma anã vermelha de péssimo humor|Une naine rouge au sale caractère|Ein Roter Zwerg mit mieser Laune|Una nana rossa di pessimo umore
+398|Proxima b|Próxima b|Proxima b|Proxima b|Proxima b
+399|A real planet, around another star|Um planeta de verdade, em outra estrela|Une vraie planète, autour d'une autre étoile|Ein echter Planet, bei einem anderen Stern|Un pianeta vero, attorno a un'altra stella
+400|=|=|=|=|=
+401|Sedna's orbit|a órbita de Sedna|l'orbite de Sedna|die Bahn von Sedna|l'orbita di Sedna
+402|It takes about 11,000 years to go round the Sun.|Leva uns 11.000 anos para dar uma volta no Sol.|Il lui faut environ 11 000 ans pour faire le tour du Soleil.|Sie braucht rund 11.000 Jahre für eine Runde um die Sonne.|Ci mette circa 11.000 anni a fare un giro attorno al Sole.
+403|the Oort cloud|a nuvem de Oort|le nuage d'Oort|die Oortsche Wolke|la nube di Oort
+404|The comets that take centuries to return come from here.|Daqui vêm os cometas que levam séculos para voltar.|Les comètes qui mettent des siècles à revenir viennent d'ici.|Von hier kommen die Kometen, die erst nach Jahrhunderten wiederkehren.|Da qui vengono le comete che tornano dopo secoli.
+405|9.46 trillion km|9,46 trilhões de km|9 460 milliards de km|9,46 Billionen km|9.460 miliardi di km
+406|one light-year|um ano-luz|une année-lumière|ein Lichtjahr|un anno luce
+407|the first light-year|o primeiro ano-luz|la première année-lumière|das erste Lichtjahr|il primo anno luce
+408|How far light travels in a whole year.|O que a luz percorre em um ano inteiro.|La distance que parcourt la lumière en un an.|So weit kommt das Licht in einem ganzen Jahr.|Quanto percorre la luce in un anno intero.
+409|2.1 light-years|2,1 anos-luz|2,1 années-lumière|2,1 Lichtjahre|2,1 anni luce
+410|From here the Sun is just another star.|Daqui, o Sol é só mais uma estrela.|D'ici, le Soleil est une étoile parmi d'autres.|Von hier ist die Sonne ein Stern wie jeder andere.|Da qui il Sole è una stella come le altre.
+411|Three light-years|Três anos-luz|Trois années-lumière|Drei Lichtjahre|Tre anni luce
+412|3 light-years|3 anos-luz|3 années-lumière|3 Lichtjahre|3 anni luce
+413|three light-years|os três anos-luz|les trois années-lumière|drei Lichtjahre|i tre anni luce
+414|At Voyager 1's speed it would take about 53,000 years to get here.|Na velocidade da Voyager 1, levaria uns 53.000 anos para chegar aqui.|À la vitesse de Voyager 1, il faudrait environ 53 000 ans pour arriver ici.|Mit dem Tempo von Voyager 1 bräuchtest du rund 53.000 Jahre bis hierher.|Alla velocità di Voyager 1 ci vorrebbero circa 53.000 anni per arrivare qui.
+415|4.24 light-years|4,24 anos-luz|4,24 années-lumière|4,24 Lichtjahre|4,24 anni luce
+416|The nearest planet outside the solar system. Its year lasts 11 days.|O planeta mais próximo fora do sistema solar. Seu ano dura 11 dias.|La planète la plus proche hors du système solaire. Son année dure 11 jours.|Der nächste Planet außerhalb des Sonnensystems. Sein Jahr dauert 11 Tage.|Il pianeta più vicino fuori dal sistema solare. Il suo anno dura 11 giorni.
+417|the Orion Nebula|a nebulosa de Órion|la nébuleuse d'Orion|der Orionnebel|la nebulosa di Orione
+418|Clouds where stars are born|Nuvens onde nascem estrelas|Des nuages où naissent des étoiles|Wolken, in denen Sterne entstehen|Nubi dove nascono le stelle
+419|Neighbourhood|Vizinhança|Voisinage|Nachbarschaft|Vicinato
+420|Stars with names of their own|Estrelas com nome próprio|Des étoiles qui ont un nom|Sterne mit eigenem Namen|Stelle con un nome proprio
+421|Summer stars|Estrelas de verão|Étoiles d'été|Sommersterne|Stelle d'estate
+422|Sailors steered by this light|Com esta luz navegavam os marinheiros|Les marins naviguaient avec cette lumière|Nach diesem Licht fuhren die Seeleute|Con questa luce navigavano i marinai
+423|The Pleiades|As Plêiades|Les Pléiades|Die Plejaden|Le Pleiadi
+424|Seven sisters and over a thousand cousins|Sete irmãs e mais de mil primas|Sept sœurs et plus de mille cousines|Sieben Schwestern und über tausend Cousinen|Sette sorelle e più di mille cugine
+425|Red giants|Gigantes vermelhas|Géantes rouges|Rote Riesen|Giganti rosse
+426|Old, huge and about to blow|Velhas, enormes e prestes a explodir|Vieilles, énormes et prêtes à exploser|Alt, riesig und kurz vorm Platzen|Vecchie, enormi e pronte a esplodere
+427|Stardust|Poeira de estrelas|Poussière d'étoiles|Sternenstaub|Polvere di stelle
+428|This is what we're made of|É disto que somos feitos|Voilà de quoi nous sommes faits|Daraus sind wir gemacht|Siamo fatti di questo
+429|The nebula|A nebulosa|La nébuleuse|Der Nebel|La nebulosa
+430|Stars are lighting up in here|Aqui dentro estão se acendendo estrelas|Des étoiles s'allument ici|Hier drin gehen gerade Sterne an|Qui dentro si stanno accendendo stelle
+431|Sirius|Sirius|Sirius|Sirius|Sirio
+432|8.6 light-years|8,6 anos-luz|8,6 années-lumière|8,6 Lichtjahre|8,6 anni luce
+433|The brightest in the night sky.|A mais brilhante do céu noturno.|La plus brillante du ciel nocturne.|Der hellste am Nachthimmel.|La più brillante del cielo notturno.
+434|=|=|Véga|Wega|=
+435|25 light-years|25 anos-luz|25 années-lumière|25 Lichtjahre|25 anni luce
+436|In about 12,000 years it will be the pole star.|Daqui a uns 12.000 anos será a estrela polar.|Dans environ 12 000 ans, ce sera l'étoile polaire.|In rund 12.000 Jahren wird sie der Polarstern sein.|Tra circa 12.000 anni sarà la stella polare.
+437|41 light-years|41 anos-luz|41 années-lumière|41 Lichtjahre|41 anni luce
+438|It has seven planets, all roughly the size of Earth.|Tem sete planetas mais ou menos do tamanho da Terra.|Elle a sept planètes à peu près de la taille de la Terre.|Sieben Planeten, alle etwa so groß wie die Erde.|Ha sette pianeti grandi più o meno come la Terra.
+439|Aldebaran|Aldebarã|Aldébaran|Aldebaran|Aldebaran
+440|65 light-years|65 anos-luz|65 années-lumière|65 Lichtjahre|65 anni luce
+441|The eye of the Bull. About 40 times wider than the Sun.|O olho do Touro. É umas 40 vezes mais larga que o Sol.|L'œil du Taureau. Environ 40 fois plus large que le Soleil.|Das Auge des Stiers. Etwa 40-mal so breit wie die Sonne.|L'occhio del Toro. È circa 40 volte più larga del Sole.
+442|Pleiades|Plêiades|Pléiades|Plejaden|Pleiadi
+443|444 light-years|444 anos-luz|444 années-lumière|444 Lichtjahre|444 anni luce
+444|the Pleiades|as Plêiades|les Pléiades|die Plejaden|le Pleiadi
+445|With the naked eye you count six or seven. There are over a thousand.|A olho nu se contam seis ou sete. Há mais de mil.|À l'œil nu, on en compte six ou sept. Il y en a plus de mille.|Mit bloßem Auge zählt man sechs oder sieben. Es sind über tausend.|A occhio nudo se ne contano sei o sette. Sono più di mille.
+446|=|=|Bételgeuse|Beteigeuze|=
+447|about 600 light-years|uns 600 anos-luz|environ 600 années-lumière|etwa 600 Lichtjahre|circa 600 anni luce
+448|Put in the Sun's place, it would swallow everything up to Mars.|No lugar do Sol, engoliria até Marte.|À la place du Soleil, elle avalerait tout jusqu'à Mars.|An der Stelle der Sonne würde er alles bis zum Mars verschlucken.|Al posto del Sole, inghiottirebbe tutto fino a Marte.
+449|Orion Nebula|Nebulosa de Órion|Nébuleuse d'Orion|Orionnebel|Nebulosa di Orione
+450|1344 light-years|1344 anos-luz|1344 années-lumière|1344 Lichtjahre|1344 anni luce
+451|In winter you can see it with the naked eye, below Orion's belt. Stars are being born inside right now.|Dá para ver a olho nu, abaixo do cinturão de Órion. Lá dentro nascem estrelas agora mesmo.|On la voit à l'œil nu en hiver, sous la ceinture d'Orion. Des étoiles y naissent en ce moment.|Im Winter mit bloßem Auge zu sehen, unter dem Gürtel des Orion. Darin entstehen gerade Sterne.|D'inverno si vede a occhio nudo, sotto la cintura di Orione. Lì dentro stanno nascendo stelle.
+452|the centre of the galaxy|o centro da galáxia|le centre de la galaxie|das Zentrum der Galaxie|il centro della galassia
+453|The heart of the Milky Way|O coração da Via Láctea|Le cœur de la Voie lactée|Das Herz der Milchstraße|Il cuore della Via Lattea
+454|Horse of dust|Cavalo de poeira|Cheval de poussière|Pferd aus Staub|Cavallo di polvere
+455|A cloud shaped like a horse|Uma nuvem em forma de cavalo|Un nuage en forme de cheval|Eine Wolke in Pferdeform|Una nube a forma di cavallo
+456|Dead stars|Estrelas mortas|Étoiles mortes|Tote Sterne|Stelle morte
+457|They exploded. These are the leftovers|Explodiram. Restam os pedaços|Elles ont explosé. Voici les restes|Sie sind explodiert. Das sind die Reste|Sono esplose. Restano i pezzi
+458|Sagittarius Arm|Braço de Sagitário|Bras du Sagittaire|Sagittarius-Arm|Braccio del Sagittario
+459|A motorway of stars|Uma autoestrada de estrelas|Une autoroute d'étoiles|Eine Autobahn aus Sternen|Un'autostrada di stelle
+460|Swarm|Enxame|Essaim|Schwarm|Sciame
+461|Millions of suns, almost touching|Milhões de sóis, quase se tocando|Des millions de soleils, presque collés|Millionen Sonnen, fast Schulter an Schulter|Milioni di soli, quasi attaccati
+462|The bulge|O bojo|Le bulbe|Die Verdickung|Il rigonfiamento
+463|There is no night here|Aqui não existe noite|Ici, la nuit n'existe pas|Hier gibt es keine Nacht|Qui la notte non esiste
+464|Horizon|Horizonte|Horizon|Horizont|Orizzonte
+465|Don't look down|Não olhe para baixo|Ne regarde pas en bas|Nicht nach unten schauen|Non guardare giù
+466|Horsehead|Cabeça de Cavalo|Tête de Cheval|Pferdekopf|Testa di Cavallo
+467|1375 light-years|1375 anos-luz|1375 années-lumière|1375 Lichtjahre|1375 anni luce
+468|the Horsehead|a Cabeça de Cavalo|la Tête de Cheval|der Pferdekopf|la Testa di Cavallo
+469|A dust cloud so thick it hides what's behind it.|Uma nuvem de poeira tão densa que tapa o que está atrás.|Un nuage de poussière si dense qu'il cache ce qu'il y a derrière.|Eine Staubwolke, so dicht, dass sie alles dahinter verdeckt.|Una nube di polvere così densa che copre ciò che ha dietro.
+470|Crab Nebula|Nebulosa do Caranguejo|Nébuleuse du Crabe|Krebsnebel|Nebulosa del Granchio
+471|6500 light-years|6500 anos-luz|6500 années-lumière|6500 Lichtjahre|6500 anni luce
+472|the Crab|o Caranguejo|le Crabe|der Krebsnebel|il Granchio
+473|the Crab Nebula|a nebulosa do Caranguejo|la nébuleuse du Crabe|der Krebsnebel|la nebulosa del Granchio
+474|A star that blew up. In 1054 it was visible by day for weeks.|Uma estrela que explodiu. Em 1054 foi vista de dia durante semanas.|Une étoile qui a explosé. En 1054, on l'a vue en plein jour pendant des semaines.|Ein explodierter Stern. 1054 war er wochenlang am Tag zu sehen.|Una stella esplosa. Nel 1054 si vide di giorno per settimane.
+475|=|=|=|=|=
+476|7500 light-years|7500 anos-luz|7500 années-lumière|7500 Lichtjahre|7500 anni luce
+477|Over a hundred times the Sun's mass. It could blow at any moment, or in a million years.|Mais de cem vezes a massa do Sol. Pode explodir a qualquer momento, ou daqui a um milhão de anos.|Plus de cent fois la masse du Soleil. Elle peut exploser d'un moment à l'autre, ou dans un million d'années.|Über hundertmal so schwer wie die Sonne. Kann jeden Moment explodieren, oder in einer Million Jahren.|Oltre cento volte la massa del Sole. Può esplodere da un momento all'altro, o tra un milione di anni.
+478|=|Ômega Centauri|Oméga du Centaure|=|=
+479|17,000 light-years|17.000 anos-luz|17 000 années-lumière|17.000 Lichtjahre|17.000 anni luce
+480|About ten million stars in a single ball.|Uns dez milhões de estrelas em uma só bola.|Environ dix millions d'étoiles en une seule boule.|Rund zehn Millionen Sterne in einer einzigen Kugel.|Circa dieci milioni di stelle in un'unica palla.
+481|Sagittarius A*|Sagitário A*|Sagittarius A*|Sagittarius A*|Sagittarius A*
+482|26,700 light-years|26.700 anos-luz|26 700 années-lumière|26.700 Lichtjahre|26.700 anni luce
+483|A black hole with the mass of four million suns. It was photographed in 2022.|Um buraco negro com a massa de quatro milhões de sóis. Foi fotografado em 2022.|Un trou noir de quatre millions de masses solaires. Photographié en 2022.|Ein Schwarzes Loch mit der Masse von vier Millionen Sonnen. 2022 wurde es fotografiert.|Un buco nero con la massa di quattro milioni di soli. È stato fotografato nel 2022.
+484|Andromeda|Andrômeda|Andromède|Andromeda|Andromeda
+485|Another galaxy|Outra galáxia|Une autre galaxie|Eine andere Galaxie|Un'altra galassia
+486|Leaving the Milky Way|Saindo da Via Láctea|Sortir de la Voie lactée|Raus aus der Milchstraße|Uscire dalla Via Lattea
+487|Home's back door|A porta dos fundos de casa|La porte de derrière de la maison|Die Hintertür von zu Hause|La porta sul retro di casa
+488|Magellanic Clouds|Nuvens de Magalhães|Nuages de Magellan|Magellansche Wolken|Nubi di Magellano
+489|Two small galaxies circling ours|Duas galáxias pequenas que giram em volta da nossa|Deux petites galaxies qui nous tournent autour|Zwei kleine Galaxien, die uns umkreisen|Due piccole galassie che ci girano attorno
+490|Dark halo|Halo escuro|Halo sombre|Dunkler Halo|Alone oscuro
+491|It has weight, but you can't see it|Pesa, mas não se vê|Ça pèse, mais ça ne se voit pas|Er wiegt etwas, aber man sieht ihn nicht|Pesa, ma non si vede
+492|Between galaxies|Entre galáxias|Entre les galaxies|Zwischen den Galaxien|Tra le galassie
+493|One atom per cubic metre, more or less|Um átomo por metro cúbico, mais ou menos|Un atome par mètre cube, à peu près|Etwa ein Atom pro Kubikmeter|Un atomo per metro cubo, più o meno
+494|Andromeda's arms|Braços de Andrômeda|Bras d'Andromède|Andromedas Arme|Bracci di Andromeda
+495|A trillion stars|Um trilhão de estrelas|Mille milliards d'étoiles|Eine Billion Sterne|Mille miliardi di stelle
+496|Another home|Outra casa|Une autre maison|Ein anderes Zuhause|Un'altra casa
+497|Is anyone there going up in a balloon?|Será que alguém está subindo de balão?|Y a-t-il quelqu'un qui monte en ballon ?|Ob da jemand im Ballon aufsteigt?|Ci sarà qualcuno che sale in mongolfiera?
+498|Edge of the Milky Way|Borda da Via Láctea|Bord de la Voie lactée|Rand der Milchstraße|Bordo della Via Lattea
+499|50,000 light-years|50.000 anos-luz|50 000 années-lumière|50.000 Lichtjahre|50.000 anni luce
+500|the edge|a borda|le bord|der Rand|il bordo
+501|the edge of the Milky Way|a borda da Via Láctea|le bord de la Voie lactée|der Rand der Milchstraße|il bordo della Via Lattea
+502|From here you see all of it for the first time. Nobody has ever managed to take that photo.|Daqui se vê inteira pela primeira vez. Ninguém conseguiu tirar essa foto.|D'ici, on la voit entière pour la première fois. Personne n'a jamais pu prendre cette photo.|Von hier sieht man sie zum ersten Mal ganz. Dieses Foto hat noch niemand machen können.|Da qui si vede tutta per la prima volta. Nessuno ha mai potuto scattarle questa foto.
+503|Large Magellanic Cloud|Grande Nuvem de Magalhães|Grand Nuage de Magellan|Große Magellansche Wolke|Grande Nube di Magellano
+504|163,000 light-years|163.000 anos-luz|163 000 années-lumière|163.000 Lichtjahre|163.000 anni luce
+505|Magellan|Magalhães|Magellan|Magellan|Magellano
+506|the Large Magellanic Cloud|a Grande Nuvem de Magalhães|le Grand Nuage de Magellan|die Große Magellansche Wolke|la Grande Nube di Magellano
+507|In 1987 a star was seen exploding there with the naked eye.|Em 1987 viu-se ali, a olho nu, uma estrela explodir.|En 1987, on y a vu exploser une étoile à l'œil nu.|1987 sah man dort mit bloßem Auge einen Stern explodieren.|Nel 1987 lì si vide esplodere una stella a occhio nudo.
+508|=|Leão I|=|=|=
+509|820,000 light-years|820.000 anos-luz|820 000 années-lumière|820.000 Lichtjahre|820.000 anni luce
+510|A dwarf galaxy, one of the farthest that keep ours company.|Uma galáxia anã, das mais distantes que acompanham a nossa.|Une galaxie naine, parmi les plus lointaines à accompagner la nôtre.|Eine Zwerggalaxie, eine der fernsten Begleiterinnen der unseren.|Una galassia nana, tra le più lontane che accompagnano la nostra.
+511|1.25 M light-years|1,25 M anos-luz|1,25 M années-lumière|1,25 Mio. Lichtjahre|1,25 M anni luce
+512|The light you see from home left before our species existed.|A luz que você vê de casa saiu antes de a nossa espécie existir.|La lumière que tu vois de chez nous est partie avant que notre espèce existe.|Das Licht von zu Hause ging los, bevor es unsere Art gab.|La luce che vedi da casa è partita prima che esistesse la nostra specie.
+513|2.5 M light-years|2,5 M anos-luz|2,5 M années-lumière|2,5 Mio. Lichtjahre|2,5 M anni luce
+514|One of the farthest things you can see with the naked eye. It's heading our way at about 110 km per second.|Uma das coisas mais distantes que se veem a olho nu. Vem na nossa direção a uns 110 km por segundo.|L'une des choses les plus lointaines visibles à l'œil nu. Elle vient vers nous à environ 110 km par seconde.|Mit das Fernste, was man mit bloßem Auge sieht. Sie kommt mit rund 110 km pro Sekunde auf uns zu.|Una delle cose più lontane visibili a occhio nudo. Viene verso di noi a circa 110 km al secondo.
+515|infinity|o infinito|l'infini|die Unendlichkeit|l'infinito
+516|Off the map|Sem mapa|Hors carte|Ohne Karte|Senza mappa
+517|Nobody has named this place|Ninguém deu nome a isto|Personne n'a donné de nom à ça|Das hier hat noch keinen Namen|Nessuno ha dato un nome a tutto questo
+518|Further still|Mais além|Plus loin encore|Noch weiter|Ancora oltre
+519|Are you sure you want to go on?|Tem certeza de que quer continuar?|Tu es sûr de vouloir continuer ?|Willst du wirklich weiter?|Vuoi davvero continuare?
+520|Very far|Muito longe|Très loin|Sehr weit|Molto lontano
+521|Light from here left with the dinosaurs|A luz daqui saiu com os dinossauros|La lumière d'ici est partie avec les dinosaures|Das Licht von hier brach mit den Dinosauriern auf|La luce di qui è partita con i dinosauri
+522|Absurdly far|Absurdamente longe|Absurdement loin|Absurd weit|Assurdamente lontano
+523|Not even a phone signal here|Aqui já não há nem sinal|Ici, même plus de réseau|Hier gibt es nicht mal mehr Empfang|Qui non c'è più neanche campo
+524|Nearly the edge|Quase a borda|Presque au bord|Fast am Rand|Quasi al bordo
+525|The oldest light there is to see|A luz mais antiga que se pode ver|La plus vieille lumière visible|Das älteste Licht, das man sehen kann|La luce più antica che si possa vedere
+526|=|=|=|=|=
+527|There are no words left|Já não restam palavras|Il n'y a plus de mots|Dafür gibt es keine Worte mehr|Non restano più parole
+528|End of the Local Group|Fim do Grupo Local|Fin du Groupe local|Ende der Lokalen Gruppe|Fine del Gruppo Locale
+529|4.9 M light-years|4,9 M anos-luz|4,9 M années-lumière|4,9 Mio. Lichtjahre|4,9 M anni luce
+530|the Local Group|o Grupo Local|le Groupe local|die Lokale Gruppe|il Gruppo Locale
+531|the end of the Local Group|o fim do Grupo Local|la fin du Groupe local|das Ende der Lokalen Gruppe|la fine del Gruppo Locale
+532|Our neighbourhood: three big galaxies and a few dozen dwarfs.|Nosso bairro: três galáxias grandes e algumas dezenas de anãs.|Notre quartier : trois grandes galaxies et quelques dizaines de naines.|Unser Viertel: drei große Galaxien und ein paar Dutzend Zwerge.|Il nostro quartiere: tre galassie grandi e qualche decina di nane.
+533|Virgo Cluster|Aglomerado de Virgem|Amas de la Vierge|Virgo-Haufen|Ammasso della Vergine
+534|53 M light-years|53 M anos-luz|53 M années-lumière|53 Mio. Lichtjahre|53 M anni luce
+535|Virgo|Virgem|Vierge|Virgo|Vergine
+536|the Virgo Cluster|o aglomerado de Virgem|l'amas de la Vierge|der Virgo-Haufen|l'ammasso della Vergine
+537|Over a thousand galaxies together. Ours is in the suburbs.|Mais de mil galáxias juntas. A nossa fica na periferia.|Plus de mille galaxies ensemble. La nôtre est en banlieue.|Über tausend Galaxien beisammen. Unsere liegt am Stadtrand.|Più di mille galassie insieme. La nostra è in periferia.
+538|Dinosaur light|Luz de dinossauros|Lumière de dinosaures|Dinosaurierlicht|Luce di dinosauri
+539|66 M light-years|66 M anos-luz|66 M années-lumière|66 Mio. Lichtjahre|66 M anni luce
+540|the dinosaurs|os dinossauros|les dinosaures|die Dinosaurier|i dinosauri
+541|dinosaur light|a luz dos dinossauros|la lumière des dinosaures|das Licht der Dinosaurier|la luce dei dinosauri
+542|Anyone watching Earth from here with a good telescope sees it just as the asteroid hit.|Quem olhar a Terra daqui com um bom telescópio a vê bem quando caiu o asteroide.|Avec un bon télescope, d'ici, on voit la Terre au moment où l'astéroïde est tombé.|Wer von hier mit einem guten Fernrohr zur Erde schaut, sieht gerade den Asteroiden einschlagen.|Chi guardasse la Terra da qui con un buon telescopio la vedrebbe proprio quando cadde l'asteroide.
+543|One billion light-years|Um bilhão de anos-luz|Un milliard d'années-lumière|Eine Milliarde Lichtjahre|Un miliardo di anni luce
+544|1000 M light-years|1000 M anos-luz|1000 M années-lumière|1000 Mio. Lichtjahre|1000 M anni luce
+545|a billion light-years|o bilhão de anos-luz|le milliard d'années-lumière|eine Milliarde Lichtjahre|il miliardo di anni luce
+546|The light arriving here left when Earth had only microscopic life.|A luz que chega aqui saiu quando na Terra só havia vida microscópica.|La lumière qui arrive ici est partie quand la Terre n'abritait que des microbes.|Das Licht, das hier ankommt, brach auf, als es auf der Erde nur Mikroben gab.|La luce che arriva qui è partita quando sulla Terra c'era solo vita microscopica.
+547|Infinity|O infinito|L'infini|Die Unendlichkeit|L'infinito
+548|It never ends.|Não acaba.|Ça ne finit pas.|Sie hört nicht auf.|Non finisce.
+549|the Moon|a Lua|la Lune|der Mond|la Luna
+550|The Moon|A Lua|La Lune|Der Mond|La Luna
+551|Mars|Marte|Mars|Mars|Marte
+552|Twelve people have walked on it, between 1969 and 1972.|Doze pessoas caminharam nela, entre 1969 e 1972.|Douze personnes y ont marché, entre 1969 et 1972.|Zwölf Menschen sind auf ihm gelaufen, zwischen 1969 und 1972.|Ci hanno camminato dodici persone, tra il 1969 e il 1972.
+553|A day lasts 24 hours and 37 minutes, and at sunset the sky turns blue.|Um dia dura 24 horas e 37 minutos, e ao entardecer o céu fica azul.|Un jour dure 24 heures et 37 minutes, et au coucher du soleil le ciel devient bleu.|Ein Tag dauert 24 Stunden und 37 Minuten, und bei Sonnenuntergang wird der Himmel blau.|Un giorno dura 24 ore e 37 minuti, e al tramonto il cielo diventa blu.
+554|Autogyro|Autogiro|Autogire|Tragschrauber|Autogiro
+555|=|=|=|=|Rotore
+556|Second blade|Segunda pá|Deuxième pale|Zweites Rotorblatt|Seconda pala
+557|Red cap|Tampa vermelha|Capot rouge|Rote Haube|Calotta rossa
+558|Motorbike engine|Motor de moto|Moteur de moto|Motorradmotor|Motore da moto
+559|Double rotor|Rotor duplo|Double rotor|Doppelrotor|Doppio rotore
+560|Carbon blades|Pás de carbono|Pales en carbone|Carbonblätter|Pale in carbonio
+561|Petrol|Gasolina|Essence|Benzin|Benzina
+562|Small cans|Latas pequenas|Petits bidons|Kleine Kanister|Taniche piccole
+563|Big cans|Latas grandes|Grands bidons|Große Kanister|Taniche grandi
+564|Red cans|Latas vermelhas|Bidons rouges|Rote Kanister|Taniche rosse
+565|Steel drums|Tambores de aço|Fûts en acier|Stahlfässer|Fusti d'acciaio
+566|Chassis|Chassi|Châssis|Fahrgestell|Telaio
+567|Windscreen|Para-brisa|Pare-brise|Windschutzscheibe|Parabrezza
+568|Steel tubes|Tubos de aço|Tubes en acier|Stahlrohre|Tubi d'acciaio
+569|Floats|Flutuadores|Flotteurs|Schwimmer|Galleggianti
+570|Sheet-metal nose|Nariz de chapa|Nez en tôle|Blechnase|Muso di lamiera
+571|White paint|Pintura branca|Peinture blanche|Weißer Lack|Vernice bianca
+572|Biplane|Biplano|Biplan|Doppeldecker|Biplano
+573|Varnished propeller|Hélice envernizada|Hélice vernie|Lackierter Propeller|Elica verniciata
+574|Straight pipes|Escapes diretos|Échappement direct|Offener Auspuff|Scarichi diretti
+575|Radial engine|Motor radial|Moteur en étoile|Sternmotor|Motore stellare
+576|Three-blade propeller|Hélice de três pás|Hélice à trois pales|Dreiblattpropeller|Elica a tre pale
+577|Four-blade propeller|Hélice de quatro pás|Hélice à quatre pales|Vierblattpropeller|Elica a quattro pale
+578|Tanks|Tanques|Réservoirs|Tanks|Serbatoi
+579|Wing tanks|Tanques na asa|Réservoirs d'aile|Flügeltanks|Serbatoi alari
+580|Medium tanks|Tanques médios|Réservoirs moyens|Mittlere Tanks|Serbatoi medi
+581|Longer fuselage|Fuselagem mais longa|Fuselage allongé|Längerer Rumpf|Fusoliera più lunga
+582|Big tanks|Tanques grandes|Grands réservoirs|Große Tanks|Serbatoi grandi
+583|Steel tanks|Tanques de aço|Réservoirs en acier|Stahltanks|Serbatoi d'acciaio
+584|Wings|Asas|Ailes|Flügel|Ali
+585|New fabric|Tecido novo|Toile neuve|Neue Bespannung|Tela nuova
+586|Double struts|Montantes duplos|Doubles mâts|Doppelte Streben|Montanti doppi
+587|Steel cables|Cabos de aço|Câbles en acier|Stahlseile|Cavi d'acciaio
+588|Metal edges|Bordas de metal|Bords en métal|Metallkanten|Bordi di metallo
+589|All metal|Toda de chapa|Tout en tôle|Ganz aus Blech|Tutta lamiera
+590|Tail magnet|Ímã de cauda|Aimant de queue|Heckmagnet|Magnete di coda
+591|Rocket plane|Avião-foguete|Avion-fusée|Raketenflugzeug|Aereo razzo
+592|Long nozzle|Bocal longo|Tuyère longue|Lange Düse|Ugello lungo
+593|Two nozzles|Dois bocais|Deux tuyères|Zwei Düsen|Due ugelli
+594|Boosters|Propulsores|Accélérateurs|Booster|Booster
+595|Ramjet|Estatorreator|Statoréacteur|Staustrahltriebwerk|Statoreattore
+596|Oxygen|Oxigênio|Oxygène|Sauerstoff|Ossigeno
+597|Oxygen tank|Tanque de oxigênio|Réservoir d'oxygène|Sauerstofftank|Serbatoio di ossigeno
+598|Left tank|Tanque esquerdo|Réservoir gauche|Linker Tank|Serbatoio sinistro
+599|Right tank|Tanque direito|Réservoir droit|Rechter Tank|Serbatoio destro
+600|Long fuselage|Fuselagem longa|Fuselage long|Langer Rumpf|Fusoliera lunga
+601|Liquid hydrogen|Hidrogênio líquido|Hydrogène liquide|Flüssigwasserstoff|Idrogeno liquido
+602|Titanium nose|Nariz de titânio|Nez en titane|Titannase|Muso in titanio
+603|Delta wings|Asas em delta|Ailes delta|Deltaflügel|Ali a delta
+604|Tiles|Placas térmicas|Tuiles|Hitzekacheln|Piastrelle termiche
+605|Twin fins|Derivas gêmeas|Dérives jumelles|Doppelleitwerk|Derive gemelle
+606|Heat paint|Pintura térmica|Peinture thermique|Hitzelack|Vernice termica
+607|Nose probe|Sonda no nariz|Sonde de nez|Nasensonde|Sonda sul muso
+608|Wing coils|Bobinas nas asas|Bobines d'ailes|Flügelspulen|Bobine sulle ali
+609|Back coil|Bobina no dorso|Bobine dorsale|Rückenspule|Bobina sul dorso
+610|Electric arcs|Arcos elétricos|Arcs électriques|Lichtbögen|Archi elettrici
+611|Magnetic waves|Ondas magnéticas|Ondes magnétiques|Magnetwellen|Onde magnetiche
+612|Solar sail|Vela solar|Voile solaire|Sonnensegel|Vela solare
+613|Sail|Vela|Voile|Segel|Vela
+614|Longer masts|Mastros mais longos|Mâts plus longs|Längere Masten|Alberi più lunghi
+615|Full sail|Vela completa|Voile complète|Volles Segel|Vela completa
+616|Golden sail|Vela dourada|Voile dorée|Goldenes Segel|Vela dorata
+617|Fore sails|Velas de proa|Voiles d'avant|Vorsegel|Vele di prua
+618|Push laser|Laser de impulso|Laser de poussée|Schublaser|Laser di spinta
+619|Battery|Bateria|Batterie|Batterie|Batteria
+620|Second battery|Segunda bateria|Deuxième batterie|Zweite Batterie|Seconda batteria
+621|Panels|Painéis|Panneaux|Paneele|Pannelli
+622|Fuel cell|Célula de combustível|Pile à combustible|Brennstoffzelle|Cella a combustibile
+623|Compact reactor|Reator compacto|Réacteur compact|Kompaktreaktor|Reattore compatto
+624|Carbon masts|Mastros de carbono|Mâts en carbone|Carbonmasten|Alberi in carbonio
+625|Dust shield|Escudo de poeira|Bouclier antipoussière|Staubschild|Scudo antipolvere
+626|Armoured capsule|Cápsula blindada|Capsule blindée|Panzerkapsel|Capsula corazzata
+627|Guard ring|Aro protetor|Anneau protecteur|Schutzring|Anello protettivo
+628|Bubble of light|Bolha de luz|Bulle de lumière|Lichtblase|Bolla di luce
+629|Magnetic tips|Pontas magnéticas|Pointes magnétiques|Magnetspitzen|Punte magnetiche
+630|Sparkles|Brilhos|Étincelles|Funkeln|Scintille
+631|Field ring|Anel de campo|Anneau de champ|Feldring|Anello di campo
+632|Fusion cruiser|Cruzador de fusão|Croiseur à fusion|Fusionskreuzer|Incrociatore a fusione
+633|Fusion|Fusão|Fusion|Fusion|Fusione
+634|Third ring|Terceiro anel|Troisième anneau|Dritter Ring|Terzo anello
+635|Fourth ring|Quarto anel|Quatrième anneau|Vierter Ring|Quarto anello
+636|Side engines|Motores laterais|Moteurs latéraux|Seitentriebwerke|Motori laterali
+637|Giant bell|Sino gigante|Cloche géante|Riesenglocke|Campana gigante
+638|Pink plasma|Plasma rosa|Plasma rose|Rosa Plasma|Plasma rosa
+639|Deuterium|Deutério|Deutérium|Deuterium|Deuterio

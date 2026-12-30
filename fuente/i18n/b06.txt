@@ -1,0 +1,349 @@
+1770|One more hit|Mais uma batida|Un choc de plus|Ein Treffer mehr|Un colpo in più
+1771|{0} more hits|Mais {0} batidas|{0} chocs de plus|{0} Treffer mehr|{0} colpi in più
+1772|+{0} s untouchable|+{0} s intocável|+{0} s intouchable|+{0} s unverwundbar|+{0} s intoccabile
+1773|+{0}% reach|+{0}% de alcance|+{0} % de portée|+{0} % Reichweite|+{0}% di portata
+1774|Galactic centre|Centro galáctico|Centre galactique|Galaktisches Zentrum|Centro galattico
+1775|{0} of {1}|=|{0} sur {1}|{0} von {1}|{0} di {1}
+1776|{0} of 20 parts|{0} de 20 peças|{0} pièces sur 20|{0} von 20 Teilen|{0} di 20 pezzi
+1777|Tuned: level {0}|Afinada: nível {0}|Réglage : niveau {0}|Getunt: Stufe {0}|Messa a punto: livello {0}
+1778|Complete|Completa|Complet|Komplett|Completa
+1779|No record|Sem recorde|Pas de record|Kein Rekord|Nessun record
+1780|Best time {0}|Melhor tempo {0}|Meilleur temps {0}|Bestzeit {0}|Miglior tempo {0}
+1781|Next: |Próximo: |Suivant : |Als Nächstes: |Prossimo: 
+1782|Choose a speciality|Escolha especialidade|Choisis une spécialité|Spezialität wählen|Scegli la specialità
+1783|Maxed out|Completo|Au maximum|Voll ausgebaut|Al completo
+1784|It's built from what's found here: {0s}. Get there with this one.|Constrói-se com o que há aqui: {0s}. Chegue lá com esta.|Il se construit avec ce qu'on trouve ici : {0s}. Vas-y avec celui-ci.|Gebaut aus dem, was es hier gibt: {0s}. Flieg mit diesem hin.|Si costruisce con quello che c'è qui: {0s}. Arrivaci con questa.
+1785|It's built on the Moon. Get there with this one.|Constrói-se na Lua. Chegue lá com esta.|Il se construit sur la Lune. Vas-y avec celui-ci.|Wird auf dem Mond gebaut. Flieg mit diesem hin.|Si costruisce sulla Luna. Arrivaci con questa.
+1786|Build|Construir|Construire|Bauen|Costruisci
+1787|New record|Novo recorde|Nouveau record|Neuer Rekord|Nuovo record
+1788| errands| tarefas| missions| Aufträge| incarichi
+1789|Test mode|Testes|Essais|Test|Prove
+1790|Tap a ship to use it. Tap again to take it apart.|Toque em uma nave para usá-la. Toque de novo para desmontá-la.|Touche un engin pour l'utiliser. Touche-le encore pour le démonter.|Tippe auf ein Schiff, um es zu nutzen. Noch mal tippen zerlegt es.|Tocca una nave per usarla. Toccala di nuovo per smontarla.
+1791|Bound for {0n}|Rumo: {0s}|Cap : {0s}|Kurs: {0s}|Rotta: {0s}
+1792|A cardboard box, well-shaken soda and a plan: reach the Moon.|Uma caixa de papelão, refrigerante bem agitado e um plano: chegar à Lua.|Une boîte en carton, du soda bien secoué et un plan : aller sur la Lune.|Ein Pappkarton, gut geschüttelte Limo und ein Plan: zum Mond.|Una scatola di cartone, bibita ben agitata e un piano: arrivare sulla Luna.
+1793|<b>Next flight</b> {0}|<b>Próximo voo</b> {0}|<b>Prochain vol</b> {0}|<b>Nächster Flug</b> {0}|<b>Prossimo volo</b> {0}
+1794| flights| voos| vols| Flüge| voli
+1795| maxed out| completo| au maximum| voll ausgebaut| al completo
+1798|What this one leaves you: {0s}|O que deixa: {0s}|Ce que laisse : {0s}|Das Erbe: {0s}|Cosa lascia: {0s}
+1801|, level {0}|, nível {0}|, niveau {0}|, Stufe {0}|, livello {0}
+1802|Pick them all for me|Escolha todas por mim|Choisis-les toutes pour moi|Wähl alle für mich aus|Sceglile tutte per me
+1803|Level |Nível |Niveau |Stufe |Livello 
+1804|Ship complete!|Nave completa!|Engin complet !|Schiff komplett!|Nave completa!
+1805| And it knows a stunt: {0}.| E sabe fazer uma acrobacia: {0}.| Et il connaît une acrobatie : {0}.| Und es kann ein Kunststück: {0}.| E sa fare un'acrobazia: {0}.
+1806|of|de|sur|von|di
+1808|Gold! Let's see how far you get|Ouro! Vamos ver até onde você vai|L'or ! Voyons jusqu'où tu vas|Gold! Mal sehen, wie weit du kommst|Oro! Vediamo fin dove arrivi
+1809|{0} in {1}|{0} a {1}|{0} à {1}|{0} in {1}|{0} a {1}
+1810|Leave the challenge|Sair do desafio|Quitter le défi|Aufgabe verlassen|Lascia la sfida
+1811|End the flight and cash in|Encerrar o voo e receber|Finir le vol et encaisser|Flug beenden und kassieren|Finisci il volo e incassa
+1812|Undiscovered|Não descoberto|Pas découvert|Unentdeckt|Da scoprire
+1813|You got there on flight {0}. Best time {1}|Você chegou no voo {0}. Melhor tempo {1}|Atteint au vol {0}. Meilleur temps {1}|Erreicht bei Flug {0}. Bestzeit {1}|Ci sei arrivato al volo {0}. Miglior tempo {1}
+1814|Record: |Recorde: |Record : |Rekord: |Record: 
+1815|It never ends|Não acaba nunca|Ça ne finit jamais|Hört nie auf|Non finisce mai
+1816|Unexplored|Inexplorado|Inexploré|Unerforscht|Inesplorato
+1817|Unlocks when you reach {0n}|Abre ao chegar: {0s}|S'ouvre à l'arrivée : {0s}|Öffnet sich am Ziel: {0s}|Si apre arrivando: {0s}
+1818|Not done|Por cumprir|À faire|Offen|Da fare
+1819|Swap|Trocar|Changer|Tauschen|Cambia
+1820|Errands, set {0}|Tarefas, rodada {0}|Missions, série {0}|Aufträge, Runde {0}|Incarichi, serie {0}
+1821|Finish all three and the chest opens.|Cumpra as três e o baú se abre.|Termine les trois et le coffre s'ouvre.|Erledige alle drei, dann öffnet sich die Truhe.|Completali tutti e tre e si apre il forziere.
+1822|{0} of 3. |{0} de 3. |{0} sur 3. |{0} von 3. |{0} di 3. 
+1823|Rank:|Patente:|Grade :|Rang:|Grado:
+1824|{0} of {1} sets|{0} de {1} rodadas|{0} séries sur {1}|{0} von {1} Runden|{0} di {1} serie
+1825|The highest|A mais alta|Le plus haut|Der höchste|Il più alto
+1831|Undefeated|Não vencido|Invaincu|Unbesiegt|Imbattuto
+1832|One win|Uma vitória|Une victoire|Ein Sieg|Una vittoria
+1833|{0} wins|{0} vitórias|{0} victoires|{0} Siege|{0} vittorie
+1834|Usually around between 1 and 3 km|Costuma andar entre 1 e 3 km|Traîne d'habitude entre 1 et 3 km|Meist zwischen 1 und 3 km unterwegs|Di solito gira tra 1 e 3 km
+1835|Lives among the clouds|Vive entre as nuvens|Vit parmi les nuages|Lebt zwischen den Wolken|Vive tra le nuvole
+1836|Prowls the orbit, above 1000 km|Ronda a órbita, a mais de 1000 km|Rôde en orbite, à plus de 1000 km|Streift durch den Orbit, über 1000 km|Si aggira in orbita, oltre i 1000 km
+1837|Waits at the end of the trip to Mars|Espera no fim da viagem a Marte|Attend au bout du voyage vers Mars|Wartet am Ende der Reise zum Mars|Aspetta alla fine del viaggio su Marte
+1838|Waits for you where it burns most|Espera você onde mais queima|T'attend là où ça brûle le plus|Wartet, wo es am heißesten ist|Ti aspetta dove scotta di più
+1839|Hasn't left Jupiter for centuries|Não sai de Júpiter há séculos|N'a pas quitté Jupiter depuis des siècles|Hat den Jupiter seit Jahrhunderten nicht verlassen|Non lascia Giove da secoli
+1840|Under the ice, beyond Uranus|Sob o gelo, além de Urano|Sous la glace, au-delà d'Uranus|Unter dem Eis, hinter dem Uranus|Sotto il ghiaccio, oltre Urano
+1841|Swims among newborn stars|Nada entre estrelas recém-nascidas|Nage parmi les étoiles toutes neuves|Schwimmt zwischen neugeborenen Sternen|Nuota tra stelle appena nate
+1842|At the centre of everything|No centro de tudo|Au centre de tout|Im Zentrum von allem|Al centro di tutto
+1843|Flies over the villages, at about 4 km|Voa sobre os povoados, a uns 4 km|Vole au-dessus des villages, vers 4 km|Fliegt in rund 4 km Höhe über die Dörfer|Vola sopra i paesi, a circa 4 km
+1844|Patrols the stratosphere, above 15 km|Patrulha a estratosfera, a mais de 15 km|Patrouille dans la stratosphère, à plus de 15 km|Patrouilliert in der Stratosphäre, über 15 km|Pattuglia la stratosfera, oltre i 15 km
+1845|Weaves among the satellites|Tece entre os satélites|Tisse entre les satellites|Webt zwischen den Satelliten|Tesse tra i satelliti
+1846|Where it rains diamonds|Onde chovem diamantes|Là où il pleut des diamants|Wo es Diamanten regnet|Dove piovono diamanti
+1847|Asleep near Saturn's rings|Dormindo perto dos anéis de Saturno|Endormi près des anneaux de Saturne|Schläft bei den Ringen des Saturn|Addormentato vicino agli anelli di Saturno
+1848|Route: {0s}|Caminho: {0s}|Route : {0s}|Strecke: {0s}|Rotta: {0s}
+1849|First, reach {0n}|Primeiro, chegue: {0s}|D'abord, atteins : {0s}|Erst erreichen: {0s}|Prima arriva: {0s}
+1850|, not built|, sem construir|, pas construit|, nicht gebaut|, non costruita
+1851|Ships|Naves|Engins|Schiffe|Navi
+1852|Parts|Peças|Pièces|Teile|Pezzi
+1853|Destinations|Destinos|Destinations|Ziele|Destinazioni
+1854|Places reached|Lugares alcançados|Lieux atteints|Erreichte Orte|Luoghi raggiunti
+1855|Record towards {0}|Recorde: {0s}|Record : {0s}|Rekord: {0s}|Record: {0s}
+1856|Moon landing|Chegada à Lua|Arrivée sur la Lune|Ankunft auf dem Mond|Arrivo sulla Luna
+1857|Flight {0}|Voo {0}|Vol {0}|Flug {0}|Volo {0}
+1858|Not yet|Ainda não|Pas encore|Noch nicht|Non ancora
+1859|Active legacies|Heranças ativas|Héritages actifs|Aktive Erbstücke|Eredità attive
+1860|Rank|Patente|Grade|Rang|Grado
+1861|Flights|Voos|Vols|Flüge|Voli
+1862|Time in the air|Tempo no ar|Temps de vol|Zeit in der Luft|Tempo in volo
+1863|Coins earned|Moedas ganhas|Pièces gagnées|Verdiente Münzen|Monete guadagnate
+1864|Full rows|Filas completas|Rangées complètes|Volle Reihen|File complete
+1865|Best streak|Melhor sequência|Meilleure série|Beste Serie|Serie migliore
+1866| row| fila| rangée| Reihe| fila
+1867| rows| filas| rangées| Reihen| file
+1868|None|Nenhuma|Aucune|Keine|Nessuna
+1869|Close shaves|Por um triz|De justesse|Haarscharf|Per un pelo
+1870|Hits|Batidas|Chocs|Treffer|Colpi
+1871|Errands|Tarefas|Missions|Aufträge|Incarichi
+1872|Sets completed|Rodadas completas|Séries terminées|Geschaffte Runden|Serie completate
+1873|Bosses beaten|Chefes vencidos|Boss battus|Besiegte Bosse|Boss battuti
+1874|Stunts|Acrobacias|Acrobaties|Kunststücke|Acrobazie
+1875|Dangers crossed|Perigos atravessados|Dangers traversés|Durchquerte Gefahren|Pericoli attraversati
+1876|Average per flight|Média por voo|Moyenne par vol|Schnitt pro Flug|Media per volo
+1877| coins| moedas| pièces| Münzen| monete
+1878|No data|Sem dados|Pas de données|Keine Daten|Nessun dato
+1879|Time, coins, rows, streak and hits: counted since flight {0}.|Tempo, moedas, filas, sequência e batidas: contados desde o voo {0}.|Temps, pièces, rangées, série et chocs : comptés depuis le vol {0}.|Zeit, Münzen, Reihen, Serie und Treffer: gezählt ab Flug {0}.|Tempo, monete, file, serie e colpi: contati dal volo {0}.
+1880|Arrival: {0s}|Chegada: {0s}|Arrivée : {0s}|Ankunft: {0s}|Arrivo: {0s}
+1881|Trip: {0s}|Viagem: {0s}|Voyage : {0s}|Reise: {0s}|Viaggio: {0s}
+1882|Speed|Velocidade|Vitesse|Tempo|Velocità
+1883|Agility|Agilidade|Agilité|Wendigkeit|Agilità
+1884|Range|Autonomia|Autonomie|Reichweite|Autonomia
+1885|Toughness|Resistência|Résistance|Robustheit|Resistenza
+1886|{0} to {1} hits|{0} a {1} batidas|{0} à {1} chocs|{0} bis {1} Treffer|da {0} a {1} colpi
+1887|Steady in wind|Firmeza ao vento|Tenue au vent|Windfest|Tenuta al vento
+1888|Double-tap the screen, or use the button.|Toque duas vezes na tela, ou no botão.|Touche deux fois l'écran, ou le bouton.|Doppelt auf den Bildschirm tippen oder den Knopf nutzen.|Tocca due volte lo schermo, o il pulsante.
+1889|No stunts|Sem acrobacias|Pas d'acrobaties|Keine Kunststücke|Niente acrobazie
+1890|Only the nine most advanced ships do them, from the orbital manta onwards.|Só as nove naves mais avançadas fazem, da manta orbital em diante.|Seuls les neuf engins les plus avancés en font, à partir de la manta orbitale.|Nur die neun modernsten Schiffe können das, ab dem Orbitalmanta.|Le fanno solo le nove navi più avanzate, dalla manta orbitale in poi.
+1891|Can be built once you reach {0n}. Costs {1}.|Constrói-se ao chegar: {0s}. Custa {1}.|Se construit à l'arrivée : {0s}. Coûte {1}.|Baubar nach der Ankunft: {0s}. Kostet {1}.|Si costruisce all'arrivo: {0s}. Costa {1}.
+1892|Costs {0}.|Custa {0}.|Coûte {0}.|Kostet {0}.|Costa {0}.
+1893|Erase progress and start over|Apagar o progresso e começar do zero|Effacer la partie et recommencer|Spielstand löschen und neu anfangen|Cancella la partita e ricomincia
+1894|There's a copy in your Claude account.|Há cópia na sua conta do Claude.|Il y a une copie sur ton compte Claude.|In deinem Claude-Konto liegt eine Kopie.|C'è una copia nel tuo account Claude.
+1895|Saved in this browser.|Salvo neste navegador.|Enregistrée dans ce navigateur.|In diesem Browser gespeichert.|Salvata in questo browser.
+1896|This browser won't let the game save. Take the code before you close it.|Este navegador não deixa salvar. Leve o código antes de fechar.|Ce navigateur ne permet pas d'enregistrer. Prends le code avant de fermer.|Dieser Browser erlaubt kein Speichern. Nimm den Code mit, bevor du schließt.|Questo browser non permette di salvare. Prendi il codice prima di chiudere.
+1897|Not possible here. Try opening it in Chrome.|Aqui não dá. Tente abrir no Chrome.|Impossible ici. Essaie de l'ouvrir dans Chrome.|Hier nicht möglich. Öffne es in Chrome.|Qui non si può. Prova ad aprirlo in Chrome.
+1898|This browser doesn't allow vibration.|Este navegador não deixa vibrar.|Ce navigateur n'autorise pas la vibration.|Dieser Browser erlaubt keine Vibration.|Questo browser non permette la vibrazione.
+1899|Bring this game over|Trazer esta partida|Récupérer cette partie|Diesen Spielstand holen|Porta qui questa partita
+1900|Copy the code|Copiar o código|Copier le code|Code kopieren|Copia il codice
+1901|Copied|Copiado|Copié|Kopiert|Copiato
+1902|Press and hold the code to copy it|Mantenha o código pressionado e copie|Appuie longtemps sur le code pour le copier|Code gedrückt halten und kopieren|Tieni premuto il codice e copialo
+1903|Part of the code is missing|Falta um pedaço do código|Il manque un bout du code|Dem Code fehlt ein Stück|Al codice manca un pezzo
+1904|That's not a code from this game|Isso não é um código do jogo|Ce n'est pas un code du jeu|Das ist kein Code aus dem Spiel|Questo non è un codice del gioco
+1905|{0}, flight {1}. {2}Tap again|{0}, voo {1}. {2}Toque de novo|{0}, vol {1}. {2}Touche encore|{0}, Flug {1}. {2}Noch mal tippen|{0}, volo {1}. {2}Tocca di nuovo
+1906|It replaces the one here. |Substitui a que está aqui. |Elle remplace celle d'ici. |Ersetzt den Spielstand hier. |Sostituisce quella di qui. 
+1907|Game brought over|Partida trazida|Partie récupérée|Spielstand geholt|Partita importata
+1908|You carry on where you left off.|Você continua de onde parou.|Tu reprends où tu en étais.|Du machst weiter, wo du aufgehört hast.|Riprendi da dove eri rimasto.
+1909|Sure? Everything gets erased. Tap again|Tem certeza? Apaga tudo. Toque de novo|Sûr ? Tout s'efface. Touche encore|Sicher? Alles wird gelöscht. Noch mal tippen|Sicuro? Si cancella tutto. Tocca di nuovo
+1910|Flight cut short|Voo interrompido|Vol interrompu|Flug abgebrochen|Volo interrotto
+1911|The game closed mid-flight. The coins you had are yours.|O jogo fechou em pleno voo. As moedas que você levava são suas.|Le jeu s'est fermé en plein vol. Les pièces que tu avais sont à toi.|Das Spiel wurde mitten im Flug geschlossen. Deine Münzen behältst du.|Il gioco si è chiuso in pieno volo. Le monete che avevi sono tue.
+1912|New fleet|Frota nova|Nouvelle flotte|Neue Flotte|Nuova flotta
+1913|Turn your phone|Gire o celular|Tourne ton téléphone|Dreh dein Handy|Gira il telefono
+1914|Far Out is played upright.|Far Out se joga na vertical.|Far Out se joue à la verticale.|Far Out spielt man hochkant.|Far Out si gioca in verticale.
+1915|Settings|Ajustes|Réglages|Einstellungen|Impostazioni
+1916|Music|Música|Musique|Musik|Musica
+1917|Sound effects|Efeitos sonoros|Effets sonores|Soundeffekte|Effetti sonori
+1918|Vibration|Vibração|Vibration|Vibration|Vibrazione
+1919|Full screen|Tela cheia|Plein écran|Vollbild|Schermo intero
+1920|Test mode|Modo de teste|Mode test|Testmodus|Modalità prova
+1921|Everything unlocked. Your game isn't touched.|Tudo desbloqueado. Sua partida não muda.|Tout est débloqué. Ta partie ne change pas.|Alles freigeschaltet. Dein Spielstand bleibt, wie er ist.|Tutto sbloccato. La tua partita non si tocca.
+1922|Enter|Entrar|Entrer|Öffnen|Entra
+1924|Open|Abrir|Ouvrir|Öffnen|Apri
+1925|Done|Pronto|OK|Fertig|Fatto
+1926|Take your game with you|Levar a partida|Emporter la partie|Spielstand mitnehmen|Porta via la partita
+1927|Copy this code, open the game in the other browser and paste it there, on this same screen.|Copie este código, abra o jogo no outro navegador e cole lá, nesta mesma tela.|Copie ce code, ouvre le jeu dans l'autre navigateur et colle-le là, sur ce même écran.|Kopiere diesen Code, öffne das Spiel im anderen Browser und füge ihn dort auf diesem Bildschirm ein.|Copia questo codice, apri il gioco nell'altro browser e incollalo lì, in questa stessa schermata.
+1928|Bringing a game from elsewhere? Paste its code here.|Traz uma partida de outro lugar? Cole aqui o código.|Tu apportes une partie d'ailleurs ? Colle son code ici.|Bringst du einen Spielstand mit? Füge hier seinen Code ein.|Porti una partita da un altro posto? Incolla qui il codice.
+1929|Daily challenge|Desafio do dia|Défi du jour|Tagesaufgabe|Sfida del giorno
+1930|Play the challenge|Jogar o desafio|Jouer le défi|Aufgabe spielen|Gioca la sfida
+1931|Continue|Continuar|Continuer|Weiter|Continua
+1932|Ship|Nave|Engin|Schiff|Nave
+1933|Trail|Rastro|Traînée|Spur|Scia
+1934|Pet|Mascote|Mascotte|Begleiter|Mascotte
+1935|The route|A rota|La route|Die Route|La rotta
+1936|Tap to start|Toque para começar|Touche pour commencer|Tippen zum Starten|Tocca per iniziare
+1937|Travel notebook|Caderno de viagem|Carnet de voyage|Reisetagebuch|Taccuino di viaggio
+1938|Places|Lugares|Lieux|Orte|Luoghi
+1939|Stats|Dados|Données|Daten|Dati
+1940|Now it all starts in a cardboard box|Agora tudo começa em uma caixa de papelão|Maintenant, tout commence dans une boîte en carton|Jetzt beginnt alles in einem Pappkarton|Ora tutto comincia in una scatola di cartone
+1941|There are twenty-six ships, each built part by part. What shall we do with your game?|Há vinte e seis naves, e cada uma se monta peça por peça. O que fazemos com a sua partida?|Il y a vingt-six engins, montés pièce par pièce. Que fait-on de ta partie ?|Es gibt sechsundzwanzig Schiffe, Teil für Teil gebaut. Was machen wir mit deinem Spielstand?|Ci sono ventisei navi, e ognuna si monta pezzo per pezzo. Che facciamo con la tua partita?
+1942|Start with the box|Começar com a caixa|Commencer avec la boîte|Mit dem Karton anfangen|Comincia con la scatola
+1943|Keep my rocket|Continuar com meu foguete|Garder ma fusée|Meine Rakete behalten|Continua col mio razzo
+1944|Your game's code|Código da sua partida|Code de ta partie|Code deines Spielstands|Codice della tua partita
+1945|Code to bring a game over|Código para trazer uma partida|Code pour récupérer une partie|Code, um einen Spielstand zu holen|Codice per importare una partita
+1946|Open the chest|Abrir o baú|Ouvrir le coffre|Truhe öffnen|Apri il forziere
+1947|Start|Começar|Commencer|Starten|Inizia
+1948|Tireless engine|Motor incansável|Moteur infatigable|Unermüdlicher Motor|Motore instancabile
+1949|Hits no longer slow you down.|As batidas não freiam mais você.|Les chocs ne te freinent plus.|Treffer bremsen dich nicht mehr.|I colpi non ti rallentano più.
+1950|Final push|Último empurrão|Dernière poussée|Letzter Schub|Ultima spinta
+1951|With under a quarter of a tank it goes 25% faster.|Com menos de um quarto de tanque, corre 25% mais.|Sous un quart de réservoir, il va 25 % plus vite.|Unter einem Viertel Tank ist es 25 % schneller.|Con meno di un quarto di serbatoio corre il 25% in più.
+1952|Long turbo|Turbo longo|Turbo long|Langer Turbo|Turbo lungo
+1953|Turbos last two seconds longer.|Os turbos duram dois segundos a mais.|Les turbos durent deux secondes de plus.|Turbos halten zwei Sekunden länger.|I turbo durano due secondi in più.
+1954|Run-in|Amaciamento|Rodage|Eingefahren|Rodaggio
+1955|3% faster for every 10 seconds without a hit. Up to 15%.|3% mais rápida a cada 10 segundos sem batidas. Até 15%.|3 % plus rapide toutes les 10 secondes sans choc. Jusqu'à 15 %.|Alle 10 Sekunden ohne Treffer 3 % schneller. Bis zu 15 %.|3% più veloce ogni 10 secondi senza colpi. Fino al 15%.
+1956|High-altitude engine|Motor de altitude|Moteur d'altitude|Höhenmotor|Motore d'alta quota
+1957|Thin air bothers it less: it gets 8% higher.|O ar rarefeito afeta menos: chega 8% mais alto.|L'air rare le gêne moins : il monte 8 % plus haut.|Dünne Luft stört weniger: 8 % mehr Höhe.|L'aria rarefatta le pesa meno: arriva l'8% più in alto.
+1958|Fine controls|Controles finos|Commandes fines|Feine Steuerung|Comandi precisi
+1959|Responds 30% faster to your finger.|Responde 30% mais rápido ao dedo.|Répond 30 % plus vite au doigt.|Reagiert 30 % schneller auf den Finger.|Risponde al dito il 30% più in fretta.
+1960|Low consumption|Baixo consumo|Faible consommation|Geringer Verbrauch|Bassi consumi
+1961|Uses 12% less, always.|Gasta 12% menos, sempre.|Consomme toujours 12 % de moins.|Verbraucht immer 12 % weniger.|Consuma il 12% in meno, sempre.
+1962|Mid-air refuelling|Reabastecer em voo|Ravitaillement en vol|Betankung in der Luft|Rifornimento in volo
+1963|Each full row of coins gives you half a second of fuel.|Cada fila de moedas completa dá meio segundo de combustível.|Chaque rangée de pièces complète donne une demi-seconde de carburant.|Jede volle Münzreihe gibt eine halbe Sekunde Treibstoff.|Ogni fila di monete completa dà mezzo secondo di carburante.
+1964|Petrol station map|Mapa de postos|Carte des stations-service|Tankstellenkarte|Mappa dei benzinai
+1965|40% more fuel cans appear.|Aparecem 40% mais galões.|40 % de bidons en plus.|40 % mehr Kanister.|Compaiono il 40% di taniche in più.
+1966|Spicy mix|Mistura picante|Mélange épicé|Scharfe Mischung|Miscela piccante
+1967|Each fuel can gives you a second of turbo.|Cada galão dá um segundo de turbo.|Chaque bidon donne une seconde de turbo.|Jeder Kanister gibt eine Sekunde Turbo.|Ogni tanica dà un secondo di turbo.
+1968|Patch kit|Kit de remendos|Kit de rustines|Flickzeug|Kit di toppe
+1969|Each fuel can repairs one hit.|Cada galão conserta uma batida.|Chaque bidon répare un choc.|Jeder Kanister repariert einen Treffer.|Ogni tanica ripara un colpo.
+1970|Pressurised tank|Tanque pressurizado|Réservoir sous pression|Drucktank|Serbatoio a pressione
+1971|With over half a tank it goes 10% faster.|Com mais de meio tanque, corre 10% mais.|Au-dessus d'un demi-réservoir, il va 10 % plus vite.|Über halbem Tank ist es 10 % schneller.|Con più di mezzo serbatoio corre il 10% in più.
+1972|Spare shield|Escudo reserva|Bouclier de rechange|Ersatzschild|Scudo di scorta
+1973|Go 30 seconds without a hit and it gives you a shield.|Aguente 30 segundos sem batidas e ganhe um escudo.|Tiens 30 secondes sans choc et tu reçois un bouclier.|Nach 30 Sekunden ohne Treffer bekommst du einen Schild.|Resisti 30 secondi senza colpi e ti dà uno scudo.
+1974|Full insurance|Seguro total|Assurance tous risques|Vollkasko|Assicurazione completa
+1975|Every hit you take pays like three big coins.|Cada batida que você leva paga como três moedas grandes.|Chaque choc reçu rapporte trois grosses pièces.|Jeder Treffer zahlt so viel wie drei große Münzen.|Ogni colpo che prendi paga come tre monete grandi.
+1976|Slim profile|Perfil fino|Profil fin|Schmales Profil|Profilo sottile
+1977|Takes up 15% less room: it fits narrower gaps.|Ocupa 15% menos: cabe em vãos mais estreitos.|Prend 15 % de place en moins : il passe dans des trous plus étroits.|15 % schmaler: passt durch engere Lücken.|Occupa il 15% in meno: passa in varchi più stretti.
+1978|Well-placed ballast|Lastro bem colocado|Lest bien placé|Guter Ballast|Zavorra ben messa
+1979|Wind pushes it half as much and it sways less.|O vento empurra a metade e ela balança menos.|Le vent le pousse deux fois moins et il se balance moins.|Der Wind schiebt nur halb so stark, und es schaukelt weniger.|Il vento la spinge la metà e ondeggia meno.
+1980|Boss armour|Couraça contra chefes|Cuirasse anti-boss|Bosspanzer|Corazza anti-boss
+1981|One in every two boss hits doesn't count.|De cada duas batidas de chefe, uma não conta.|Un coup de boss sur deux ne compte pas.|Jeder zweite Bosstreffer zählt nicht.|Di ogni due colpi di un boss, uno non conta.
+1982|Takes it well|Bom de queda|Encaisse bien|Steckt gut ein|Buon incassatore
+1983|After a hit, another second and a half when nothing touches you.|Depois de uma batida, mais um segundo e meio sem que nada toque em você.|Après un choc, une seconde et demie de plus sans que rien te touche.|Nach einem Treffer anderthalb Sekunden länger unverwundbar.|Dopo un colpo, un secondo e mezzo in più senza che niente ti tocchi.
+1984|Long streak|Sequência longa|Longue série|Lange Serie|Serie lunga
+1985|The streak goes up to ×7.|A sequência chega a ×7.|La série monte jusqu'à ×7.|Die Serie geht bis ×7.|La serie arriva fino a ×7.
+1986|Fat coins|Moedas gordas|Pièces dodues|Dicke Münzen|Monete grasse
+1987|One coin in fifteen comes out big.|Uma em cada quinze moedas sai grande.|Une pièce sur quinze est grosse.|Jede fünfzehnte Münze ist groß.|Una moneta su quindici esce grande.
+1988|Emergency magnet|Ímã de emergência|Aimant d'urgence|Notmagnet|Magnete d'emergenza
+1989|When the tank is low, fuel cans come to you from anywhere.|Com o tanque baixo, os galões vêm sozinhos de qualquer lugar.|Réservoir bas : les bidons viennent tout seuls, d'où qu'ils soient.|Bei wenig Treibstoff kommen Kanister von überall her.|Con poco carburante, le taniche arrivano da sole da ogni parte.
+1990|Spare batteries|Pilhas reserva|Piles de rechange|Ersatzbatterien|Pile di scorta
+1991|The giant magnet and double coins last 60% longer.|O ímã gigante e as moedas em dobro duram 60% mais.|L'aimant géant et les pièces doublées durent 60 % de plus.|Riesenmagnet und doppelte Münzen halten 60 % länger.|Il magnete gigante e le monete doppie durano il 60% in più.
+1992|Whiplash|Chicotada|Coup de fouet|Peitschenhieb|Frustata
+1993|Every 20 seconds it pulls in everything on screen.|A cada 20 segundos atrai tudo o que há na tela.|Toutes les 20 secondes, il attire tout ce qui est à l'écran.|Zieht alle 20 Sekunden alles auf dem Bildschirm an.|Ogni 20 secondi attira tutto ciò che c'è sullo schermo.
+1994|Scrap dealer|Sucateiro|Ferrailleur|Schrotthändler|Rottamaio
+1995|What you smash pays triple.|O que você quebra paga o triplo.|Ce que tu casses rapporte le triple.|Zerbrochenes zahlt das Dreifache.|Quello che rompi paga il triplo.
+1996|Jackpot|Sorte grande|Gros lot|Hauptgewinn|Primo premio
+1997|One coin in eight comes out big.|Uma em cada oito moedas sai grande.|Une pièce sur huit est grosse.|Jede achte Münze ist groß.|Una moneta su otto esce grande.
+1998|Launch shield|Escudo de estreia|Bouclier de départ|Startschild|Scudo di partenza
+1999|You take off with a shield on.|Você decola com um escudo.|Tu décolles avec un bouclier.|Du startest mit einem Schild.|Decolli con uno scudo attivo.
+2000|Eel body|Corpo de enguia|Corps d'anguille|Aalglatt|Corpo d'anguilla
+2001|You take up 20% less room: you fit almost anywhere.|Você ocupa 20% menos: cabe em quase tudo.|Tu prends 20 % de place en moins : tu passes presque partout.|20 % schmaler: Du passt fast überall durch.|Occupi il 20% in meno: passi quasi ovunque.
+2002|Petrol station card|Cartão do posto|Carte de pompiste|Tankkarte|Tessera del benzinaio
+2003|25% more fuel cans appear.|Aparecem 25% mais galões.|25 % de bidons en plus.|25 % mehr Kanister.|Compaiono il 25% di taniche in più.
+2004|Loose wrist|Pulso solto|Poignet souple|Lockeres Handgelenk|Polso sciolto
+2005|Ships respond 15% faster.|As naves respondem 15% mais rápido.|Les engins répondent 15 % plus vite.|Schiffe reagieren 15 % schneller.|Le navi rispondono il 15% più in fretta.
+2006|First-aid kit|Kit de primeiros socorros|Trousse de secours|Verbandskasten|Cassetta del pronto soccorso
+2007|Repairs one hit every 45 seconds.|Conserta uma batida a cada 45 segundos.|Répare un choc toutes les 45 secondes.|Repariert alle 45 Sekunden einen Treffer.|Ripara un colpo ogni 45 secondi.
+2008|Regular customer|Cliente habitual|Client fidèle|Stammkunde|Cliente abituale
+2009|Parts cost you 3% less.|As peças custam 3% menos.|Les pièces te coûtent 3 % de moins.|Teile kosten dich 3 % weniger.|I pezzi ti costano il 3% in meno.
+2010|House turbo|Turbo da casa|Turbo maison|Hausturbo|Turbo della casa
+2011|Turbos last half a second longer.|Os turbos duram meio segundo a mais.|Les turbos durent une demi-seconde de plus.|Turbos halten eine halbe Sekunde länger.|I turbo durano mezzo secondo in più.
+2012|Granny's funnel|Funil da vovó|Entonnoir de mamie|Omas Trichter|Imbuto della nonna
+2013|Fuel cans fill 8% more.|Os galões enchem 8% mais.|Les bidons remplissent 8 % de plus.|Kanister füllen 8 % mehr.|Le taniche riempiono l'8% in più.
+2014|Born pilot|Piloto nato|Pilote-né|Geborener Pilot|Pilota nato
+2015|Near misses pay 50% more.|Passar raspando paga 50% mais.|Frôler rapporte 50 % de plus.|Knapp vorbei zahlt 50 % mehr.|Sfiorare paga il 50% in più.
+2016|Steady hands|Mãos firmes|Mains sûres|Ruhige Hände|Mani ferme
+2017|They all respond 5% faster.|Todas respondem 5% mais rápido.|Ils répondent tous 5 % plus vite.|Alle reagieren 5 % schneller.|Tutte rispondono il 5% più in fretta.
+2018|Roll of packing tape|Rolo de fita adesiva|Rouleau de ruban adhésif|Rolle Paketband|Rotolo di nastro da pacchi
+2019|A spare balloon|Um balão reserva|Un ballon de rechange|Ein Ersatzballon|Un palloncino di scorta
+2020|When you run dry, 12% extra tank. Once per flight.|Quando secar, 12% de tanque extra. Uma vez por voo.|À sec, 12 % de réservoir en plus. Une fois par vol.|Ist der Tank leer, gibt es 12 % extra. Einmal pro Flug.|A secco, 12% di serbatoio extra. Una volta per volo.
+2021|Spare propeller|Hélice reserva|Hélice de rechange|Ersatzpropeller|Elica di scorta
+2022|Your ships run 6% faster.|Suas naves correm 6% mais.|Tes engins vont 6 % plus vite.|Deine Schiffe sind 6 % schneller.|Le tue navi corrono il 6% in più.
+2023|The weathervane|O cata-vento|La girouette|Der Wetterhahn|La banderuola
+2024|Rotor lever|Alavanca do rotor|Levier du rotor|Rotorhebel|Leva del rotore
+2025|Ships respond 20% faster.|As naves respondem 20% mais rápido.|Les engins répondent 20 % plus vite.|Schiffe reagieren 20 % schneller.|Le navi rispondono il 20% più in fretta.
+2026|Unused extinguisher|Extintor sem uso|Extincteur jamais utilisé|Unbenutzter Feuerlöscher|Estintore mai usato
+2027|For the first ten seconds you climb 50% faster.|Nos primeiros dez segundos você sobe 50% mais rápido.|Les dix premières secondes, tu montes 50 % plus vite.|In den ersten zehn Sekunden steigst du 50 % schneller.|Nei primi dieci secondi sali il 50% più veloce.
+2028|Mix cylinder|Cilindro de mistura|Bonbonne de mélange|Mischflasche|Bombola di miscela
+2029|Turbos last a second and a half longer.|Os turbos duram um segundo e meio a mais.|Les turbos durent une seconde et demie de plus.|Turbos halten anderthalb Sekunden länger.|I turbo durano un secondo e mezzo in più.
+2030|Bag of helium|Saco de hélio|Sac d'hélium|Heliumbeutel|Sacca di elio
+2031|You fly 10% longer.|Você voa 10% mais tempo.|Tu voles 10 % plus longtemps.|Du fliegst 10 % länger.|Voli il 10% più a lungo.
+2032|Flying goggles|Óculos de aviador|Lunettes d'aviateur|Fliegerbrille|Occhiali da aviatore
+2033|Mailbag|Malote do correio|Sac postal|Postsack|Sacco della posta
+2034|Errands pay 30% more.|As tarefas pagam 30% mais.|Les missions rapportent 30 % de plus.|Aufträge zahlen 30 % mehr.|Gli incarichi pagano il 30% in più.
+2035|Fishing rod|Vara de pescar|Canne à pêche|Angelrute|Canna da pesca
+2036|One coin in ten comes out big.|Uma em cada dez moedas sai grande.|Une pièce sur dix est grosse.|Jede zehnte Münze ist groß.|Una moneta su dieci esce grande.
+2037|Ejector seat|Assento ejetor|Siège éjectable|Schleudersitz|Sedile eiettabile
+2038|Black box|Caixa-preta|Boîte noire|Flugschreiber|Scatola nera
+2039|Pressure suit|Traje pressurizado|Combinaison pressurisée|Druckanzug|Tuta pressurizzata
+2040|A spare stage|Estágio de sobra|Un étage en trop|Eine Stufe übrig|Uno stadio in più
+2041|The magnet reaches 40% further.|O ímã alcança 40% mais longe.|L'aimant porte 40 % plus loin.|Der Magnet reicht 40 % weiter.|Il magnete arriva il 40% più lontano.
+2042|Manta skin|Pele de manta|Peau de manta|Mantahaut|Pelle di manta
+2043|You take up 12% less room.|Você ocupa 12% menos.|Tu prends 12 % de place en moins.|Du bist 12 % schmaler.|Occupi il 12% in meno.
+2044|Two solar panels|Dois painéis solares|Deux panneaux solaires|Zwei Solarpaneele|Due pannelli solari
+2045|You use 10% less fuel.|Você gasta 10% menos combustível.|Tu consommes 10 % de carburant en moins.|Du verbrauchst 10 % weniger Treibstoff.|Consumi il 10% di carburante in meno.
+2046|Scrap of golden sail|Retalho de vela dourada|Chute de voile dorée|Rest vom Goldsegel|Ritaglio di vela dorata
+2047|With over half a tank you go 12% faster.|Com mais de meio tanque, você corre 12% mais.|Au-dessus d'un demi-réservoir, tu vas 12 % plus vite.|Über halbem Tank bist du 12 % schneller.|Con più di mezzo serbatoio corri il 12% in più.
+2048|Tow cable|Cabo de reboque|Câble de remorquage|Schleppseil|Cavo da traino
+2049|When the tank is low, fuel cans come to you and fill 25% more.|Com o tanque baixo, os galões vêm sozinhos e enchem 25% mais.|Réservoir bas : les bidons viennent tout seuls et remplissent 25 % de plus.|Bei wenig Treibstoff kommen Kanister von selbst und füllen 25 % mehr.|Con poco carburante le taniche arrivano da sole e riempiono il 25% in più.
+2050|Armour plate|Chapa de blindagem|Plaque de blindage|Panzerplatte|Piastra di corazza
+2051|Jar of light|Frasco de luz|Flacon de lumière|Glas voll Licht|Barattolo di luce
+2052|Stunts recharge 25% sooner.|As acrobacias recarregam 25% antes.|Les acrobaties se rechargent 25 % plus vite.|Kunststücke laden 25 % schneller.|Le acrobazie si ricaricano il 25% prima.
+2053|Martian battery|Pilha marciana|Pile martienne|Marsbatterie|Pila marziana
+2054|Pocket fold|Dobra de bolso|Pli de poche|Taschenfalte|Piega tascabile
+2055|Every 25 seconds you pull in everything on screen.|A cada 25 segundos você atrai tudo o que há na tela.|Toutes les 25 secondes, tu attires tout ce qui est à l'écran.|Alle 25 Sekunden ziehst du alles auf dem Bildschirm an.|Ogni 25 secondi attiri tutto ciò che c'è sullo schermo.
+2056|Game up to date|Partida em dia|Partie à jour|Spielstand aktuell|Partita aggiornata
+2057|You carry on where you left off on the other device.|Você continua de onde parou no outro aparelho.|Tu reprends où tu en étais sur l'autre appareil.|Du machst da weiter, wo du am anderen Gerät aufgehört hast.|Riprendi da dove eri rimasto sull'altro dispositivo.
+2058|Shield ready|Escudo pronto|Bouclier prêt|Schild bereit|Scudo pronto
+2059|The armour held|A blindagem aguentou|Le blindage a tenu|Die Panzerung hat gehalten|La corazza ha retto
+2060|The insurance pays: +|O seguro paga: +|L'assurance paie : +|Die Versicherung zahlt: +|Paga l'assicurazione: +
+2061|By a whisker!|Por um triz!|Il s'en est fallu de peu !|Um Haaresbreite!|Per un soffio!
+2062|Colette, the tightrope walker|Colette, a equilibrista|Colette, la funambule|Colette, die Seiltänzerin|Colette, la funambola
+2063|Dana, the astronaut|Dana, a astronauta|Dana, l'astronaute|Dana, die Astronautin|Dana, l'astronauta
+2064|Hana, the kite maker|Hana, a das pipas|Hana aux cerfs-volants|Hana, die Drachenbauerin|Hana, quella degli aquiloni
+2065|Sami, the astronomer|Sami, o astrônomo|Sami, l'astronome|Sami, der Astronom|Sami, l'astronomo
+2066|Vera, the champion|Vera, a campeã|Vera, la championne|Vera, die Meisterin|Vera, la campionessa
+2067|Fixes what others throw away.|Conserta o que os outros jogam fora.|Répare ce que les autres jettent.|Repariert, was andere wegwerfen.|Aggiusta quello che gli altri buttano.
+2068|Always lands on his feet. Nearly always.|Sempre cai de pé. Quase sempre.|Retombe toujours sur ses pattes. Presque toujours.|Landet immer auf den Pfoten. Fast immer.|Cade sempre in piedi. Quasi sempre.
+2069|She used to watch the planes go by from the meadow.|Já olhava os aviões passarem lá do pasto.|Elle regardait déjà passer les avions depuis son pré.|Hat schon von der Weide aus den Flugzeugen nachgeschaut.|Guardava già passare gli aerei dal prato.
+2070|Six units came before her. They're still going round.|Seis unidades antes dela ainda estão dando voltas.|Six unités avant elle tournent encore.|Sechs Einheiten vor ihr drehen noch ihre Runden.|Sei unità prima di lei stanno ancora girando.
+2071|A penguin that does fly. Go tell the others.|Um pinguim que voa, sim. Conte para os outros.|Un manchot qui vole, lui. Va le dire aux autres.|Ein Pinguin, der wirklich fliegt. Sag das mal den anderen.|Un pinguino che vola davvero. Ditelo agli altri.
+2072|If the radio dies, he signals with the pipes.|Se ficar sem rádio, avisa com a gaita.|Si la radio lâche, il prévient avec sa cornemuse.|Fällt das Funkgerät aus, meldet er sich mit dem Dudelsack.|Se resta senza radio, avvisa con la zampogna.
+2073|Got off the UFO to ask the way, and stayed.|Desceu do óvni para perguntar e ficou.|Descendu de l'ovni pour demander son chemin, il est resté.|Stieg aus dem UFO, um zu fragen, und blieb.|È sceso dall'UFO a chiedere ed è rimasto.
+2074|First of the house to set foot on the Moon.|O primeiro da casa a pisar na Lua.|Le premier de la maison à marcher sur la Lune.|Der Erste aus diesem Haus auf dem Mond.|Il primo della casa a mettere piede sulla Luna.
+2075|Went to Andromeda and was back in time for lunch.|Foi a Andrômeda e voltou a tempo do almoço.|Elle est allée à Andromède et revenue à temps pour déjeuner.|War in Andromeda und pünktlich zum Essen zurück.|È andata ad Andromeda ed è tornata in tempo per pranzo.
+2076|Traded the pressure of the deep for no pressure at all.|Trocou a pressão do fundo pela falta dela.|Il a troqué la pression des fonds contre l'absence de pression.|Hat den Druck der Tiefe gegen gar keinen getauscht.|Ha scambiato la pressione degli abissi con la sua assenza.
+2077|He ran the harbour. Now he travels with you.|Mandava no porto. Agora viaja com você.|Il régnait sur le port. Maintenant, il voyage avec toi.|Hatte im Hafen das Sagen. Jetzt reist er mit dir.|Comandava nel porto. Ora viaggia con te.
+2078|She lost the zeppelin, but not the hat.|Perdeu o zepelim, mas não o chapéu.|Elle a perdu le zeppelin, mais pas le chapeau.|Den Zeppelin hat sie verloren, den Hut nicht.|Ha perso lo zeppelin, ma non il cappello.
+2079|She went from roof to roof before trying this.|Passava de telhado em telhado antes de experimentar isto.|Elle allait de toit en toit avant d'essayer ça.|Ging von Dach zu Dach, bevor sie das hier ausprobierte.|Passava di tetto in tetto prima di provare questo.
+2080|Knows the countdown by heart.|Sabe a contagem regressiva de cor.|Elle connaît le compte à rebours par cœur.|Kann den Countdown auswendig.|Sa il conto alla rovescia a memoria.
+2081|Her kites climb higher than many ships.|Faz pipas que sobem mais que muitas naves.|Ses cerfs-volants montent plus haut que bien des engins.|Ihre Drachen steigen höher als manches Schiff.|Fa aquiloni che salgono più di molte navi.
+2082|He has steered by the stars since he was little.|Orienta-se pelas estrelas desde pequeno.|Il se guide aux étoiles depuis tout petit.|Richtet sich seit seiner Kindheit nach den Sternen.|Si orienta con le stelle fin da piccolo.
+2083|Never misses a challenge.|Não perde um desafio.|Elle ne rate jamais un défi.|Lässt keine Aufgabe aus.|Non si perde una sfida.
+2084|You fly on your own.|Você voa por conta própria.|Tu voles en solo.|Du fliegst allein.|Voli per conto tuo.
+2085|Fixes one hit per flight for you.|Conserta uma batida por voo para você.|Elle te répare un choc par vol.|Repariert dir pro Flug einen Treffer.|Ti ripara un colpo per volo.
+2086|Laika|Laika|Laïka|Laika|Laika
+2087|Fetches the coins you miss.|Vai buscar as moedas que escapam.|Va chercher les pièces qui t'échappent.|Holt die Münzen, die dir entwischen.|Va a prendere le monete che ti sfuggono.
+2088|=|=|=|=|=
+2089|Her thread catches fuel cans, turbos and prizes that pass far away.|Com seu fio pega os galões, os turbos e os prêmios que passam longe.|Son fil attrape les bidons, turbos et bonus qui passent au loin.|Ihr Faden fängt Kanister, Turbos und Hilfen, die weit weg vorbeifliegen.|Col suo filo prende taniche, turbo e premi che passano lontano.
+2090|Tardi|Tardi|Tardi|Tardi|Tardi
+2091|Jumps in front and stops one hit. Ready again after 40 seconds.|Entra na frente e para uma batida. Fica pronta de novo em 40 segundos.|Se met devant et arrête un choc. De nouveau prête après 40 secondes.|Stellt sich davor und fängt einen Treffer ab. Nach 40 Sekunden wieder bereit.|Si mette davanti e para un colpo. È di nuovo pronta dopo 40 secondi.
+2092|When the tank runs out, blows and gives you 3 more seconds.|Quando acaba o tanque, sopra e dá mais 3 segundos.|Quand le réservoir est vide, elle souffle et te donne 3 secondes de plus.|Ist der Tank leer, pustet sie und gibt dir 3 Sekunden mehr.|Quando finisce il serbatoio, soffia e ti dà altri 3 secondi.
+2093|=|=|=|=|=
+2094|Cat reflexes: when something is about to hit you, time slows down.|Reflexos de gata: se algo vai bater em você, o tempo desacelera.|Réflexes de chat : si quelque chose va te toucher, le temps ralentit.|Katzenreflexe: Kurz vor einem Treffer läuft die Zeit langsamer.|Riflessi da gatta: se qualcosa sta per colpirti, il tempo rallenta.
+2095|A cousin of the robots that float about the Space Station.|Prima dos robôs que flutuam na Estação Espacial.|Cousine des robots qui flottent dans la Station spatiale.|Cousine der Roboter, die in der Raumstation schweben.|Cugina dei robot che fluttuano nella Stazione Spaziale.
+2096|The first to orbit the Earth, in 1957.|A primeira a dar a volta na Terra, em 1957.|La première à faire le tour de la Terre, en 1957.|Umrundete 1957 als Erste die Erde.|La prima a fare il giro della Terra, nel 1957.
+2097|She spun the first web in space, in 1973.|Teceu a primeira teia no espaço, em 1973.|Elle a tissé la première toile dans l'espace, en 1973.|Spann 1973 das erste Netz im Weltraum.|Tessé la prima ragnatela nello spazio, nel 1973.
+2098|In 2007 tardigrades survived the bare vacuum of space.|Em 2007 os tardígrados aguentaram o vácuo sem proteção.|En 2007, des tardigrades ont résisté au vide sans protection.|2007 überlebten Bärtierchen das nackte Vakuum.|Nel 2007 i tardigradi resistettero al vuoto senza protezione.
+2099|The nebula whale's calf.|O filhote da baleia da nebulosa.|Le petit de la baleine de la nébuleuse.|Das Junge des Wals aus dem Nebel.|Il cucciolo della balena della nebulosa.
+2100|The first cat in space, in 1963.|A primeira gata no espaço, em 1963.|La première chatte dans l'espace, en 1963.|Die erste Katze im Weltraum, 1963.|La prima gatta nello spazio, nel 1963.
+2101|Pearl|Pérola|Perle|Perle|Perla
+2102|Hologram|Holograma|Hologramme|Hologramm|Ologramma
+2103|Confetti|Confete|Confettis|Konfetti|Coriandoli
+2104|Complete the Antarctica photos|Complete as fotos da Antártida|Complète les photos de l'Antarctique|Vervollständige die Antarktis-Fotos|Completa le foto dell'Antartide
+2105|Complete the Europe photos|Complete as fotos da Europa|Complète les photos d'Europe|Vervollständige die Europa-Fotos|Completa le foto dell'Europa
+2106|Complete the Americas photos|Complete as fotos da América|Complète les photos d'Amérique|Vervollständige die Amerika-Fotos|Completa le foto dell'America
+2107|Complete the Asia photos|Complete as fotos da Ásia|Complète les photos d'Asie|Vervollständige die Asien-Fotos|Completa le foto dell'Asia
+2108|Complete the desert photos|Complete as fotos do deserto|Complète les photos du désert|Vervollständige die Wüstenfotos|Completa le foto del deserto
+2109|Collect 40 challenge stars|Junte 40 estrelas nos desafios|Réunis 40 étoiles dans les défis|Sammle 40 Aufgabensterne|Raccogli 40 stelle nelle sfide
+2110|Collect 4 challenge stars|Junte 4 estrelas nos desafios|Réunis 4 étoiles dans les défis|Sammle 4 Aufgabensterne|Raccogli 4 stelle nelle sfide
+2111|Collect 10 challenge stars|Junte 10 estrelas nos desafios|Réunis 10 étoiles dans les défis|Sammle 10 Aufgabensterne|Raccogli 10 stelle nelle sfide
+2112|Collect 22 challenge stars|Junte 22 estrelas nos desafios|Réunis 22 étoiles dans les défis|Sammle 22 Aufgabensterne|Raccogli 22 stelle nelle sfide
+2113|Collect 70 challenge stars|Junte 70 estrelas nos desafios|Réunis 70 étoiles dans les défis|Sammle 70 Aufgabensterne|Raccogli 70 stelle nelle sfide
+2114|Flies with you and lends a hand.|Voa com você e dá uma mão.|Vole avec toi et donne un coup de main.|Fliegt mit und hilft dir.|Vola con te e dà una mano.
+2115|A full loop that also pulls in the coins around you.|Uma volta inteira, e de quebra atrai as moedas ao redor.|Un tour complet, qui attire au passage les pièces autour.|Eine ganze Runde, die nebenbei die Münzen ringsum anzieht.|Un giro completo, e intanto attira le monete intorno.
+2116|Rolls to one side and passes through whatever is ahead.|Gira para um lado e atravessa o que estiver na frente.|Roule sur le côté et traverse ce qui est devant.|Rollt zur Seite und fliegt durch alles, was davor ist.|Rotola di lato e attraversa ciò che ha davanti.
+2117|Bounce|Quique|Ricochet|Hüpfer|Rimbalzo
+2118|Skips like a stone on water. Everything passes below while you keep the helm.|Pula como pedra na água. Tudo passa por baixo e você continua no leme.|Ricoche comme un galet sur l'eau. Tout passe dessous et tu gardes la barre.|Springt wie ein Stein übers Wasser. Alles zieht darunter vorbei, und du steuerst weiter.|Salta come un sasso sull'acqua. Tutto passa sotto e tu tieni il timone.
+2119|Burst|Rajada|Rafale|Salve|Raffica
+2120|Fires straight ahead. Whatever it shoots down falls as coins.|Atira para a frente. Tudo o que derruba cai em moedas.|Tire droit devant. Ce qu'il abat retombe en pièces.|Feuert nach vorn. Was fällt, wird zu Münzen.|Spara in avanti. Tutto ciò che abbatte cade in monete.
+2121|Cobra|Cobra|Cobra|Kobra|Cobra
+2122|Lifts its nose and brakes the world: everything goes in slow motion but you.|Levanta o nariz e freia o mundo: tudo vai em câmera lenta, menos você.|Lève le nez et freine le monde : tout passe au ralenti, sauf toi.|Hebt die Nase und bremst die Welt: Alles läuft in Zeitlupe, nur du nicht.|Alza il muso e frena il mondo: tutto va al rallentatore tranne te.
+2123|Sonic boom|Estrondo|Bang|Überschallknall|Boato
+2124|Breaks the sound barrier. The wave sweeps the screen from bottom to top.|Rompe a barreira do som. A onda varre a tela de baixo para cima.|Passe le mur du son. L'onde balaie l'écran de bas en haut.|Durchbricht die Schallmauer. Die Welle fegt von unten nach oben über den Bildschirm.|Rompe il muro del suono. L'onda spazza lo schermo dal basso in alto.
+2125|Rocket blast|Foguetaço|Coup de fusée|Raketenschub|Razzata
+2126|Fires the emergency engine and ploughs through whatever it meets.|Liga o motor de emergência e atravessa o que pegar.|Allume le moteur de secours et traverse tout ce qui vient.|Zündet das Nottriebwerk und pflügt durch alles.|Accende il motore d'emergenza e attraversa quello che trova.
+2127|Fairing off|Coifa fora|Coiffe larguée|Haube ab|Via l'ogiva
+2128|Drops the fairing. Each half zigzags off and clears one side.|Solta a coifa. Cada metade sai em zigue-zague e limpa um lado.|Largue la coiffe. Chaque moitié part en zigzag et nettoie un côté.|Wirft die Haube ab. Jede Hälfte zickzackt los und räumt eine Seite frei.|Sgancia l'ogiva. Ogni metà parte a zigzag e pulisce un lato.
+2129|Cargo bay open|Porão aberto|Soute ouverte|Ladeluke auf|Stiva aperta

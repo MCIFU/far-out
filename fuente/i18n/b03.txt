@@ -1,0 +1,394 @@
+640|Side tanks|Tanques laterais|Réservoirs latéraux|Seitentanks|Serbatoi laterali
+641|Longer hull|Casco mais longo|Coque plus longue|Längerer Rumpf|Scafo più lungo
+642|Auxiliary reactor|Reator auxiliar|Réacteur auxiliaire|Hilfsreaktor|Reattore ausiliario
+643|Golden tanks|Tanques dourados|Réservoirs dorés|Goldene Tanks|Serbatoi dorati
+644|Armour|Blindagem|Blindage|Panzerung|Corazza
+645|Graphene bow|Proa de grafeno|Proue en graphène|Graphenbug|Prua in grafene
+646|Heavy fins|Aletas pesadas|Ailerons lourds|Schwere Finnen|Pinne pesanti
+647|Ceramic plates|Placas de cerâmica|Plaques en céramique|Keramikplatten|Piastre in ceramica
+648|Golden hull|Casco dourado|Coque dorée|Goldener Rumpf|Scafo dorato
+649|Platinum hull|Casco de platina|Coque en platine|Platinrumpf|Scafo di platino
+650|Bow emitter|Emissor de proa|Émetteur de proue|Bugemitter|Emettitore di prua
+651|Bow arc|Arco de proa|Arc de proue|Bugbogen|Arco di prua
+652|Warp ship|Nave de dobra|Vaisseau à distorsion|Warpschiff|Nave a curvatura
+653|Warp|Dobra|Distorsion|Warp|Curvatura
+654|Thick rings|Anéis grossos|Anneaux épais|Dicke Ringe|Anelli spessi
+655|Twin nozzles|Bocais gêmeos|Tuyères jumelles|Doppeldüsen|Ugelli gemelli
+656|Nacelles|Naceles|Nacelles|Gondeln|Gondole
+657|Bigger rings|Anéis maiores|Grands anneaux|Größere Ringe|Anelli più grandi
+658|Gold rings|Anéis de ouro|Anneaux d'or|Goldringe|Anelli d'oro
+659|Left cell|Célula esquerda|Cellule gauche|Linke Zelle|Cella sinistra
+660|Right cell|Célula direita|Cellule droite|Rechte Zelle|Cella destra
+661|Energy spine|Espinha de energia|Épine d'énergie|Energierückgrat|Spina di energia
+662|Double core|Núcleo duplo|Double noyau|Doppelkern|Doppio nucleo
+663|Dark bow|Proa escura|Proue sombre|Dunkler Bug|Prua scura
+664|Energy edges|Bordas de energia|Bords d'énergie|Energiekanten|Bordi di energia
+665|Ribs|Nervuras|Nervures|Rippen|Nervature
+666|Quantum shield|Escudo quântico|Bouclier quantique|Quantenschild|Scudo quantico
+667|Singularity|Singularidade|Singularité|Singularität|Singolarità
+668|Bow point|Ponto de proa|Point de proue|Bugpunkt|Punto di prua
+669|Wing points|Pontos de asa|Points d'aile|Flügelpunkte|Punti d'ala
+670|Ring of light|Aro de luz|Anneau de lumière|Lichtring|Anello di luce
+671|Paramotor|Paramotor|Paramoteur|Motorschirm|Paramotore
+672|Propeller|Hélice|Hélice|Propeller|Elica
+673|Bigger propeller|Hélice maior|Plus grande hélice|Größerer Propeller|Elica più grande
+674|Tuned engine|Motor afinado|Moteur réglé|Getunter Motor|Motore messo a punto
+675|Red engine|Motor vermelho|Moteur rouge|Roter Motor|Motore rosso
+676|Carbon propeller|Hélice de carbono|Hélice en carbone|Carbonpropeller|Elica in carbonio
+677|Small tank|Tanque pequeno|Petit réservoir|Kleiner Tank|Serbatoio piccolo
+678|Medium tank|Tanque médio|Réservoir moyen|Mittlerer Tank|Serbatoio medio
+679|Wider wing|Vela mais larga|Voile plus large|Breiterer Schirm|Vela più larga
+680|Steel tank|Tanque de aço|Réservoir en acier|Stahltank|Serbatoio d'acciaio
+681|Wing tips|Pontas de vela|Bouts de voile|Schirmspitzen|Punte della vela
+682|Harness|Arnês|Harnais|Gurtzeug|Imbracatura
+683|Padded seat|Assento acolchoado|Siège rembourré|Gepolsterter Sitz|Sedile imbottito
+684|Double lines|Cordas duplas|Doubles suspentes|Doppelte Leinen|Corde doppie
+685|White ring|Aro branco|Anneau blanc|Weißer Ring|Anello bianco
+686|Golden ring|Aro dourado|Anneau doré|Goldener Ring|Anello dorato
+687|Turbine|Turbina|Turbine|Turbine|Turbina
+688|Air intakes|Entradas de ar|Prises d'air|Lufteinlässe|Prese d'aria
+689|Second turbine|Segunda turbina|Deuxième turbine|Zweite Turbine|Seconda turbina
+690|Kerosene|Querosene|Kérosène|Kerosin|Cherosene
+691|Small tanks|Tanques pequenos|Petits réservoirs|Kleine Tanks|Serbatoi piccoli
+692|Tip tanks|Tanques de ponta|Réservoirs de bout d'aile|Flügelspitzentanks|Serbatoi d'estremità
+693|Reinforced nose|Nariz reforçado|Nez renforcé|Verstärkte Nase|Muso rinforzato
+694|Titanium edges|Bordas de titânio|Bords en titane|Titankanten|Bordi in titanio
+695|Canards|Asas dianteiras|Ailerons avant|Entenflügel|Alette anteriori
+696|New rivets|Rebites novos|Rivets neufs|Neue Nieten|Rivetti nuovi
+697|Black paint|Pintura preta|Peinture noire|Schwarzer Lack|Vernice nera
+698|Big probe|Sonda grande|Grande sonde|Große Sonde|Sonda grande
+699|Strong probe|Sonda potente|Sonde puissante|Starke Sonde|Sonda potente
+700|Golden probe|Sonda dourada|Sonde dorée|Goldene Sonde|Sonda dorata
+701|Shuttle|Ônibus espacial|Navette spatiale|Raumfähre|Navetta spaziale
+702|Three engines|Três motores|Trois moteurs|Drei Triebwerke|Tre motori
+703|Left booster|Propulsor esquerdo|Accélérateur gauche|Linker Booster|Booster sinistro
+704|Right booster|Propulsor direito|Accélérateur droit|Rechter Booster|Booster destro
+705|Manoeuvring engines|Motores de manobra|Moteurs de manœuvre|Manövriertriebwerke|Motori di manovra
+706|Tank|Tanque|Réservoir|Tank|Serbatoio
+707|Orange tank|Tanque laranja|Réservoir orange|Orangefarbener Tank|Serbatoio arancione
+708|Full-size tank|Tanque inteiro|Réservoir entier|Ganzer Tank|Serbatoio intero
+709|Ribbing|Costelas|Nervures|Spanten|Costole
+710|Insulated tip|Ponta isolada|Pointe isolée|Isolierte Spitze|Punta isolata
+711|Spare cells|Pilhas de reserva|Piles de réserve|Reservezellen|Pile di riserva
+712|Black nose|Nariz preto|Nez noir|Schwarze Nase|Muso nero
+713|Carbon edges|Bordas de carbono|Bords en carbone|Carbonkanten|Bordi in carbonio
+714|Tail rudder|Leme de cauda|Gouvernail|Seitenruder|Timone di coda
+715|New bay doors|Comportas novas|Portes de soute neuves|Neue Ladetore|Portelloni nuovi
+716|Gold foil|Lâmina dourada|Feuille d'or|Goldfolie|Foglio dorato
+717|Arm|Braço|Bras|Arm|Braccio
+718|Robotic arm|Braço robótico|Bras robotisé|Roboterarm|Braccio robotico
+719|Magnet on the arm|Ímã no braço|Aimant sur le bras|Magnet am Arm|Magnete sul braccio
+720|Dish antenna|Antena parabólica|Antenne parabolique|Parabolantenne|Antenna parabolica
+721|Electric arc|Arco elétrico|Arc électrique|Lichtbogen|Arco elettrico
+722|Nuclear tug|Rebocador nuclear|Remorqueur nucléaire|Atomschlepper|Rimorchiatore nucleare
+723|Long radiators|Radiadores longos|Longs radiateurs|Lange Radiatoren|Radiatori lunghi
+724|Wide bell|Sino largo|Cloche large|Breite Glocke|Campana larga
+725|More radiators|Mais radiadores|Plus de radiateurs|Mehr Radiatoren|Più radiatori
+726|Side thrusters|Propulsores laterais|Propulseurs latéraux|Seitendüsen|Propulsori laterali
+727|Xenon|Xenônio|Xénon|Xenon|Xeno
+728|Small spheres|Esferas pequenas|Petites sphères|Kleine Kugeln|Sfere piccole
+729|Medium spheres|Esferas médias|Sphères moyennes|Mittlere Kugeln|Sfere medie
+730|Big spheres|Esferas grandes|Grandes sphères|Große Kugeln|Sfere grandi
+731|Central tank|Tanque central|Réservoir central|Zentraltank|Serbatoio centrale
+732|Golden tank|Tanque dourado|Réservoir doré|Goldener Tank|Serbatoio dorato
+733|Cabin|Cabine|Cabine|Kabine|Cabina
+734|Warning stripes|Faixas de aviso|Bandes d'avertissement|Warnstreifen|Strisce di avviso
+735|Reinforced frame|Estrutura reforçada|Cadre renforcé|Verstärkter Rahmen|Telaio rinforzato
+736|Armoured roof|Teto blindado|Toit blindé|Panzerdach|Tetto corazzato
+737|Armoured reactor|Reator blindado|Réacteur blindé|Panzerreaktor|Reattore corazzato
+738|Golden cabin|Cabine dourada|Cabine dorée|Goldene Kabine|Cabina dorata
+739|Claws|Garras|Pinces|Greifer|Pinze
+740|Big claws|Garras grandes|Grandes pinces|Große Greifer|Pinze grandi
+741|Arc between the claws|Arco entre as garras|Arc entre les pinces|Bogen zwischen den Greifern|Arco tra le pinze
+742|Golden arms|Braços dourados|Bras dorés|Goldene Arme|Bracci dorati
+743|Jellyfish|Água-viva|Méduse|Qualle|Medusa
+744|Pulse|Pulsação|Pulsation|Puls|Battito
+745|Six tentacles|Seis tentáculos|Six tentacules|Sechs Tentakel|Sei tentacoli
+746|Eight tentacles|Oito tentáculos|Huit tentacules|Acht Tentakel|Otto tentacoli
+747|Ribbons of light|Fitas de luz|Rubans de lumière|Lichtbänder|Nastri di luce
+748|Double pulse|Pulsação dupla|Double pulsation|Doppelpuls|Doppio battito
+749|Pink pulse|Pulsação rosa|Pulsation rose|Rosa Puls|Battito rosa
+750|Light|Luz|Lumière|Licht|Luce
+751|Two lights|Duas luzes|Deux lumières|Zwei Lichter|Due luci
+752|Four lights|Quatro luzes|Quatre lumières|Vier Lichter|Quattro luci
+753|Six lights|Seis luzes|Six lumières|Sechs Lichter|Sei luci
+754|Big lights|Luzes grandes|Grandes lumières|Große Lichter|Luci grandi
+755|Golden lights|Luzes douradas|Lumières dorées|Goldene Lichter|Luci dorate
+756|Bell|Sino|Cloche|Glocke|Campana
+757|Double bell|Sino duplo|Double cloche|Doppelglocke|Doppia campana
+758|Crystal nerves|Nervos de cristal|Nerfs de cristal|Kristallnerven|Nervi di cristallo
+759|Reinforced rim|Borda reforçada|Bord renforcé|Verstärkter Rand|Bordo rinforzato
+760|Mother-of-pearl bell|Sino de madrepérola|Cloche de nacre|Perlmuttglocke|Campana di madreperla
+761|Golden rim|Borda dourada|Bord doré|Goldener Rand|Bordo dorato
+762|Two antennae|Duas antenas|Deux antennes|Zwei Fühler|Due antenne
+763|Glowing antennae|Antenas brilhantes|Antennes lumineuses|Leuchtende Fühler|Antenne luminose
+764|Golden antennae|Antenas douradas|Antennes dorées|Goldene Fühler|Antenne dorate
+765|Phoenix|Fênix|Phénix|Phönix|Fenice
+766|Second row of feathers|Segunda fileira de penas|Deuxième rang de plumes|Zweite Federreihe|Seconda fila di piume
+767|Rudders of light|Lemes de luz|Gouvernails de lumière|Lichtruder|Timoni di luce
+768|Star heart|Coração de estrela|Cœur d'étoile|Sternenherz|Cuore di stella
+769|Gold feathers|Penas de ouro|Plumes d'or|Goldfedern|Piume d'oro
+770|White fire|Fogo branco|Feu blanc|Weißes Feuer|Fuoco bianco
+771|Vein of light|Veia de luz|Veine de lumière|Lichtader|Vena di luce
+772|Twin tails|Caudas gêmeas|Queues jumelles|Doppelschweif|Code gemelle
+773|Plasma crystals|Cristais de plasma|Cristaux de plasma|Plasmakristalle|Cristalli di plasma
+774|Long tails|Caudas longas|Longues queues|Lange Schweife|Code lunghe
+775|Double heart|Coração duplo|Double cœur|Doppelherz|Doppio cuore
+776|Gold crest|Crista de ouro|Crête d'or|Goldkamm|Cresta d'oro
+777|Filigree|Filigrana|Filigrane|Filigran|Filigrana
+778|Mother-of-pearl scales|Escamas de madrepérola|Écailles de nacre|Perlmuttschuppen|Squame di madreperla
+779|Diamond edges|Bordas de diamante|Bords en diamant|Diamantkanten|Bordi di diamante
+780|Aurora shield|Escudo de aurora|Bouclier d'aurore|Polarlichtschild|Scudo d'aurora
+781|Halo|Halo|Halo|Halo|Aureola
+782|Magnetic beak|Bico magnético|Bec magnétique|Magnetschnabel|Becco magnetico
+783|Wing tips|Pontas de asa|Bouts d'aile|Flügelspitzen|Punte d'ala
+784|Solar halo|Halo solar|Halo solaire|Sonnenhalo|Aureola solare
+785|Second halo|Segundo halo|Deuxième halo|Zweiter Halo|Seconda aureola
+786|Balloon chair|Cadeira com balões|Chaise à ballons|Ballonstuhl|Sedia a palloncini
+787|Balloons|Balões|Ballons|Ballons|Palloncini
+788|Blue balloon|Balão azul|Ballon bleu|Blauer Ballon|Palloncino blu
+789|Green balloon|Balão verde|Ballon vert|Grüner Ballon|Palloncino verde
+790|Orange balloon|Balão laranja|Ballon orange|Orangefarbener Ballon|Palloncino arancione
+791|Purple balloon|Balão roxo|Ballon violet|Lila Ballon|Palloncino viola
+792|A bit more helium|Um pouco mais de hélio|Un peu plus d'hélium|Etwas mehr Helium|Un po' più di elio
+793|Puffy balloons|Balões inchados|Ballons gonflés|Pralle Ballons|Palloncini gonfi
+794|Full balloons|Balões bem cheios|Ballons bien pleins|Volle Ballons|Palloncini belli pieni
+795|Huge balloons|Balões enormes|Ballons énormes|Riesenballons|Palloncini enormi
+796|Silver balloons|Balões prateados|Ballons argentés|Silberne Ballons|Palloncini argentati
+797|Seat|Assento|Siège|Sitz|Sedile
+798|Cushion|Almofada|Coussin|Kissen|Cuscino
+799|Bike helmet|Capacete de bicicleta|Casque de vélo|Fahrradhelm|Casco da bici
+800|Blue armchair|Poltrona azul|Fauteuil bleu|Blauer Sessel|Poltrona blu
+801|Gold trim|Friso dourado|Liseré doré|Goldrand|Bordino dorato
+802|White armchair|Poltrona branca|Fauteuil blanc|Weißer Sessel|Poltrona bianca
+803|Jetpack|Mochila a jato|Jetpack|Jetpack|Jetpack
+804|Nozzles|Bocais|Tuyères|Düsen|Ugelli
+805|Wide nozzles|Bocais largos|Tuyères larges|Breite Düsen|Ugelli larghi
+806|Thrust fins|Aletas de empuxo|Ailerons de poussée|Schubflossen|Alette di spinta
+807|Four nozzles|Quatro bocais|Quatre tuyères|Vier Düsen|Quattro ugelli
+808|Chrome turbines|Turbinas cromadas|Turbines chromées|Chromturbinen|Turbine cromate
+809|Fuel|Combustível|Carburant|Treibstoff|Carburante
+810|Left cylinder|Cilindro esquerdo|Bonbonne gauche|Linke Flasche|Bombola sinistra
+811|Right cylinder|Cilindro direito|Bonbonne droite|Rechte Flasche|Bombola destra
+812|Spare cylinders|Cilindros de reserva|Bonbonnes de réserve|Reserveflaschen|Bombole di riserva
+813|Chest tank|Tanque de peito|Réservoir ventral|Brusttank|Serbatoio sul petto
+814|Racing mix|Mistura de corrida|Mélange course|Rennmischung|Miscela da corsa
+815|Suit|Traje|Combinaison|Anzug|Tuta
+816|Knee pads|Joelheiras|Genouillères|Knieschoner|Ginocchiere
+817|Steel chest plate|Peitoral de aço|Plastron en acier|Stahlbrustplatte|Pettorale d'acciaio
+818|Astronaut boots|Botas de astronauta|Bottes d'astronaute|Astronautenstiefel|Stivali da astronauta
+819|Folding wings|Asas dobráveis|Ailes pliantes|Klappflügel|Ali pieghevoli
+820|Magnetic glove|Luva magnética|Gant magnétique|Magnethandschuh|Guanto magnetico
+821|Second glove|Segunda luva|Deuxième gant|Zweiter Handschuh|Secondo guanto
+822|Coil in the pack|Bobina na mochila|Bobine dans le sac|Spule im Rucksack|Bobina nello zaino
+823|Flying saucer|Disco voador|Soucoupe volante|Fliegende Untertasse|Disco volante
+824|Thrust|Impulso|Poussée|Schub|Spinta
+825|Thrust lights|Luzes de impulso|Lumières de poussée|Schublichter|Luci di spinta
+826|Spinning ring|Aro giratório|Anneau tournant|Drehring|Anello rotante
+827|Three thrusters|Três propulsores|Trois propulseurs|Drei Düsen|Tre propulsori
+828|Green plasma|Plasma verde|Plasma vert|Grünes Plasma|Plasma verde
+829|Green cells|Células verdes|Cellules vertes|Grüne Zellen|Celle verdi
+830|More cells|Mais células|Plus de cellules|Mehr Zellen|Più celle
+831|Wider disc|Disco mais largo|Disque plus large|Breitere Scheibe|Disco più largo
+832|Twin batteries|Baterias gêmeas|Batteries jumelles|Doppelbatterien|Batterie gemelle
+833|Reinforced dome|Cúpula reforçada|Dôme renforcé|Verstärkte Kuppel|Cupola rinforzata
+834|Chrome edge|Borda cromada|Bord chromé|Chromrand|Bordo cromato
+835|Scale plates|Placas de escama|Plaques en écailles|Schuppenplatten|Piastre a squame
+836|Folding legs|Pernas dobráveis|Pieds pliants|Klappbeine|Zampe pieghevoli
+837|Mother-of-pearl hull|Casco de madrepérola|Coque de nacre|Perlmuttrumpf|Scafo di madreperla
+838|Beam|Feixe|Faisceau|Strahl|Raggio
+839|Spotlight|Holofote|Projecteur|Scheinwerfer|Faro
+840|Tractor beam|Raio trator|Rayon tracteur|Traktorstrahl|Raggio traente
+841|Antennae|Antenas|Antennes|Antennen|Antenne
+842|Cardboard box|Caixa de papelão|Boîte en carton|Pappkarton|Scatola di cartone
+843|Soda|Refrigerante|Soda|Limo|Bibita
+844|One-litre bottle|Garrafa de um litro|Bouteille d'un litre|Literflasche|Bottiglia da un litro
+845|Two-litre bottle|Garrafa de dois litros|Bouteille de deux litres|Zweiliterflasche|Bottiglia da due litri
+846|Brass nozzle|Bico de latão|Embout en laiton|Messingdüse|Ugello d'ottone
+847|Soda jug|Galão de refrigerante|Bidon de soda|Limokanister|Tanica di bibita
+848|Blue jug|Galão azul|Bidon bleu|Blauer Kanister|Tanica blu
+849|Box|Caixa|Boîte|Karton|Scatola
+850|Medium box|Caixa média|Boîte moyenne|Mittlerer Karton|Scatola media
+851|Big box|Caixa grande|Grande boîte|Großer Karton|Scatola grande
+852|Two boxes joined|Duas caixas unidas|Deux boîtes collées|Zwei Kartons zusammen|Due scatole unite
+853|Moving box|Caixa de mudança|Carton de déménagement|Umzugskarton|Scatolone da trasloco
+854|Washing-machine box|Caixa de máquina de lavar|Carton de machine à laver|Waschmaschinenkarton|Scatola della lavatrice
+855|Cardboard|Papelão|Carton|Pappe|Cartone
+856|Packing tape|Fita adesiva|Ruban adhésif|Paketband|Nastro da pacchi
+857|Colander helmet|Escorredor de capacete|Passoire en guise de casque|Nudelsieb als Helm|Scolapasta come casco
+858|Red paint|Pintura vermelha|Peinture rouge|Rote Farbe|Vernice rossa
+859|Tin foil|Papel-alumínio|Papier alu|Alufolie|Carta stagnola
+860|Light aircraft|Teco-teco|Avion léger|Sportflugzeug|Aeroplanino
+861|Polished propeller|Hélice polida|Hélice polie|Polierter Propeller|Elica lucidata
+862|Double exhaust|Escape duplo|Double échappement|Doppelauspuff|Doppio scarico
+863|Red cowling|Capô vermelho|Capot rouge|Rote Motorhaube|Cofano rosso
+864|Struts|Montantes|Mâts|Streben|Montanti
+865|Fat wheels|Rodas gordas|Grosses roues|Dicke Räder|Ruote grosse
+866|Glass roof|Teto de vidro|Toit en verre|Glasdach|Tetto di vetro
+867|Sheet-metal edges|Bordas de chapa|Bords en tôle|Blechkanten|Bordi di lamiera
+868|Racing paint|Pintura de corrida|Peinture de course|Rennlackierung|Vernice da corsa
+869|Seaplane|Hidroavião|Hydravion|Wasserflugzeug|Idrovolante
+870|Three-blade propellers|Hélices de três pás|Hélices à trois pales|Dreiblattpropeller|Eliche a tre pale
+871|Long nacelles|Naceles longas|Longues nacelles|Lange Gondeln|Gondole lunghe
+872|Steel nacelles|Naceles de aço|Nacelles en acier|Stahlgondeln|Gondole d'acciaio
+873|Red stripe|Faixa vermelha|Bande rouge|Roter Streifen|Striscia rossa
+874|Turboprops|Turboélices|Turbopropulseurs|Turboprops|Turboeliche
+875|Full floats|Flutuadores cheios|Flotteurs pleins|Volle Schwimmer|Galleggianti pieni
+876|Steel bow|Proa de aço|Proue en acier|Stahlbug|Prua d'acciaio
+877|Big floats|Flutuadores grandes|Grands flotteurs|Große Schwimmer|Galleggianti grandi
+878|Keel|Quilha|Quille|Kiel|Chiglia
+879|Red hull|Casco vermelho|Coque rouge|Roter Rumpf|Scafo rosso
+880|Tackle|Apetrechos|Agrès|Takelage|Attrezzatura
+881|Magnetic anchor|Âncora imantada|Ancre aimantée|Magnetanker|Àncora calamitata
+882|Propeller fighter|Caça a hélice|Chasseur à hélice|Propellerjäger|Caccia a elica
+883|Exhausts|Escapes|Échappements|Auspuffe|Scarichi
+884|Steel exhausts|Escapes de aço|Échappements en acier|Stahlauspuffe|Scarichi d'acciaio
+885|Long exhausts|Escapes longos|Longs échappements|Lange Auspuffe|Scarichi lunghi
+886|Double propeller|Hélice dupla|Double hélice|Doppelpropeller|Doppia elica
+887|Longer tail|Cauda mais longa|Queue plus longue|Längeres Heck|Coda più lunga
+888|Bubble canopy|Cabine em bolha|Verrière en bulle|Blasenkanzel|Cabina a bolla
+889|Shark teeth|Dentes de tubarão|Dents de requin|Haifischzähne|Denti di squalo
+890|Steel edges|Bordas de aço|Bords en acier|Stahlkanten|Bordi d'acciaio
+891|Polished aluminium|Alumínio polido|Aluminium poli|Poliertes Aluminium|Alluminio lucidato
+892|Supersonic jet|Supersônico|Supersonique|Überschalljet|Supersonico
+893|Jet engines|Turbinas|Réacteurs|Strahltriebwerke|Reattori
+894|Fourth engine|Quarto motor|Quatrième moteur|Viertes Triebwerk|Quarto motore
+895|Afterburners|Pós-combustores|Postcombustion|Nachbrenner|Postbruciatori
+896|Tail tank|Tanque de cauda|Réservoir de queue|Hecktank|Serbatoio di coda
+897|Trim tanks|Tanques de equilíbrio|Réservoirs d'équilibrage|Trimmtanks|Serbatoi di bilanciamento
+898|Cold kerosene|Querosene frio|Kérosène froid|Kaltes Kerosin|Cherosene freddo
+899|Drooping nose|Nariz basculante|Nez basculant|Absenkbare Nase|Muso abbassabile
+900|Visor|Viseira|Visière|Visier|Visiera
+901|Double rudder|Leme duplo|Double gouvernail|Doppelruder|Doppio timone
+902|Turbo start|Largada turbo|Départ turbo|Turbostart|Partenza turbo
+903|Every flight starts with the turbo on.|Todo voo começa com o turbo ligado.|Chaque vol commence turbo enclenché.|Jeder Flug beginnt mit Turbo.|Ogni volo inizia con il turbo inserito.
+904|Cruising speed|Velocidade de cruzeiro|Vitesse de croisière|Reisetempo|Velocità di crociera
+905|8% faster, always.|8% mais rápida, sempre.|8 % plus rapide, toujours.|Immer 8 % schneller.|8% più veloce, sempre.
+906|Reserve tank|Tanque reserva|Réservoir de secours|Reservetank|Serbatoio di riserva
+907|When you run dry, 15% extra tank. Once per flight.|Quando secar, 15% de tanque extra. Uma vez por voo.|À sec, 15 % de réservoir en plus. Une fois par vol.|Ist der Tank leer, gibt es 15 % extra. Einmal pro Flug.|A secco, 15% di serbatoio extra. Una volta per volo.
+908|Wide mouth|Boca larga|Grande gueule|Großes Maul|Bocca larga
+909|Fuel cans fill 50% more.|Os galões enchem 50% mais.|Les bidons remplissent 50 % de plus.|Kanister füllen 50 % mehr.|Le taniche riempiono il 50% in più.
+910|Workshop on board|Oficina a bordo|Atelier à bord|Bordwerkstatt|Officina a bordo
+911|Repairs one hit every 30 seconds.|Conserta uma batida a cada 30 segundos.|Répare un choc toutes les 30 secondes.|Repariert alle 30 Sekunden einen Treffer.|Ripara un colpo ogni 30 secondi.
+912|Counterblow|Contragolpe|Contrecoup|Gegenschlag|Contraccolpo
+913|When you're hit, everything nearby bursts.|Quando você leva uma batida, estoura tudo por perto.|Quand tu es touché, tout explose autour de toi.|Wirst du getroffen, platzt alles in deiner Nähe.|Quando ti colpiscono, scoppia tutto ciò che hai vicino.
+914|An eye for money|Olho para dinheiro|L'œil pour l'argent|Blick fürs Geld|Occhio per i soldi
+915|Coins are worth 12% more.|As moedas valem 12% mais.|Les pièces valent 12 % de plus.|Münzen sind 12 % mehr wert.|Le monete valgono il 12% in più.
+916|Huge reach|Alcance enorme|Portée énorme|Riesige Reichweite|Portata enorme
+917|The magnet reaches 45% further.|O ímã alcança 45% mais longe.|L'aimant porte 45 % plus loin.|Der Magnet reicht 45 % weiter.|Il magnete arriva il 45% più lontano.
+918|Fairground powder|Pólvora de festa|Poudre de fête foraine|Jahrmarktspulver|Polvere da fiera
+919|For the first ten seconds you climb 60% faster.|Nos primeiros dez segundos você sobe 60% mais rápido.|Les dix premières secondes, tu montes 60 % plus vite.|In den ersten zehn Sekunden steigst du 60 % schneller.|Nei primi dieci secondi sali il 60% più veloce.
+920|Gold rush|Febre do ouro|Ruée vers l'or|Goldrausch|Febbre dell'oro
+921|60% more coins.|60% mais moedas.|60 % de pièces en plus.|60 % mehr Münzen.|60% di monete in più.
+922|Nine lives|Sete vidas|Neuf vies|Neun Leben|Sette vite
+923|Once per flight, the final hit leaves you with one left.|Uma vez por voo, a última batida deixa você com um.|Une fois par vol, le choc final t'en laisse un.|Einmal pro Flug lässt dir der letzte Treffer noch einen übrig.|Una volta per volo, il colpo finale te ne lascia uno.
+924|The magnet reaches twice as far.|O ímã alcança o dobro.|L'aimant porte deux fois plus loin.|Der Magnet reicht doppelt so weit.|Il magnete arriva al doppio.
+925|Rhino skin|Pele de rinoceronte|Peau de rhinocéros|Nashornhaut|Pelle di rinoceronte
+926|You take three more hits.|Você aguenta mais três batidas.|Tu encaisses trois chocs de plus.|Du hältst drei Treffer mehr aus.|Resisti a tre colpi in più.
+927|Tailwind|Vento de cauda|Vent arrière|Rückenwind|Vento in coda
+928|You climb 12% faster the whole flight.|Você sobe 12% mais rápido o voo todo.|Tu montes 12 % plus vite tout le vol.|Du steigst den ganzen Flug 12 % schneller.|Sali il 12% più veloce per tutto il volo.
+929|Lucky star|Boa estrela|Bonne étoile|Glücksstern|Buona stella
+930|Twice as many turbos appear.|Aparecem o dobro de turbos.|Deux fois plus de turbos.|Doppelt so viele Turbos.|Compaiono il doppio dei turbo.
+931|Smuggler's tank|Tanque de contrabando|Réservoir de contrebande|Schmugglertank|Serbatoio di contrabbando
+932|You fly 20% longer.|Você voa 20% mais tempo.|Tu voles 20 % plus longtemps.|Du fliegst 20 % länger.|Voli il 20% più a lungo.
+933|False bottom|Fundo falso|Double fond|Doppelter Boden|Doppio fondo
+934|You fly 8% longer.|Você voa 8% mais tempo.|Tu voles 8 % plus longtemps.|Du fliegst 8 % länger.|Voli l'8% più a lungo.
+935|Magpie's nose|Faro de gralha|Flair de pie|Elsternase|Fiuto da gazza
+936|15% more coins.|15% mais moedas.|15 % de pièces en plus.|15 % mehr Münzen.|15% di monete in più.
+937|Nerves of steel|Nervos de aço|Nerfs d'acier|Nerven aus Stahl|Nervi d'acciaio
+938|Near misses pay triple.|Passar raspando paga o triplo.|Frôler rapporte le triple.|Knapp vorbei zahlt das Dreifache.|Sfiorare paga il triplo.
+939|A cousin at the scrapyard|Primo no ferro-velho|Un cousin à la casse|Vetter auf dem Schrottplatz|Un cugino allo sfasciacarrozze
+940|Parts cost you 10% less.|As peças custam 10% menos.|Les pièces te coûtent 10 % de moins.|Teile kosten dich 10 % weniger.|I pezzi ti costano il 10% in meno.
+941|Workshop funnel|Funil de oficina|Entonnoir d'atelier|Werkstatttrichter|Imbuto da officina
+942|Fuel cans fill 35% more.|Os galões enchem 35% mais.|Les bidons remplissent 35 % de plus.|Kanister füllen 35 % mehr.|Le taniche riempiono il 35% in più.
+943|Big game|Caça grossa|Gros gibier|Großwild|Caccia grossa
+944|Bosses pay double.|Os chefes pagam o dobro.|Les boss rapportent le double.|Bosse zahlen das Doppelte.|I boss pagano il doppio.
+945|Cat reflexes|Reflexos de gato|Réflexes de chat|Katzenreflexe|Riflessi da gatto
+946|After a hit you're untouchable for one more second.|Depois de uma batida, você fica intocável por mais um segundo.|Après un choc, tu es intouchable une seconde de plus.|Nach einem Treffer bist du eine Sekunde länger unverwundbar.|Dopo un colpo sei intoccabile un secondo in più.
+947|Feet of lead|Pés de chumbo|Pieds de plomb|Bleifüße|Piedi di piombo
+948|Air currents push you half as much.|As correntes de ar empurram você pela metade.|Les courants d'air te poussent deux fois moins.|Luftströmungen schieben dich nur halb so stark.|Le correnti d'aria ti spostano la metà.
+949|Elephant's memory|Memória de elefante|Mémoire d'éléphant|Elefantengedächtnis|Memoria da elefante
+950|The first streak you break each flight doesn't count.|A primeira sequência que você quebrar em cada voo não conta.|La première série cassée de chaque vol ne compte pas.|Die erste gerissene Serie pro Flug zählt nicht.|La prima serie che rompi in ogni volo non conta.
+951|Fresh batteries|Pilhas novas|Piles neuves|Neue Batterien|Pile nuove
+952|The giant magnet, double coins and turbos last longer.|O ímã gigante, as moedas em dobro e os turbos duram mais.|L'aimant géant, les pièces doublées et les turbos durent plus.|Riesenmagnet, doppelte Münzen und Turbos halten länger.|Il magnete gigante, le monete doppie e i turbo durano di più.
+953|Mechanic's hand|Mão de mecânico|Main de mécano|Mechanikerhand|Mano da meccanico
+954|All your ships run 2% faster.|Todas as suas naves correm 2% mais.|Tous tes engins vont 2 % plus vite.|Alle deine Schiffe sind 2 % schneller.|Tutte le tue navi corrono il 2% in più.
+955|Light foot|Pé leve|Pied léger|Leichter Fuß|Piede leggero
+956|They all fly 3% longer.|Todas voam 3% mais tempo.|Ils volent tous 3 % plus longtemps.|Alle fliegen 3 % länger.|Tutte volano il 3% più a lungo.
+957|Loose change|Trocados|Petite monnaie|Kleingeld|Spiccioli
+958|4% more coins.|4% mais moedas.|4 % de pièces en plus.|4 % mehr Münzen.|4% di monete in più.
+959|Old compass|Bússola velha|Vieille boussole|Alter Kompass|Vecchia bussola
+960|The magnet reaches 7% further.|O ímã alcança 7% mais longe.|L'aimant porte 7 % plus loin.|Der Magnet reicht 7 % weiter.|Il magnete arriva il 7% più lontano.
+961|One extra rivet|Um rebite a mais|Un rivet de plus|Eine Niete mehr|Un rivetto in più
+962|You take one more hit.|Você aguenta mais uma batida.|Tu encaisses un choc de plus.|Du hältst einen Treffer mehr aus.|Resisti a un colpo in più.
+963|Neat handwriting|Boa letra|Belle écriture|Schöne Handschrift|Bella calligrafia
+964|Errands pay 10% more.|As tarefas pagam 10% mais.|Les missions rapportent 10 % de plus.|Aufträge zahlen 10 % mehr.|Gli incarichi pagano il 10% in più.
+965|Master key|Chave mestra|Passe-partout|Generalschlüssel|Passe-partout
+966|Chests hold 20% more.|Os baús trazem 20% mais.|Les coffres contiennent 20 % de plus.|Truhen enthalten 20 % mehr.|I forzieri contengono il 20% in più.
+967|Forever|Para sempre|Pour toujours|Für immer|Per sempre
+968|{0} {0?ship:ships}|{0} {0?nave:naves}|{0} {0?engin:engins}|{0} {0?Schiff:Schiffe}|{0} {0?nave:navi}
+969|{0} {0?flight:flights}|{0} {0?voo:voos}|{0} {0?vol:vols}|{0} {0?Flug:Flüge}|{0} {0?volo:voli}
+970|level {0}|nível {0}|niveau {0}|Stufe {0}|livello {0}
+971|this ship only|só esta nave|cet engin seulement|nur dieses Schiff|solo questa nave
+972|Used up: {0}|Acabou: {0}|C'est fini : {0}|Aufgebraucht: {0}|Finito: {0}
+973| light-years| anos-luz| années-lumière| Lichtjahre| anni luce
+974|the balloon|o balão|la montgolfière|der Ballon|la mongolfiera
+975|the airship|o dirigível|le dirigeable|das Luftschiff|il dirigibile
+976|the homemade rocket|o foguete caseiro|la fusée maison|die Selbstbaurakete|il razzo fatto in casa
+977|the rocket|o foguete|la fusée|die Rakete|il razzo
+978|the orbital manta|a manta orbital|la manta orbitale|der Orbitalmanta|la manta orbitale
+979|the interplanetary ship|a nave interplanetária|le vaisseau interplanétaire|das Interplanetarschiff|la nave interplanetaria
+980|the autogyro|o autogiro|l'autogire|der Tragschrauber|l'autogiro
+981|the biplane|o biplano|le biplan|der Doppeldecker|il biplano
+982|the rocket plane|o avião-foguete|l'avion-fusée|das Raketenflugzeug|l'aereo razzo
+983|the solar sail|a vela solar|la voile solaire|das Sonnensegel|la vela solare
+984|the fusion cruiser|o cruzador de fusão|le croiseur à fusion|der Fusionskreuzer|l'incrociatore a fusione
+985|the warp ship|a nave de dobra|le vaisseau à distorsion|das Warpschiff|la nave a curvatura
+986|the paramotor|o paramotor|le paramoteur|der Motorschirm|il paramotore
+987|the jet|o jato|le jet|der Jet|il jet
+988|the shuttle|o ônibus espacial|la navette|die Raumfähre|la navetta
+989|the nuclear tug|o rebocador nuclear|le remorqueur nucléaire|der Atomschlepper|il rimorchiatore nucleare
+990|the jellyfish|a água-viva|la méduse|die Qualle|la medusa
+991|the phoenix|a fênix|le phénix|der Phönix|la fenice
+992|the balloon chair|a cadeira com balões|la chaise à ballons|der Ballonstuhl|la sedia a palloncini
+993|the jetpack|a mochila a jato|le jetpack|das Jetpack|il jetpack
+994|the flying saucer|o disco voador|la soucoupe volante|die fliegende Untertasse|il disco volante
+995|the cardboard box|a caixa de papelão|la boîte en carton|der Pappkarton|la scatola di cartone
+996|the light aircraft|o teco-teco|l'avion léger|das Sportflugzeug|l'aeroplanino
+997|the seaplane|o hidroavião|l'hydravion|das Wasserflugzeug|l'idrovolante
+998|the propeller fighter|o caça a hélice|le chasseur à hélice|der Propellerjäger|il caccia a elica
+999|the supersonic jet|o supersônico|le supersonique|der Überschalljet|il supersonico
+1000|The fleet has a new order: {0} is now {1}, with the same parts.|A frota tem nova ordem: {0} agora é {1}, com as mesmas peças.|La flotte a un nouvel ordre : {0} devient {1}, avec les mêmes pièces.|Die Flotte ist neu sortiert: Aus {0s} wird {1s}, mit denselben Teilen.|La flotta ha un nuovo ordine: {0} ora è {1}, con gli stessi pezzi.
+1001|a bird|um pássaro|un oiseau|ein Vogel|un uccello
+1002|a kite|uma pipa|un cerf-volant|ein Drachen|un aquilone
+1003|a drone|um drone|un drone|eine Drohne|un drone
+1004|a storm cloud|uma nuvem de tempestade|un nuage d'orage|eine Gewitterwolke|una nube temporalesca
+1005|another balloon|outro balão|une autre montgolfière|ein anderer Ballon|un'altra mongolfiera
+1006|a plane|um avião|un avion|ein Flugzeug|un aereo
+1007|a weather balloon|um balão-sonda|un ballon-sonde|ein Wetterballon|un pallone sonda
+1008|a spy plane|um avião espião|un avion espion|ein Spionageflugzeug|un aereo spia
+1009|a meteorite|um meteorito|une météorite|ein Meteorit|un meteorite
+1010|a satellite|um satélite|un satellite|ein Satellit|un satellite
+1011|space junk|lixo espacial|un débris spatial|Weltraumschrott|spazzatura spaziale
+1012|a space station|uma estação espacial|une station spatiale|eine Raumstation|una stazione spaziale
+1013|an asteroid|um asteroide|un astéroïde|ein Asteroid|un asteroide
+1014|a UFO's shot|um disparo do óvni|un tir de l'ovni|ein UFO-Schuss|un colpo dell'UFO
+1015|a hailstone|um granizo|un grêlon|ein Hagelkorn|un chicco di grandine
+1016|a little gift from a seagull|um presentinho de gaivota|un petit cadeau de mouette|ein Möwengeschenk|un regalino di gabbiano
+1017|a missile|um míssil|un missile|eine Rakete|un missile
+1018|a ball of plasma|uma bola de plasma|une boule de plasma|eine Plasmakugel|una palla di plasma
+1019|an ink cloud|uma nuvem de tinta|un nuage d'encre|eine Tintenwolke|una nube d'inchiostro
+1020|a bubble|uma bolha|une bulle|eine Blase|una bolla
+1021|a gas cloud|uma nuvem de gás|un nuage de gaz|eine Gaswolke|una nube di gas
+1022|a crystal|um cristal|un cristal|ein Kristall|un cristallo
+1023|a black hole|um buraco negro|un trou noir|ein Schwarzes Loch|un buco nero
+1024|a comet|um cometa|une comète|ein Komet|una cometa
+1025|a block of ice|um bloco de gelo|un bloc de glace|ein Eisblock|un blocco di ghiaccio
+1026|a UFO|um óvni|un ovni|ein UFO|un UFO
+1027|Double-tap, or use the button: {0}|Toque duas vezes, ou no botão: {0}|Touche deux fois, ou le bouton : {0}|Doppeltippen oder Knopf: {0}|Tocca due volte, o il pulsante: {0}
+1029|You've made it: {0s}!|Você chegou: {0s}!|Tu y es : {0s} !|Du bist da: {0s}!|Ci sei: {0s}!
+1030|It took you <b>{0}</b>. Your best time is {1}. You earn {2} coins.|Você levou <b>{0}</b>. Seu melhor tempo é {1}. Ganha {2} moedas.|Tu as mis <b>{0}</b>. Ton meilleur temps est {1}. Tu gagnes {2} pièces.|Du hast <b>{0}</b> gebraucht. Deine Bestzeit ist {1}. Du bekommst {2} Münzen.|Ci hai messo <b>{0}</b>. Il tuo miglior tempo è {1}. Guadagni {2} monete.
+1031|<br><b>Next stop: {0}.</b>|<br><b>Próxima parada: {0}.</b>|<br><b>Prochain arrêt : {0}.</b>|<br><b>Nächster Halt: {0s}.</b>|<br><b>Prossima fermata: {0}.</b>
+1032|Get the trip ready: {0s}|Preparar a viagem: {0s}|Préparer le voyage : {0s}|Reise vorbereiten: {0s}|Prepara il viaggio: {0s}
+1033|Back to the workshop|Voltar à oficina|Retour à l'atelier|Zurück in die Werkstatt|Torna in officina
+1034|Reserve!|Reserva!|Réserve !|Reserve!|Riserva!

@@ -1,0 +1,19 @@
+node_modules/
+__pycache__/
+# lo que genera la construcción
+fuente/src.html
+fuente/src_es.html
+fuente/test.html
+fuente/falta.json
+fuente/out/
+fuente/p/head.html
+fuente/pruebas/salida/
+# claves y paquetes de la tienda: NUNCA se suben
+*.keystore
+*.jks
+signing-key-info.txt
+*.aab
+*.apk
+.env
+.env.*
+.vercel
